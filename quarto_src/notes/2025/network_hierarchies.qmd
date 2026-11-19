@@ -20,10 +20,10 @@ image: ../../assets/images/notes/network_structures/hierarchy-examples.svg
 
 {{< include ../../assets/html/edgewise-embed.html >}}
 
-This note follows [Network groups](network_groups.qmd),
-which introduces networks, how they are represented, and the group
-structure many of them share. Here we turn to the other common structure,
-hierarchy.
+This note is a companion to [Network groups](network_groups.qmd), on the
+group structure many networks share; how network data are represented in
+the first place is covered in [Representing network data](network_representation.qmd).
+Here we turn to the other common structure, hierarchy.
 
 ## Hierarchy structure
 

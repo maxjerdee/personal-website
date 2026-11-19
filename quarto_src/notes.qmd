@@ -15,6 +15,7 @@ listing:
         # Same treatment: the interactive network notes, live by URL only.
         - "!notes/2025/network_groups.qmd"
         - "!notes/2025/network_hierarchies.qmd"
+        - "!notes/2025/network_representation.qmd"
         - path: assets/pdf/Thesis.pdf
           title: "PhD Thesis"
           description: "Inference and Information in Network Structure"
