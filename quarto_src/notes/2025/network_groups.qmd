@@ -99,7 +99,7 @@ exception to this pattern.
 
 ::: {#fig-pollinator}
 ```{=html}
-<div class="ew-embed" data-network="pollinator.gml" data-params=""></div>
+<div class="ew-embed" data-network="pollinator.gml" data-params="layout=static&sizeAttr=uniform"></div>
 ```
 
 Bipartite network of plant-pollinator interactions [@BMM09]: edges only
