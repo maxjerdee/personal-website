@@ -224,7 +224,7 @@ picture of it.
 **(a)**
 ```{=html}
 <div class="ew-embed" data-network="football.gml"
-     data-params="colorAttr=conference&sizeAttr=degree&labelAttr=label&edgeOpacity=0.3"
+     data-params="layout=static&colorAttr=conference&sizeAttr=degree&labelAttr=label&edgeOpacity=0.3"
      data-caption="US college football, 2000 season; colour is conference"></div>
 ```
 :::
@@ -233,7 +233,7 @@ picture of it.
 **(b)**
 ```{=html}
 <div class="ew-embed" data-network="polbooks.gml"
-     data-params="colorAttr=value&sizeAttr=degree&edgeOpacity=0.25"
+     data-params="layout=static&colorAttr=politics&sizeAttr=degree&edgeOpacity=0.25"
      data-caption="Political books co-purchased on Amazon; colour is political leaning"></div>
 ```
 :::
@@ -242,7 +242,7 @@ picture of it.
 **(c)**
 ```{=html}
 <div class="ew-embed" data-network="romeo_and_juliet.gml"
-     data-params="colorAttr=house&labelAttr=label&edgeWidth=weight&edgeOpacity=0.65"
+     data-params="layout=static&colorAttr=house&labelAttr=label&edgeWidth=weight&edgeOpacity=0.65"
      data-caption="Characters in Romeo and Juliet; colour is house"></div>
 ```
 :::
