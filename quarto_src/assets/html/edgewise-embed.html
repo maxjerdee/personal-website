@@ -127,6 +127,8 @@
       snap.alt = "";
       snap.decoding = "async";
       snap.fetchPriority = "high";
+      // Off-screen figures wait their turn, so the ones in view arrive first.
+      snap.loading = "lazy";
       const frame = document.createElement("iframe");
       frame.setAttribute("loading", "lazy");
       frame.setAttribute("scrolling", "no");
@@ -134,8 +136,9 @@
       frame.setAttribute("title", caption || net);
       // The live explorer starts once the snapshot is up, not alongside it: it
       // is dozens of requests, and every figure's would otherwise compete with
-      // the one small file the reader is waiting to see. 1.5s at most, so a
-      // slow snapshot never holds the live figure back for long.
+      // the one small file the reader is waiting to see. 4s at most, so a
+      // slow snapshot never holds the live figure back for long -- not less:
+      // starting every live frame early just slows the remaining snapshots.
       let started = false;
       const startLive = () => {
         if (started) return;
@@ -146,9 +149,13 @@
         frame.src = EDGEWISE_BASE + "/?embed=1&" + q;
       };
       snap.onload = startLive;
-      // No snapshot for this figure: show the live frame straight away.
-      snap.onerror = () => { snap.remove(); goLive(stage); startLive(); };
-      setTimeout(startLive, 1500);
+      // A dense network's snapshot is a JPEG rather than an SVG (see
+      // snapshot_embeds.mjs, MAX_SVG). Neither: show the live frame straight away.
+      snap.onerror = () => {
+        if (snap.src.endsWith(".svg")) { snap.src = snap.src.replace(/\.svg$/, ".jpg"); return; }
+        snap.remove(); goLive(stage); startLive();
+      };
+      setTimeout(startLive, 4000);
       stage.appendChild(snap);
       stage.appendChild(frame);
       el.appendChild(stage);
