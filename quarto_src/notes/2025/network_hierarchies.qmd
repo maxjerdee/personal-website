@@ -1,0 +1,157 @@
+---
+title: "Network hierarchies"
+description: "How directed networks reveal hierarchies, from football to pecking orders — with the networks live and explorable"
+categories:
+  - Review
+date: 11/19/26
+# Unlisted but published: rendered in full and reachable by its URL, absent from
+# the Notes listing (excluded in notes.qmd) and from site search.
+search: false
+bibliography: ../../assets/LaTeX/references.bib
+assets-folder: "../../assets/images/notes/network_structures"
+image: ../../assets/images/notes/network_structures/hierarchy-examples.svg
+# Live networks are edgewise embeds (see network_groups.qmd's header for how
+# they work). Three networks here are still static panels cut from
+# hierarchy-examples.svg, because there is no data file for them yet: the 2022
+# Big Ten season and the soda comparisons could be sourced and added; the Add
+# Health friendship nominations cannot be redistributed, so that one stays a
+# picture.
+---
+
+{{< include ../../assets/html/edgewise-embed.html >}}
+
+This note follows [Network groups](network_groups.qmd),
+which introduces networks, how they are represented, and the group
+structure many of them share. Here we turn to the other common structure,
+hierarchy.
+
+## Hierarchy structure
+
+::: {#fig-orangutan-dominance}
+```{=html}
+<div class="ew-embed" data-network="orangutan_dominance.gml" data-params=""></div>
+```
+
+Dominance interactions among $n = 6$ orangutans [@SV07]. Each arrow runs
+from the dominant to the submissive orangutan.
+:::
+
+As in our orangutan example ([Figure @fig-orangutan-dominance]), network
+interactions are often directed. Edges in a directed graph variously run
+from a source to a target, a winner to a loser, a leader to a follower.
+Across a system these asymmetries often follow a coherent direction
+within a hierarchy of the nodes. In a sports context this may be a
+hierarchy of skill where a more skilled player is likely to prevail over
+a less skilled opponent. In social settings "dominance interactions"
+tend to be won by the higher status individual. Below are four examples
+of such directed networks. In each the hierarchy of the nodes is plotted
+along the vertical axis, with arrows colored green when the higher
+ranked node wins and red for an upset.
+
+![American football matches played in the 2022 Big Ten conference
+football season [@Football22]. Better teams are higher. Arrows run from
+the winner to the loser of a match, green if the higher ranked team wins,
+red if the lower ranked team
+wins.]({{< meta assets-folder >}}/hierarchy-football-2022.svg){#fig-big-ten width=80%}
+
+[Figure @fig-big-ten] contains football matches played within the 2022
+Big Ten football conference [@Football22]. Each arrow points from the
+winner to the loser of a match, information that was suppressed in the
+undirected football network of the [groups note](network_groups.qmd).
+The University of Michigan was undefeated in this (carefully chosen)
+season as indicated by all arrows pointing away from its node and by its
+position at the top of the football hierarchy. In this case placement on
+the hierarchy is meant to reflect strength in the game of football, and
+we would expect that better teams win more often than lower ranked ones.
+Particularly we may assume that the outcome of any given match is driven
+by the difference in skill between the participating teams. Although the
+teams and fans are generally aware of these relative strengths, there is
+not a "true" hierarchy to refer to like the conference group structure.
+The positions in the hierarchy must instead be deduced from the observed
+matches.
+
+There are many ways to determine a hierarchy from the match outcomes.
+Collegiate football formalizes this inference through an annual poll of
+team coaches to determine the highest ranked teams who may then advance
+to the post-season playoff bracket. In [Figure @fig-big-ten], the
+vertical hierarchy is instead arranged in order to maximize the number
+of times the higher ranked team wins (the 57 green arrows) and minimize
+the upset victories (the 7 red arrows). The other networks below are
+likewise arranged to minimize such *violations* of their hierarchies.
+
+The presence of upsets means that the data does not fully respect the
+hierarchy. One might hope that there is some other ordering of the teams
+that is fully coherent, lacking any such upsets, but the intransitivity
+of the results prevents this. In the football example Minnesota beat
+Nebraska, Nebraska beat Iowa, and Iowa beat Minnesota in a
+rock-paper-scissors arrangement. One of these three matches would
+therefore be recorded as an "upset" under any ordering of the teams. In
+fact any ordering of this season will have at least 7 upsets as in the
+ordering plotted in the figure. This tension between the hierarchy and
+the realized results is analogous to how not all edges lie within the
+groups of the [groups note](network_groups.qmd). The degree to which the
+outcomes conform to a hierarchy gives insight to its strictness.
+
+![Consumer preferences between pairs of sodas
+[@DAK00].]({{< meta assets-folder >}}/hierarchy-sodas.svg){#fig-sodas width=80%}
+
+Many of the models used to describe hierarchies were initially developed
+and are often used in the world of sports, yet similar concepts can be
+applied to understand status and quality in other contexts.
+[Figure @fig-sodas] shows a hierarchy of 8 different flavored sodas. In
+this network wins indicate if most assessors surveyed by Duineveld *et
+al.* prefer one soda over another in a *paired comparison* study
+[@DAK00]. Again no total ordering of the sodas is possible as the
+revealed preferences are not strictly transitive, although there are
+certain sodas that generally fare better in these comparisons. Such
+surveys and inferences are often used to make sense of A/B testing of
+various types of products and establish the aggregate consensus of
+quality and preferences. These methods are similarly used in
+reinforcement learning to assess and tune large language model outputs
+based upon human preferences [@CLBMLA17].
+
+::: {#fig-chickens}
+```{=html}
+<div class="ew-embed" data-network="chickens.gml" data-params="rankColor=true"></div>
+```
+
+Observed dominance interactions (pecks) among 11 chickens [@MA34], each
+hen placed at the height of its inferred rank. Green arrows go down the
+pecking order, red against it.
+:::
+
+Turning to animals, the social hierarchy of a flock of 11 Brown Leghorn
+chickens is plotted in [Figure @fig-chickens] [@MA34]. Here the arrows
+represent when one chicken pecks another but is not pecked in return,
+taken as a sign of dominance. The chickens organize into a pecking order
+where the higher chicken tends to peck the lower chicken on the ladder.
+This animal behavior research is in fact the source of the phrase
+"pecking order" colloquially used to refer to all sorts of hierarchies.
+In this flock of 11, the chicken at the bottom of the pecking order is
+pecked by all above it while there is more competition and ambiguity at
+the top.
+
+![Unreciprocated friendship nominations among 20 high school students
+[@AddHealth]. This one stays a picture: the Add Health data may not be
+redistributed.]({{< meta assets-folder >}}/hierarchy-friendships.svg){#fig-friendships width=80%}
+
+[Figure @fig-friendships] shows a similar social hierarchy, now of
+surveyed friendship nominations among 20 students of a small U.S. high
+school [@AddHealth]. Although we may think of friendship as a two-way
+street, this reciprocity is not always borne out in survey data. Often
+student A names student B as their friend but student B does not name
+student A back. We can interpret this as a "win" for student B in the
+social hierarchy, and that they are likely of higher social status than
+student A. In the school of this figure a clear hierarchy emerges where
+higher status students consistently dominate the lower ranked students
+in this manner.
+
+Each of these directed network representations foregoes further context
+unique to each setting. The football match network, for example,
+neglects idiosyncratic details like player injuries or home-field
+advantages that can influence the outcome of any given match. Such
+events, however, do not have a clear analog within, say, the pecking
+order of chickens. By reducing the systems down to a directed pattern of
+"wins" and "losses," we can directly compare them to each other. In
+[@JN24] we discuss how this framework enables us to observe how the
+nature and strength of these hierarchies differ across settings.
