@@ -26,9 +26,9 @@
            data-params="colorAttr=conference&sizeAttr=degree"
            data-caption="US college football, 2000 season"></div>
 
-  inside a raw html block. Each becomes an iframe plus an "Open with controls"
-  link to the same view with the option panels restored, so a reader who wants to
-  change the colouring can, in a full window, without a second embed.
+  inside a raw html block. Each becomes an iframe of the explorer in figure mode;
+  its own Explore button opens the same view with the option panels restored, so
+  a reader who wants to change the colouring can, in a full window.
 
   MOVING THE EXPLORER is one edit: EDGEWISE_BASE in the script below. While it is
   empty, every figure renders a visible "not configured" box rather than a blank
@@ -169,12 +169,14 @@
       const best = SNAPSHOT_WIDTHS.reduce((a, b) => Math.abs(b - w) < Math.abs(a - w) ? b : a);
       snap.src = SNAPSHOTS + "/" + embedKey(net, params) + "-" + best + ".svg";
 
-      const bar = document.createElement("div");
-      bar.className = "ew-embed-bar";
-      bar.innerHTML = '<span class="ew-embed-caption">' + caption + '</span>'
-        + '<a class="ew-embed-link" target="_blank" rel="noopener noreferrer" href="'
-        + EDGEWISE_BASE + "/?" + q + '">Open with controls &#8599;</a>';
-      el.appendChild(bar);
+      // A caption line only when the figure gives one. No "Open with controls"
+      // link: the explorer's own Explore button, in the figure, does that.
+      if (caption) {
+        const bar = document.createElement("div");
+        bar.className = "ew-embed-bar";
+        bar.innerHTML = '<span class="ew-embed-caption">' + caption + '</span>';
+        el.appendChild(bar);
+      }
     }
   }
 
