@@ -126,17 +126,29 @@
       snap.className = "ew-embed-snap";
       snap.alt = "";
       snap.decoding = "async";
-      // No snapshot for this figure: show the live frame straight away.
-      snap.onerror = () => { snap.remove(); goLive(stage); };
+      snap.fetchPriority = "high";
       const frame = document.createElement("iframe");
-      frame.src = EDGEWISE_BASE + "/?embed=1&" + q;
       frame.setAttribute("loading", "lazy");
       frame.setAttribute("scrolling", "no");
       frame.setAttribute("frameborder", "0");
       frame.setAttribute("title", caption || net);
-      // An explorer from before the ready message never sends it: reveal it a
-      // little after its page has loaded instead.
-      frame.addEventListener("load", () => setTimeout(() => goLive(stage), 2500));
+      // The live explorer starts once the snapshot is up, not alongside it: it
+      // is dozens of requests, and every figure's would otherwise compete with
+      // the one small file the reader is waiting to see. 1.5s at most, so a
+      // slow snapshot never holds the live figure back for long.
+      let started = false;
+      const startLive = () => {
+        if (started) return;
+        started = true;
+        // An explorer from before the ready message never sends it: reveal it
+        // a little after its page has loaded instead.
+        frame.addEventListener("load", () => setTimeout(() => goLive(stage), 2500));
+        frame.src = EDGEWISE_BASE + "/?embed=1&" + q;
+      };
+      snap.onload = startLive;
+      // No snapshot for this figure: show the live frame straight away.
+      snap.onerror = () => { snap.remove(); goLive(stage); startLive(); };
+      setTimeout(startLive, 1500);
       stage.appendChild(snap);
       stage.appendChild(frame);
       el.appendChild(stage);
@@ -154,10 +166,13 @@
     }
   }
 
+  // Each figure as soon as the parser reaches it, rather than at
+  // DOMContentLoaded, which on a note waits for every script on the page.
+  render();
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", render);
-  } else {
-    render();
+    const mo = new MutationObserver(render);
+    mo.observe(document.documentElement, { childList: true, subtree: true });
+    document.addEventListener("DOMContentLoaded", () => { mo.disconnect(); render(); });
   }
 })();
 </script>
