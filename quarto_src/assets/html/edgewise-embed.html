@@ -66,7 +66,12 @@
 <script>
 (function () {
   // The deployed explorer. One string, one place. Leave off the trailing slash.
-  const EDGEWISE_BASE = "https://maxjerdee.github.io/edgewise";
+  // A local preview of the site (quarto preview on localhost) uses the local
+  // edgewise dev server instead, so a figure can be edited against an explorer
+  // change before it is deployed. Run edgewise's `npx vite --port 5173` alongside.
+  const EDGEWISE_BASE = /^(localhost|127\.0\.0\.1)$/.test(location.hostname)
+    ? "http://localhost:5173"
+    : "https://maxjerdee.github.io/edgewise";
 
   // Static snapshots, made by edgewise's scripts/snapshot_embeds.mjs from the
   // figures in a note. Shown at once; the live explorer fades in over it when it
