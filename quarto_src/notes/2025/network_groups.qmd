@@ -20,21 +20,7 @@ image: ../../assets/images/notes/network_structures/community-examples.svg
 
 {{< include ../../assets/html/edgewise-embed.html >}}
 
-Networks are often used to represent complex systems composed of many
-parts, such as individual people, animals, or atoms. Their study focuses
-on the nature and structure of interactions between these components.
-Just as a universe of only non-interacting particles would be a lifeless
-soup, a collection of people who never interact is boring and
-unrealistic to study. The network of interactions between the many
-pieces makes the system "complex."
-
-This note and its companion, [Network hierarchies](network_hierarchies.qmd),
-give examples of emergent structures found in these networks, adapted
-from my [PhD thesis](../../assets/pdf/Thesis.pdf). How network data are
-represented in the first place -- graphs, adjacency matrices, degrees --
-is covered in [Representing network data](network_representation.qmd).
-Every network below is live: drag its nodes, zoom, hover for details, or
-open it with the full set of controls.
+Adapted from my [PhD thesis](../../assets/pdf/Thesis.pdf).
 
 ## Group structure
 
