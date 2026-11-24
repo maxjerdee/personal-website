@@ -110,7 +110,7 @@ the nodes with the largest $Q$. There are far too many divisions to check
 them all, so practical methods search cleverly. The one used below starts
 with every node alone and repeatedly merges the pair of groups that raises
 $Q$ the most. It is deterministic: run it again and you get the same
-answer, which the Einstein on its Run button marks.
+answer.
 
 ::: {#fig-football-modularity}
 ```{=html}
@@ -119,7 +119,7 @@ answer, which the Einstein on its Run button marks.
 
 Press **Run modularity** to color the teams by the groups modularity
 maximization finds, without being told the conferences. The figure reports
-how many groups it found and their $Q$; **Show conference** goes back.
+how many groups it found and their $Q$; **Show conferences** goes back.
 :::
 
 Run it in [Figure @fig-football-modularity]. It finds 10 groups with
