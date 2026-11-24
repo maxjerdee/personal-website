@@ -1,0 +1,253 @@
+---
+title: "Finding groups in networks"
+description: "From the groups we know to the groups a method finds: modularity and the stochastic block model, run live on two networks"
+categories:
+  - Review
+date: 11/24/26
+# DRAFT. Unlisted but published like its companions (network_groups.qmd,
+# network_hierarchies.qmd): reachable by URL, absent from the Notes listing
+# (excluded in notes.qmd) and from site search.
+search: false
+bibliography: ../../assets/LaTeX/references.bib
+# Every figure is a live edgewise embed (see network_groups.qmd's header).
+# Embed options this note leans on: view=matrix (open on the adjacency
+# matrix), select=<node> (open with a node and its neighbours highlighted),
+# labelOnly=<node> (name just that node), run=<model> (a Run button for that
+# model in the figure). The numbers quoted in the text were checked against
+# edgewise runs on 2026-11-24; re-check them if the models or data change.
+---
+
+{{< include ../../assets/html/edgewise-embed.html >}}
+
+Many networks are made of groups: nodes that belong together, and that
+connect in a pattern set by which groups they belong to. Sometimes we know
+the groups in advance. More often we only have the connections, and the
+groups have to be found from them. This note walks through how that is done
+on two small networks, with the methods running live in each figure.
+
+## Groups we already know
+
+::: {#fig-football-known}
+```{=html}
+<div class="ew-embed" data-network="football.gml" data-params=""></div>
+```
+
+American football games among Division IA colleges in the 2000 regular
+season [@GN02], each team colored by its conference. Hover over a team, or
+over a conference in the legend, to see the names.
+:::
+
+[Figure @fig-football-known] shows the 613 games played among 115 college
+football teams in the 2000 season. Each team belongs to a conference, and
+conferences agree to play a set number of games among themselves each
+season. Games against teams outside the conference happen too, but they are
+arranged one by one and are rarer. So the conferences show up in the
+network: teams of the same color clump together.
+
+Take one team. The University of Michigan plays in the Big Ten.
+
+::: {#fig-football-michigan}
+```{=html}
+<div class="ew-embed" data-network="football.gml" data-params="labelOnly=Michigan"></div>
+```
+
+The same network with Michigan labelled, among the Big Ten teams (teal) at
+the bottom.
+:::
+
+::: {#fig-football-michigan-games}
+```{=html}
+<div class="ew-embed" data-network="football.gml" data-params="select=Michigan"></div>
+```
+
+Michigan's games: its eleven opponents stay lit and the rest of the network
+fades. Click any other team to see its games instead, or empty space to
+clear.
+:::
+
+Selecting Michigan ([Figure @fig-football-michigan-games]) lights up the
+eleven teams it played. Eight are fellow Big Ten teams. The other three,
+Bowling Green, UCLA and Rice, come from three different conferences. That
+is the pattern across the whole network: most games are within a
+conference, and the few that aren't are spread thinly.
+
+The drawing makes this look obvious, but the drawing was arranged to show
+it. A more neutral view is the *adjacency matrix*. Each team gets a row and
+a column, and the square where two teams' row and column meet is filled in
+when they played each other.
+
+::: {#fig-football-matrix}
+```{=html}
+<div class="ew-embed" data-network="football.gml" data-params="view=matrix"></div>
+```
+
+The same network as an adjacency matrix: one row and one column per team,
+a dark square for each game. Teams are sorted by conference, so each
+conference is one block along the diagonal.
+:::
+
+With the rows sorted by conference ([Figure @fig-football-matrix]), the
+games fall into dense blocks along the diagonal, one block per conference,
+with a light scatter of games everywhere else. This is what *assortative*
+group structure looks like: nodes connect mostly within their own group.
+
+## Measuring groups: modularity
+
+How strong is this structure? A natural first answer counts the fraction of
+edges that fall inside groups, the dark squares in the diagonal blocks. But
+that count alone can mislead. Put every node in one group and every edge is
+"inside". And a team that plays many games will have some inside its
+conference by chance.
+
+*Modularity* [@NG04; @Newman06b] corrects for this. It compares the number
+of edges inside groups with the number we would expect if the same teams,
+each playing the same number of games, were matched up at random:
+$$
+Q = \frac{1}{2m} \sum_{ij} \left[ A_{ij} - \frac{k_i k_j}{2m} \right] \delta(g_i, g_j).
+$$
+Here $A_{ij}$ is 1 if $i$ and $j$ are connected, $k_i$ is the degree of
+node $i$ (its number of edges), $m$ is the total number of edges, and
+$\delta(g_i, g_j)$ is 1 when $i$ and $j$ are in the same group. The term
+$k_i k_j / 2m$ is the expected number of edges between $i$ and $j$ under
+random matching. $Q$ is zero when the groups contain no more edges than
+chance would put there, and higher the more they exceed it. The football
+conferences score $Q = 0.59$, which is high.
+
+This turns into a method for *finding* groups: search for the division of
+the nodes with the largest $Q$. There are far too many divisions to check
+them all, so practical methods search cleverly. The one used below starts
+with every node alone and repeatedly merges the pair of groups that raises
+$Q$ the most. It is deterministic: run it again and you get the same
+answer, which the Einstein on its Run button marks.
+
+::: {#fig-football-modularity}
+```{=html}
+<div class="ew-embed" data-network="football.gml" data-params="run=modularity"></div>
+```
+
+Press **Run modularity** to color the teams by the groups modularity
+maximization finds, without being told the conferences. The figure reports
+how many groups it found and their $Q$; **Show conference** goes back.
+:::
+
+Run it in [Figure @fig-football-modularity]. It finds 10 groups with
+$Q = 0.60$, slightly *higher* than the conferences' own 0.59. Nine of the
+ten are conferences exactly. The tenth merges two, the Mountain West and the
+Big West. The eight independent teams, which belong to no conference, are
+absorbed into the groups they played most. So modularity recovers most of
+the real structure, and it also shows that the division with the best score
+need not be the true one.
+
+## Groups modularity cannot see
+
+Not all group structure is assortative.
+
+::: {#fig-pollinator-known}
+```{=html}
+<div class="ew-embed" data-network="pollinator.gml" data-params="sizeAttr=uniform&edgeWidth=uniform&edgeOpacity=0.45"></div>
+```
+
+Plant-pollinator interactions [@BMM09]: 13 species of oil-flowers on the
+left, 13 species of pollinators on the right, with an edge whenever a
+pollinator was seen visiting a plant.
+:::
+
+[Figure @fig-pollinator-known] comes from a study by Bezerra *et al.*
+[@BMM09] of which bees visited which oil-flowers in a Brazilian
+grassland. Each edge joins a plant to a pollinator. Plants never connect to
+plants, nor pollinators to pollinators: the network is *bipartite*. The two
+groups are as real as the football conferences, but the pattern is the
+opposite.
+
+::: {#fig-pollinator-matrix}
+```{=html}
+<div class="ew-embed" data-network="pollinator.gml" data-params="sizeAttr=uniform&edgeWidth=uniform&edgeOpacity=0.45&view=matrix"></div>
+```
+
+The plant-pollinator matrix, sorted by role. Every edge falls in the two
+off-diagonal blocks; the diagonal blocks are empty.
+:::
+
+In the matrix ([Figure @fig-pollinator-matrix]) the diagonal blocks are now
+empty and every edge sits off the diagonal. This is *disassortative*
+structure: nodes connect only to the *other* group.
+
+Modularity only rewards edges inside groups, so it scores this division as
+badly as possible: the plants and pollinators get $Q = -0.5$. Searching for
+high $Q$ can never find them.
+
+::: {#fig-pollinator-modularity}
+```{=html}
+<div class="ew-embed" data-network="pollinator.gml" data-params="sizeAttr=uniform&edgeWidth=uniform&edgeOpacity=0.45&run=modularity"></div>
+```
+
+Modularity maximization on the plant-pollinator network.
+:::
+
+Run it in [Figure @fig-pollinator-modularity]. It finds four groups with
+$Q = 0.12$, each a mix of a few plants and the pollinators that visit them.
+That is a fair description of who visits whom. But it misses the most basic
+fact about this network, that it is made of plants and pollinators.
+
+## A model of groups: the stochastic block model
+
+The *stochastic block model* [@HLL83; @KN11a] takes a different approach.
+Instead of scoring divisions with a fixed preference for edges inside
+groups, it describes how a network with groups could be generated. Each
+node belongs to a group, and each pair of groups $r$ and $s$ has its own
+probability $p_{rs}$ that a node from one connects to a node from the
+other. A network is then made by connecting each pair of nodes at random
+with the probability for their groups.
+
+These probabilities are the block densities of the adjacency matrix. For
+football the diagonal blocks have high probability and the rest low. For
+the pollinators it is the reverse. The model allows either, and any
+mixture, so it can describe both networks.
+
+Finding groups then means working backwards: given the network, ask which
+group assignments, and how many groups, make the observed edges most
+plausible. Too few groups miss real structure. Too many describe the
+noise, so the method also has to weigh how complex its description is
+[@Peixoto19book]. edgewise answers this by sampling: it moves nodes
+between groups at random, keeping changes that explain the network better
+more often than those that don't, and reports the best assignment it
+finds. Because the search is random, two runs can give different answers,
+especially on small networks where the evidence is thin. The die on the
+Run button marks this.
+
+::: {#fig-pollinator-sbm}
+```{=html}
+<div class="ew-embed" data-network="pollinator.gml" data-params="sizeAttr=uniform&edgeWidth=uniform&edgeOpacity=0.45&run=sbm"></div>
+```
+
+The stochastic block model on the plant-pollinator network. It is a random
+search, so try running it a few times.
+:::
+
+On the plant-pollinator network ([Figure @fig-pollinator-sbm]) the block
+model finds two groups (every run we tried), and they are nearly the plants and the pollinators:
+12 of the 13 plants in one, 12 of the 13 pollinators in the other, with one
+of each on the wrong side. It was told nothing about which species are
+which.
+
+::: {#fig-football-sbm}
+```{=html}
+<div class="ew-embed" data-network="football.gml" data-params="run=sbm"></div>
+```
+
+The stochastic block model on college football, for comparison with
+modularity in [Figure @fig-football-modularity].
+:::
+
+On football ([Figure @fig-football-sbm]) the same model finds assortative
+groups again, and closer ones than modularity did. In our runs it found 13
+groups:
+all eleven conferences exactly, the Mountain West and Big West kept
+apart, and most of the independents in two small groups of their own.
+One model covers both kinds of structure without being told in advance
+which kind to look for.
+
+Any of these figures can be opened in the full explorer with its
+**Explore** button, which keeps the layout. There you can try other
+methods, change their settings, and compare the groups they find against
+the known ones.

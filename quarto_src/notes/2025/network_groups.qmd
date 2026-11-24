@@ -35,7 +35,7 @@ connections as nodes of the same group share the same structural role.
 
 ::: {#fig-football}
 ```{=html}
-<div class="ew-embed" data-network="football.gml" data-params="layout=static&labelAttr=none&sizeScale=1.4"></div>
+<div class="ew-embed" data-network="football.gml" data-params="layout=static"></div>
 ```
 
 American football matches among Division IA colleges in the 2000
