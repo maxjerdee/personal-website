@@ -55,6 +55,10 @@
 }
 .ew-embed-caption { color: #666; }
 .ew-embed-link { white-space: nowrap; }
+/* Quarto puts an anchor-link icon on every figure with an id, shown on hover in
+   the figure's top-right corner -- right over the explorer's legend. Not on
+   these: a figure that is itself interactive has no use for it. */
+[id^="fig-"]:has(.ew-embed) .anchorjs-link { display: none !important; }
 .ew-embed-missing {
   border: 1px dashed #c00; border-radius: 6px; padding: 1rem;
   font-size: 0.85rem; color: #900; background: #fff6f6;

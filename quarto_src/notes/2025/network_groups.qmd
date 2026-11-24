@@ -35,7 +35,7 @@ connections as nodes of the same group share the same structural role.
 
 ::: {#fig-football}
 ```{=html}
-<div class="ew-embed" data-network="football.gml" data-params="layout=static"></div>
+<div class="ew-embed" data-network="football.gml" data-params="layout=static&labelAttr=none&sizeScale=1.4"></div>
 ```
 
 American football matches among Division IA colleges in the 2000
@@ -99,7 +99,7 @@ exception to this pattern.
 
 ::: {#fig-pollinator}
 ```{=html}
-<div class="ew-embed" data-network="pollinator.gml" data-params="layout=static&sizeAttr=uniform"></div>
+<div class="ew-embed" data-network="pollinator.gml" data-params="layout=static&sizeAttr=uniform&edgeWidth=uniform&edgeOpacity=0.45"></div>
 ```
 
 Bipartite network of plant-pollinator interactions [@BMM09]: edges only
