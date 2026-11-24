@@ -44,16 +44,8 @@ season. Games against teams outside the conference happen too, but they are
 arranged one by one and are rarer. So the conferences show up in the
 network: teams of the same color clump together.
 
-Take one team. The University of Michigan plays in the Big Ten.
-
-::: {#fig-football-michigan}
-```{=html}
-<div class="ew-embed" data-network="football.gml" data-params="labelOnly=Michigan"></div>
-```
-
-The same network with Michigan labelled, among the Big Ten teams (teal) at
-the bottom.
-:::
+Take one team. The University of Michigan plays in the Big Ten, the teal
+conference at the bottom of the figure.
 
 ::: {#fig-football-michigan-games}
 ```{=html}
