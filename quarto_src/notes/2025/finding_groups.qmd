@@ -114,12 +114,13 @@ answer.
 
 ::: {#fig-football-modularity}
 ```{=html}
-<div class="ew-embed" data-network="football.gml" data-params="run=modularity"></div>
+<div class="ew-embed" data-network="football.gml" data-params="colorAttr=default&run=modularity"></div>
 ```
 
-Press **Run modularity** to color the teams by the groups modularity
-maximization finds, without being told the conferences. The figure reports
-how many groups it found and their $Q$; **Show conferences** goes back.
+The teams start uncolored. Press **Run modularity** to color them by the
+groups modularity maximization finds, without being told the conferences.
+The figure reports how many groups it found and their $Q$; **Show
+conferences** then colors the real conferences for comparison.
 :::
 
 Run it in [Figure @fig-football-modularity]. It finds 10 groups with
@@ -170,7 +171,7 @@ high $Q$ can never find them.
 
 ::: {#fig-pollinator-modularity}
 ```{=html}
-<div class="ew-embed" data-network="pollinator.gml" data-params="sizeAttr=uniform&edgeWidth=uniform&edgeOpacity=0.45&run=modularity"></div>
+<div class="ew-embed" data-network="pollinator.gml" data-params="sizeAttr=uniform&edgeWidth=uniform&edgeOpacity=0.45&colorAttr=default&run=modularity"></div>
 ```
 
 Modularity maximization on the plant-pollinator network.
