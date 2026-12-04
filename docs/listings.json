@@ -1,16 +1,5 @@
 [
   {
-    "listing": "/demos.html",
-    "items": [
-      "/demos/wikiguess.html",
-      "/demos/world_cup.html",
-      "/demos/metropolis_hastings.html",
-      "/demos/relativity.html",
-      "/demos/game_of_life.html",
-      "/demos/chaos_sampler.html"
-    ]
-  },
-  {
     "listing": "/notes.html",
     "items": [
       "/notes/2025/mutual_information_bias.html",
@@ -25,5 +14,16 @@
   {
     "listing": "/code.html",
     "items": []
+  },
+  {
+    "listing": "/demos.html",
+    "items": [
+      "/demos/wikiguess.html",
+      "/demos/world_cup.html",
+      "/demos/metropolis_hastings.html",
+      "/demos/relativity.html",
+      "/demos/game_of_life.html",
+      "/demos/chaos_sampler.html"
+    ]
   }
 ]

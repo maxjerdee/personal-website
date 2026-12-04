@@ -5,7 +5,7 @@ graph [
   source "https://doi.org/10.2307/4077659"
   layout "coord"
   colorAttr "default"
-  sizeAttr "degree"
+  sizeAttr "uniform"
   labelAttr "label"
   edgeScale 1.6
   edgeOpacity 0.233
@@ -20,7 +20,9 @@ graph [
   keyEdgeFull "A &#8594; B: A pecks B (A dominates B)"
   keyStyle "graphical"
   colorFixed "#a28444"
-  sizeScale 2.0
+  sizeScale 2.5
+  nodeShape "chicken"
+  nodeIcon "chicken"
   node [ id 1  label "Hen 2"  bt_score 1.67022  x 568.9  y 94 ]
   node [ id 2  label "Hen 1"  bt_score 1.75469  x 357.8  y 60 ]
   node [ id 3  label "Hen 3"  bt_score 1.60910  x 232.8  y 128 ]

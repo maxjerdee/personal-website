@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- A hen, facing left. Original drawing for edgewise (CC0).
+       As a node icon (nodeShape "chicken"): the currentColor path is the body,
+       filled with the node's colour; the other paths are fixed details drawn
+       over it. Beziers only, no arcs. -->
+  <path fill="currentColor" d="M30 17
+    C37 17 42 22 42 30
+    C42 37 44 42 50 44
+    C58 47 66 44 71 37
+    C71 29 73 22 77 17
+    C79 23 81 22 85 18
+    C85 25 87 28 92 28
+    C90 36 89 42 88 48
+    C86 66 74 79 56 81
+    L42 81
+    C29 80 20 71 20 59
+    C20 50 23 45 22 40
+    C21 37 19 33 20 28
+    C21 21 25 17 30 17 Z"/>
+  <!-- wing -->
+  <path fill="#ffffff" fill-opacity="0.3" d="M43 53 C53 47 68 49 73 57 C69 68 56 71 46 65 C50 61 49 57 43 53 Z"/>
+  <!-- comb -->
+  <path fill="#d7352b" d="M23 21 C21 14 27 11 29 16 C29 9 36 9 36 15 C39 11 44 14 40 21 C35 19 28 19 23 21 Z"/>
+  <!-- wattle -->
+  <path fill="#d7352b" d="M20 32 C18 37 22 40 24 35 C23 34 21 33 20 32 Z"/>
+  <!-- beak -->
+  <path fill="#f0a020" d="M21 25 L11 29 L21 32 Z"/>
+  <!-- eye -->
+  <circle fill="#222222" cx="28" cy="26" r="2.2"/>
+  <!-- legs -->
+  <path fill="#f0a020" d="M42 80 L45 80 L45 90 L50 93 L49 95 L44 92.5 L39 95 L38 93 L42 90 Z"/>
+  <path fill="#f0a020" d="M56 80 L59 80 L59 90 L64 93 L63 95 L58 92.5 L53 95 L52 93 L56 90 Z"/>
+</svg>

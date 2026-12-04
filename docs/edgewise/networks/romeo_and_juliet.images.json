@@ -1,0 +1,58 @@
+{
+  "Romeo": {
+    "file": "images/romeo/romeo.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Romeo_and_juliet_brown.jpg",
+    "sourceTitle": "Romeo",
+    "license": "Public domain",
+    "artist": "Ford Madox Brown"
+  },
+  "Benvolio": {
+    "file": "images/romeo/benvolio.JPG",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benvolio.JPG",
+    "sourceTitle": "Benvolio",
+    "license": "FAL",
+    "artist": "Brian Macdonald"
+  },
+  "Mercutio": {
+    "file": "images/romeo/mercutio.png",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Death_of_Mercutio.png",
+    "sourceTitle": "Mercutio",
+    "license": "Public domain",
+    "artist": "Edwin Austin Abbey"
+  },
+  "Tybalt": {
+    "file": "images/romeo/tybalt.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prince_Albert,_Prince_Consort,_consort_of_Victoria,_Queen_of_the_United_Kingdom_(1819-61)_-_Romeo_and_Tybalt_-_RCIN_403734_-_Royal_Collection.jpg",
+    "sourceTitle": "Tybalt",
+    "license": "Public domain",
+    "artist": "Prince Albert of Saxe-Coburg and Gotha"
+  },
+  "Juliet": {
+    "file": "images/romeo/juliet.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frank_Bernard_Dicksee_-_Romeo_and_Juliet,_1884.jpg",
+    "sourceTitle": "Juliet",
+    "license": "Public domain",
+    "artist": "Frank Bernard Dicksee"
+  },
+  "Nurse": {
+    "file": "images/romeo/nurse.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smirke-JulietNurse.jpg",
+    "sourceTitle": "Nurse (Romeo and Juliet)",
+    "license": "Public domain",
+    "artist": "engraving by James Parker (1750–1805) after painting by Robert Smirke (1752–1845)"
+  },
+  "Paris": {
+    "file": "images/romeo/paris.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Leighton_-_The_feigned_death_of_Juliet_-_Google_Art_Project.jpg",
+    "sourceTitle": "Count Paris",
+    "license": "Public domain",
+    "artist": "Frederic Leighton"
+  },
+  "Capulet": {
+    "file": "images/romeo/capulet.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:\"Ромео_и_Джульетта\".jpg",
+    "sourceTitle": "\"Ромео и Джульетта\".jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Школа Балета"
+  }
+}

@@ -12,6 +12,7 @@ graph [
   title "Chicago Neighborhoods"
   sublabel "77 neighborhoods &#183; adjacency"
   category "Geographic"
+  more 1
   order 18
   keyNodeShort "Neighborhood"
   keyNodeFull "Neighborhood (community area), positioned at its true geographic centroid"

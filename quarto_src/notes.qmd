@@ -17,6 +17,8 @@ listing:
         - "!notes/2025/network_hierarchies.qmd"
         - "!notes/2025/network_representation.qmd"
         - "!notes/2025/finding_groups.qmd"
+        # The community-hierarchy explainer, up for the author to try live.
+        - "!notes/drafts/community_hierarchy_model.qmd"
         - path: assets/pdf/Thesis.pdf
           title: "PhD Thesis"
           description: "Inference and Information in Network Structure"

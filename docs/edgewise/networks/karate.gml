@@ -13,7 +13,6 @@ graph [
   sublabel "34 nodes &#183; 2 groups"
   category "Social"
   order 0
-  default 1
   keyNodeShort "Club member"
   keyNodeFull "Karate club member, colored by which faction they joined after the club split"
   keyEdgeShort "Interaction"

@@ -95,7 +95,7 @@
       // fall back to basic BT (original pairwise_ko) when matches-only matrix isn't in the file
       matches: DATA.pairwise_ko_matches ?? DATA.pairwise_ko,
     };
-    // Default active matrix: grouped hierarchy (ds), falling back to basic BT
+    // Default active matrix: community-hierarchy (ds), falling back to basic BT
     DATA.pairwise_ko = DATA.pairwise_ko_ds ?? DATA.pairwise_ko;
 
     document.getElementById('last-updated').textContent =

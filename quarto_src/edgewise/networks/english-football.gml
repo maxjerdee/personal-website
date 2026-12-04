@@ -7,18 +7,19 @@ graph [
   multigraph 1
   layout "coord"
   colorAttr "tier"
-  sizeAttr "degree"
+  sizeAttr "uniform"
   sizeScale 1.0
   labelAttr "none"
   edgeScale 0.5
   edgeOpacity 0.35
   coordXAttr "league"
-  coordYAttr "ds_score"
+  coordYAttr "ch_score"
   fitPanX -0.03
   fitPanY -0.03
   title "English Football"
   sublabel "426 nodes &#183; directed &#183; 19 leagues"
   category "Social"
+  more 1
   order 27
   keyNodeShort "Club"
   keyNodeFull "Football club, colored by league tier"
@@ -30,7 +31,7 @@ graph [
     x 134.55
     y 93.94
     label "Barnsley"
-    ds_score 2.76897
+    ch_score 2.76897
     league "league-one"
     tier "3"
   ]
@@ -39,7 +40,7 @@ graph [
     x 177.75
     y 26.44
     label "Reading"
-    ds_score 3.26963
+    ch_score 3.26963
     league "league-one"
     tier "3"
   ]
@@ -48,7 +49,7 @@ graph [
     x 173.32
     y 95.59
     label "Rotherham United"
-    ds_score 2.60183
+    ch_score 2.60183
     league "league-one"
     tier "3"
   ]
@@ -57,7 +58,7 @@ graph [
     x 216.03
     y 29.13
     label "Wycombe Wanderers"
-    ds_score 3.61031
+    ch_score 3.61031
     league "league-one"
     tier "3"
   ]
@@ -66,7 +67,7 @@ graph [
     x 241.05
     y -5.03
     label "Bristol Rovers"
-    ds_score 2.09083
+    ch_score 2.09083
     league "league-one"
     tier "3"
   ]
@@ -75,7 +76,7 @@ graph [
     x 118.83
     y 60.64
     label "Burton Albion"
-    ds_score 2.35054
+    ch_score 2.35054
     league "league-one"
     tier "3"
   ]
@@ -84,7 +85,7 @@ graph [
     x 195.88
     y 62.84
     label "Cambridge United"
-    ds_score 1.9588
+    ch_score 1.9588
     league "league-one"
     tier "3"
   ]
@@ -93,7 +94,7 @@ graph [
     x 255.44
     y 104.64
     label "Charlton Athletic"
-    ds_score 3.54502
+    ch_score 3.54502
     league "league-one"
     tier "3"
   ]
@@ -102,7 +103,7 @@ graph [
     x 213.48
     y 98.15
     label "Shrewsbury Town"
-    ds_score 1.6853
+    ch_score 1.6853
     league "league-one"
     tier "3"
   ]
@@ -111,7 +112,7 @@ graph [
     x 232.13
     y 136.23
     label "Peterborough United"
-    ds_score 2.49957
+    ch_score 2.49957
     league "league-one"
     tier "3"
   ]
@@ -120,7 +121,7 @@ graph [
     x 191.94
     y 129.86
     label "Bolton Wanderers"
-    ds_score 2.87657
+    ch_score 2.87657
     league "league-one"
     tier "3"
   ]
@@ -129,7 +130,7 @@ graph [
     x 158.92
     y -10.04
     label "Northampton Town"
-    ds_score 2.41276
+    ch_score 2.41276
     league "league-one"
     tier "3"
   ]
@@ -138,7 +139,7 @@ graph [
     x 200.04
     y -7.77
     label "Exeter City"
-    ds_score 2.76184
+    ch_score 2.76184
     league "league-one"
     tier "3"
   ]
@@ -147,7 +148,7 @@ graph [
     x 138.58
     y 23.99
     label "Crawley Town"
-    ds_score 2.19189
+    ch_score 2.19189
     league "league-one"
     tier "3"
   ]
@@ -156,7 +157,7 @@ graph [
     x 275.55
     y 70.69
     label "Lincoln City"
-    ds_score 2.83217
+    ch_score 2.83217
     league "league-one"
     tier "3"
   ]
@@ -165,7 +166,7 @@ graph [
     x 151.62
     y 126.17
     label "Stockport County"
-    ds_score 3.68825
+    ch_score 3.68825
     league "league-one"
     tier "3"
   ]
@@ -174,7 +175,7 @@ graph [
     x 204.03
     y 168.74
     label "Wrexham"
-    ds_score 3.71746
+    ch_score 3.71746
     league "league-one"
     tier "3"
   ]
@@ -183,7 +184,7 @@ graph [
     x 162.67
     y 165.65
     label "Blackpool"
-    ds_score 3.05487
+    ch_score 3.05487
     league "league-one"
     tier "3"
   ]
@@ -192,7 +193,7 @@ graph [
     x 112.09
     y -265.74
     label "AFC Bournemouth"
-    ds_score 5.69876
+    ch_score 5.69876
     league "premier-league"
     tier "1"
   ]
@@ -201,7 +202,7 @@ graph [
     x 170.05
     y -228.21
     label "Nottingham Forest"
-    ds_score 5.95744
+    ch_score 5.95744
     league "premier-league"
     tier "1"
   ]
@@ -210,7 +211,7 @@ graph [
     x 149.37
     y -197.75
     label "Fulham"
-    ds_score 5.54349
+    ch_score 5.54349
     league "premier-league"
     tier "1"
   ]
@@ -219,7 +220,7 @@ graph [
     x 92.43
     y -164.9
     label "Everton"
-    ds_score 5.41483
+    ch_score 5.41483
     league "premier-league"
     tier "1"
   ]
@@ -228,7 +229,7 @@ graph [
     x 146.46
     y -254.32
     label "Leicester City"
-    ds_score 4.32522
+    ch_score 4.32522
     league "premier-league"
     tier "1"
   ]
@@ -237,7 +238,7 @@ graph [
     x 184.59
     y -129.77
     label "Newcastle United"
-    ds_score 5.97655
+    ch_score 5.97655
     league "premier-league"
     tier "1"
   ]
@@ -246,7 +247,7 @@ graph [
     x 181.22
     y -265.01
     label "Wolverhampton Wanderers"
-    ds_score 5.07419
+    ch_score 5.07419
     league "premier-league"
     tier "1"
   ]
@@ -255,7 +256,7 @@ graph [
     x 147.13
     y -290.11
     label "Southampton"
-    ds_score 3.68189
+    ch_score 3.68189
     league "premier-league"
     tier "1"
   ]
@@ -264,7 +265,7 @@ graph [
     x 167.15
     y -163.16
     label "Tottenham Hotspur"
-    ds_score 4.8295
+    ch_score 4.8295
     league "premier-league"
     tier "1"
   ]
@@ -273,7 +274,7 @@ graph [
     x 204.68
     y -161.77
     label "Crystal Palace"
-    ds_score 5.77494
+    ch_score 5.77494
     league "premier-league"
     tier "1"
   ]
@@ -282,7 +283,7 @@ graph [
     x 76.36
     y -200.62
     label "Manchester United"
-    ds_score 5.17678
+    ch_score 5.17678
     league "premier-league"
     tier "1"
   ]
@@ -291,7 +292,7 @@ graph [
     x 112.48
     y -194.95
     label "West Ham United"
-    ds_score 5.13426
+    ch_score 5.13426
     league "premier-league"
     tier "1"
   ]
@@ -300,7 +301,7 @@ graph [
     x 127.87
     y -228.05
     label "Arsenal"
-    ds_score 6.47958
+    ch_score 6.47958
     league "premier-league"
     tier "1"
   ]
@@ -309,7 +310,7 @@ graph [
     x 130.52
     y -164.93
     label "Manchester City"
-    ds_score 6.32013
+    ch_score 6.32013
     league "premier-league"
     tier "1"
   ]
@@ -318,7 +319,7 @@ graph [
     x 205.88
     y -237.13
     label "Ipswich Town"
-    ds_score 4.37682
+    ch_score 4.37682
     league "premier-league"
     tier "1"
   ]
@@ -327,7 +328,7 @@ graph [
     x 157.3
     y 61.29
     label "Birmingham City"
-    ds_score 4.58673
+    ch_score 4.58673
     league "league-one"
     tier "3"
   ]
@@ -336,7 +337,7 @@ graph [
     x 234.04
     y 65.8
     label "Huddersfield Town"
-    ds_score 2.72927
+    ch_score 2.72927
     league "league-one"
     tier "3"
   ]
@@ -345,7 +346,7 @@ graph [
     x 258.49
     y 31.38
     label "Leyton Orient"
-    ds_score 3.20328
+    ch_score 3.20328
     league "league-one"
     tier "3"
   ]
@@ -354,7 +355,7 @@ graph [
     x 97.17
     y 25.41
     label "Mansfield Town"
-    ds_score 2.51147
+    ch_score 2.51147
     league "league-one"
     tier "3"
   ]
@@ -363,7 +364,7 @@ graph [
     x 110.97
     y 127.58
     label "Stevenage"
-    ds_score 2.56945
+    ch_score 2.56945
     league "league-one"
     tier "3"
   ]
@@ -372,7 +373,7 @@ graph [
     x 93.66
     y 89
     label "Wigan Athletic"
-    ds_score 2.77201
+    ch_score 2.77201
     league "league-one"
     tier "3"
   ]
@@ -381,7 +382,7 @@ graph [
     x 347.76
     y -351.19
     label "Blackburn Rovers"
-    ds_score 3.08508
+    ch_score 3.08508
     league "championship"
     tier "2"
   ]
@@ -390,7 +391,7 @@ graph [
     x 240.04
     y -373.33
     label "Bristol City"
-    ds_score 3.24439
+    ch_score 3.24439
     league "championship"
     tier "2"
   ]
@@ -399,7 +400,7 @@ graph [
     x 312.33
     y -357.23
     label "Cardiff City"
-    ds_score 2.52207
+    ch_score 2.52207
     league "championship"
     tier "2"
   ]
@@ -408,7 +409,7 @@ graph [
     x 284.93
     y -328.8
     label "Derby County"
-    ds_score 2.56399
+    ch_score 2.56399
     league "championship"
     tier "2"
   ]
@@ -417,7 +418,7 @@ graph [
     x 328.24
     y -387.14
     label "Luton Town"
-    ds_score 2.49134
+    ch_score 2.49134
     league "championship"
     tier "2"
   ]
@@ -426,7 +427,7 @@ graph [
     x 353.7
     y -422.14
     label "Middlesbrough"
-    ds_score 2.95679
+    ch_score 2.95679
     league "championship"
     tier "2"
   ]
@@ -435,7 +436,7 @@ graph [
     x 296.2
     y -292.03
     label "Millwall"
-    ds_score 3.17163
+    ch_score 3.17163
     league "championship"
     tier "2"
   ]
@@ -444,7 +445,7 @@ graph [
     x 290.47
     y -397.24
     label "Queens Park Rangers"
-    ds_score 2.77444
+    ch_score 2.77444
     league "championship"
     tier "2"
   ]
@@ -453,7 +454,7 @@ graph [
     x 277.3
     y -437.34
     label "Sheffield Wednesday"
-    ds_score 2.85939
+    ch_score 2.85939
     league "championship"
     tier "2"
   ]
@@ -462,7 +463,7 @@ graph [
     x 210.62
     y -395.53
     label "Swansea City"
-    ds_score 2.86375
+    ch_score 2.86375
     league "championship"
     tier "2"
   ]
@@ -471,7 +472,7 @@ graph [
     x 270.41
     y -258.05
     label "Preston North End"
-    ds_score 2.84587
+    ch_score 2.84587
     league "championship"
     tier "2"
   ]
@@ -480,7 +481,7 @@ graph [
     x 337.25
     y -282.24
     label "Hull City"
-    ds_score 2.53775
+    ch_score 2.53775
     league "championship"
     tier "2"
   ]
@@ -489,7 +490,7 @@ graph [
     x 315.98
     y -427.62
     label "Sunderland"
-    ds_score 3.38528
+    ch_score 3.38528
     league "championship"
     tier "2"
   ]
@@ -498,7 +499,7 @@ graph [
     x 249.58
     y -408.94
     label "Watford"
-    ds_score 2.73607
+    ch_score 2.73607
     league "championship"
     tier "2"
   ]
@@ -507,7 +508,7 @@ graph [
     x 385.63
     y -347.26
     label "West Bromwich Albion"
-    ds_score 3.13086
+    ch_score 3.13086
     league "championship"
     tier "2"
   ]
@@ -516,7 +517,7 @@ graph [
     x 271.81
     y -364.5
     label "Norwich City"
-    ds_score 2.85115
+    ch_score 2.85115
     league "championship"
     tier "2"
   ]
@@ -525,7 +526,7 @@ graph [
     x 256.94
     y -295.38
     label "Plymouth Argyle"
-    ds_score 2.63983
+    ch_score 2.63983
     league "championship"
     tier "2"
   ]
@@ -534,7 +535,7 @@ graph [
     x 311.08
     y -252.11
     label "Leeds United"
-    ds_score 4.25904
+    ch_score 4.25904
     league "championship"
     tier "2"
   ]
@@ -543,7 +544,7 @@ graph [
     x 207.21
     y -352.48
     label "Oxford United"
-    ds_score 2.65629
+    ch_score 2.65629
     league "championship"
     tier "2"
   ]
@@ -552,7 +553,7 @@ graph [
     x 362.78
     y -313.89
     label "Portsmouth"
-    ds_score 2.65495
+    ch_score 2.65495
     league "championship"
     tier "2"
   ]
@@ -561,7 +562,7 @@ graph [
     x 91.62
     y -234.97
     label "Brentford"
-    ds_score 5.52122
+    ch_score 5.52122
     league "premier-league"
     tier "1"
   ]
@@ -570,7 +571,7 @@ graph [
     x 147.84
     y -130.31
     label "Chelsea"
-    ds_score 6.14494
+    ch_score 6.14494
     league "premier-league"
     tier "1"
   ]
@@ -579,7 +580,7 @@ graph [
     x 185.23
     y -195.47
     label "Brighton &#38; Hove Albion"
-    ds_score 6.06969
+    ch_score 6.06969
     league "premier-league"
     tier "1"
   ]
@@ -588,7 +589,7 @@ graph [
     x 246.63
     y -336.49
     label "Coventry City"
-    ds_score 3.15739
+    ch_score 3.15739
     league "championship"
     tier "2"
   ]
@@ -597,7 +598,7 @@ graph [
     x 368.88
     y -384.85
     label "Stoke City"
-    ds_score 2.68858
+    ch_score 2.68858
     league "championship"
     tier "2"
   ]
@@ -606,7 +607,7 @@ graph [
     x 322.27
     y -321.48
     label "Sheffield United"
-    ds_score 3.84699
+    ch_score 3.84699
     league "championship"
     tier "2"
   ]
@@ -615,7 +616,7 @@ graph [
     x 214.52
     y -309.39
     label "Burnley"
-    ds_score 4.37551
+    ch_score 4.37551
     league "championship"
     tier "2"
   ]
@@ -624,7 +625,7 @@ graph [
     x 223.09
     y -202.62
     label "Aston Villa"
-    ds_score 6.15978
+    ch_score 6.15978
     league "premier-league"
     tier "1"
   ]
@@ -633,7 +634,7 @@ graph [
     x 110.43
     y -132.01
     label "Liverpool"
-    ds_score 6.70319
+    ch_score 6.70319
     league "premier-league"
     tier "1"
   ]
@@ -642,7 +643,7 @@ graph [
     x 434.19
     y 71.7
     label "AFC Sudbury"
-    ds_score -0.0731271
+    ch_score -0.0731271
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -651,7 +652,7 @@ graph [
     x 462.42
     y 9.6
     label "Lowestoft Town"
-    ds_score -0.492762
+    ch_score -0.492762
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -660,7 +661,7 @@ graph [
     x 374.4
     y 121.48
     label "AFC Telford United"
-    ds_score 0.937994
+    ch_score 0.937994
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -669,7 +670,7 @@ graph [
     x 339.87
     y 110.72
     label "Barwell"
-    ds_score -0.165486
+    ch_score -0.165486
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -678,7 +679,7 @@ graph [
     x 309.52
     y 83.92
     label "Bromsgrove Sporting"
-    ds_score -0.0401982
+    ch_score -0.0401982
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -687,7 +688,7 @@ graph [
     x 399.3
     y 58.3
     label "Halesowen Town"
-    ds_score 0.827989
+    ch_score 0.827989
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -696,7 +697,7 @@ graph [
     x 432.42
     y 35.72
     label "Hitchin Town"
-    ds_score -0.655701
+    ch_score -0.655701
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -705,7 +706,7 @@ graph [
     x 441.67
     y 107.9
     label "Royston Town"
-    ds_score 0.399982
+    ch_score 0.399982
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -714,7 +715,7 @@ graph [
     x 336.53
     y 58.56
     label "Stratford Town"
-    ds_score 0.604297
+    ch_score 0.604297
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -723,7 +724,7 @@ graph [
     x 333.3
     y 18.84
     label "Alvechurch"
-    ds_score 0.125964
+    ch_score 0.125964
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -732,7 +733,7 @@ graph [
     x 404.29
     y 95.86
     label "Biggleswade Town"
-    ds_score -0.771768
+    ch_score -0.771768
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -741,7 +742,7 @@ graph [
     x 399.48
     y 19.23
     label "Redditch United"
-    ds_score 0.0228525
+    ch_score 0.0228525
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -750,7 +751,7 @@ graph [
     x 333.25
     y 149.29
     label "Spalding United"
-    ds_score 0.656045
+    ch_score 0.656045
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -759,7 +760,7 @@ graph [
     x 366.35
     y 37.49
     label "St Ives Town"
-    ds_score -0.00140609
+    ch_score -0.00140609
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -768,7 +769,7 @@ graph [
     x 304.14
     y 43.44
     label "Stamford"
-    ds_score 0.608362
+    ch_score 0.608362
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -777,7 +778,7 @@ graph [
     x 365.75
     y -1.83
     label "Stourbridge"
-    ds_score 0.376569
+    ch_score 0.376569
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -786,7 +787,7 @@ graph [
     x 408.86
     y 134.46
     label "Bishop's Stortford"
-    ds_score 0.097314
+    ch_score 0.097314
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -795,7 +796,7 @@ graph [
     x 652.27
     y -161.71
     label "Brentwood Town"
-    ds_score -0.527048
+    ch_score -0.527048
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -804,7 +805,7 @@ graph [
     x 690.8
     y -171.05
     label "Basildon United"
-    ds_score -2.81201
+    ch_score -2.81201
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -813,7 +814,7 @@ graph [
     x 749.56
     y -257.74
     label "Bury Town"
-    ds_score -0.687186
+    ch_score -0.687186
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -822,7 +823,7 @@ graph [
     x 687
     y -274.38
     label "Grays Athletic"
-    ds_score -1.34013
+    ch_score -1.34013
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -831,7 +832,7 @@ graph [
     x 664.11
     y -198.16
     label "Heybridge Swifts"
-    ds_score -1.92877
+    ch_score -1.92877
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -840,7 +841,7 @@ graph [
     x 700.36
     y -208.59
     label "Witham Town"
-    ds_score -1.2593
+    ch_score -1.2593
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -849,7 +850,7 @@ graph [
     x 769.17
     y -195.13
     label "Tilbury"
-    ds_score -1.22768
+    ch_score -1.22768
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -858,7 +859,7 @@ graph [
     x 729.64
     y -184.65
     label "Felixstowe &#38; Walton United"
-    ds_score -0.685153
+    ch_score -0.685153
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -867,7 +868,7 @@ graph [
     x 759.91
     y -157.07
     label "Gorleston"
-    ds_score -1.17691
+    ch_score -1.17691
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -876,7 +877,7 @@ graph [
     x 723.78
     y -281.86
     label "Maldon &#38; Tiptree"
-    ds_score -1.80707
+    ch_score -1.80707
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -885,7 +886,7 @@ graph [
     x 804.83
     y -209.54
     label "Wroxham"
-    ds_score -2.14278
+    ch_score -2.14278
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -894,7 +895,7 @@ graph [
     x 712.69
     y -248.3
     label "Ipswich Wanderers"
-    ds_score -2.79551
+    ch_score -2.79551
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -903,7 +904,7 @@ graph [
     x 786.69
     y -270.69
     label "Redbridge"
-    ds_score -1.65581
+    ch_score -1.65581
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -912,7 +913,7 @@ graph [
     x 648.97
     y -267.03
     label "Walthamstow"
-    ds_score -1.41433
+    ch_score -1.41433
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -921,7 +922,7 @@ graph [
     x 663.54
     y -301.75
     label "Cambridge City"
-    ds_score -1.5501
+    ch_score -1.5501
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -930,7 +931,7 @@ graph [
     x 776.63
     y -234.17
     label "Concord Rangers"
-    ds_score -2.01643
+    ch_score -2.01643
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -939,7 +940,7 @@ graph [
     x 636.47
     y -227.9
     label "Haringey Borough"
-    ds_score -2.02262
+    ch_score -2.02262
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -948,7 +949,7 @@ graph [
     x 757.69
     y -296.9
     label "Mildenhall Town"
-    ds_score -1.96462
+    ch_score -1.96462
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -957,7 +958,7 @@ graph [
     x 739.58
     y -220.2
     label "Newmarket Town"
-    ds_score -2.12903
+    ch_score -2.12903
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -966,7 +967,7 @@ graph [
     x 700.9
     y -311.11
     label "Sporting Bengal United"
-    ds_score -2.955
+    ch_score -2.955
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -975,7 +976,7 @@ graph [
     x 720.99
     y -146.25
     label "Waltham Abbey"
-    ds_score -0.838816
+    ch_score -0.838816
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -984,7 +985,7 @@ graph [
     x 676.46
     y -237.85
     label "Brightlingsea Regent"
-    ds_score -1.04575
+    ch_score -1.04575
     league "isthmian-football-league-north-division"
     tier "8"
   ]
@@ -993,7 +994,7 @@ graph [
     x 861.53
     y 20.04
     label "Aveley"
-    ds_score -1.04399
+    ch_score -1.04399
     league "national-league-south"
     tier "6"
   ]
@@ -1002,7 +1003,7 @@ graph [
     x 808.6
     y 116.04
     label "Enfield Town"
-    ds_score -0.445422
+    ch_score -0.445422
     league "national-league-south"
     tier "6"
   ]
@@ -1011,7 +1012,7 @@ graph [
     x 823.89
     y 33.82
     label "Hornchurch"
-    ds_score 0.226466
+    ch_score 0.226466
     league "national-league-south"
     tier "6"
   ]
@@ -1020,7 +1021,7 @@ graph [
     x 902.4
     y 150.66
     label "Bath City"
-    ds_score 0.0252205
+    ch_score 0.0252205
     league "national-league-south"
     tier "6"
   ]
@@ -1029,7 +1030,7 @@ graph [
     x 815.18
     y 150.08
     label "Maidstone United"
-    ds_score 0.814048
+    ch_score 0.814048
     league "national-league-south"
     tier "6"
   ]
@@ -1038,7 +1039,7 @@ graph [
     x 854.46
     y 60.19
     label "St Albans City"
-    ds_score -0.352451
+    ch_score -0.352451
     league "national-league-south"
     tier "6"
   ]
@@ -1047,7 +1048,7 @@ graph [
     x 844.36
     y 102.98
     label "Tonbridge Angels"
-    ds_score 0.0348024
+    ch_score 0.0348024
     league "national-league-south"
     tier "6"
   ]
@@ -1056,7 +1057,7 @@ graph [
     x 957.6
     y 107.86
     label "Welling United"
-    ds_score -0.839876
+    ch_score -0.839876
     league "national-league-south"
     tier "6"
   ]
@@ -1065,7 +1066,7 @@ graph [
     x 881.11
     y 123.48
     label "Boreham Wood"
-    ds_score 1.00304
+    ch_score 1.00304
     league "national-league-south"
     tier "6"
   ]
@@ -1074,7 +1075,7 @@ graph [
     x 784.22
     y 50.32
     label "Chelmsford City"
-    ds_score 0.235885
+    ch_score 0.235885
     league "national-league-south"
     tier "6"
   ]
@@ -1083,7 +1084,7 @@ graph [
     x 840.27
     y 186.43
     label "Chesham United"
-    ds_score 0.104059
+    ch_score 0.104059
     league "national-league-south"
     tier "6"
   ]
@@ -1092,7 +1093,7 @@ graph [
     x 890.68
     y 46.76
     label "Dorking Wanderers"
-    ds_score 0.9233
+    ch_score 0.9233
     league "national-league-south"
     tier "6"
   ]
@@ -1101,7 +1102,7 @@ graph [
     x 918.91
     y 114.91
     label "Farnborough"
-    ds_score 0.0320167
+    ch_score 0.0320167
     league "national-league-south"
     tier "6"
   ]
@@ -1110,7 +1111,7 @@ graph [
     x 900.91
     y 9.79
     label "Salisbury"
-    ds_score -0.382733
+    ch_score -0.382733
     league "national-league-south"
     tier "6"
   ]
@@ -1119,7 +1120,7 @@ graph [
     x 732.38
     y 144.4
     label "Canvey Island"
-    ds_score -2.00637
+    ch_score -2.00637
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1128,7 +1129,7 @@ graph [
     x 736.73
     y 211.48
     label "Hashtag United"
-    ds_score -1.21947
+    ch_score -1.21947
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1137,7 +1138,7 @@ graph [
     x 796.54
     y 239.42
     label "Bognor Regis Town"
-    ds_score -2.47184
+    ch_score -2.47184
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1146,7 +1147,7 @@ graph [
     x 766.98
     y 310.42
     label "Carshalton Athletic"
-    ds_score -0.943373
+    ch_score -0.943373
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1155,7 +1156,7 @@ graph [
     x 812.93
     y 207
     label "Cray Wanderers"
-    ds_score -1.33117
+    ch_score -1.33117
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1164,7 +1165,7 @@ graph [
     x 792.22
     y 176.96
     label "Hastings United"
-    ds_score -2.34946
+    ch_score -2.34946
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1173,7 +1174,7 @@ graph [
     x 752.74
     y 177.49
     label "Lewes"
-    ds_score -1.37338
+    ch_score -1.37338
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1182,7 +1183,7 @@ graph [
     x 821.36
     y 267.55
     label "Chatham Town"
-    ds_score -1.15188
+    ch_score -1.15188
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1191,7 +1192,7 @@ graph [
     x 679.48
     y 246.57
     label "Cheshunt"
-    ds_score -1.82292
+    ch_score -1.82292
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1200,7 +1201,7 @@ graph [
     x 772.19
     y 208.19
     label "Whitehawk"
-    ds_score -1.88714
+    ch_score -1.88714
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1209,7 +1210,7 @@ graph [
     x 674.86
     y 184.9
     label "Bowers &#38; Pitsea"
-    ds_score -2.66144
+    ch_score -2.66144
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1218,7 +1219,7 @@ graph [
     x 743.61
     y 278.57
     label "Cray Valley PM"
-    ds_score -0.620237
+    ch_score -0.620237
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1227,7 +1228,7 @@ graph [
     x 759.22
     y 241.8
     label "Dover Athletic"
-    ds_score -0.864066
+    ch_score -0.864066
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1236,7 +1237,7 @@ graph [
     x 837.5
     y 232.61
     label "Hendon"
-    ds_score -2.07566
+    ch_score -2.07566
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1245,7 +1246,7 @@ graph [
     x 722.37
     y 244.93
     label "Folkestone Invicta"
-    ds_score -1.51088
+    ch_score -1.51088
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1254,7 +1255,7 @@ graph [
     x 726.82
     y 311.36
     label "Dulwich Hamlet"
-    ds_score -2.01724
+    ch_score -2.01724
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1263,7 +1264,7 @@ graph [
     x 715.57
     y 178.46
     label "Wingate &#38; Finchley"
-    ds_score -1.39713
+    ch_score -1.39713
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1272,7 +1273,7 @@ graph [
     x 782.31
     y 271.9
     label "Chichester City"
-    ds_score -0.905827
+    ch_score -0.905827
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1281,7 +1282,7 @@ graph [
     x 806.33
     y 304.05
     label "Dartford"
-    ds_score -0.468901
+    ch_score -0.468901
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1290,7 +1291,7 @@ graph [
     x 699.94
     y 214.84
     label "Potters Bar Town"
-    ds_score -1.56229
+    ch_score -1.56229
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1299,7 +1300,7 @@ graph [
     x 446.42
     y 148.6
     label "Banbury United"
-    ds_score 0.246836
+    ch_score 0.246836
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -1308,7 +1309,7 @@ graph [
     x 366.19
     y 82.41
     label "Harborough Town"
-    ds_score 0.891602
+    ch_score 0.891602
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -1317,7 +1318,7 @@ graph [
     x 300.07
     y 122.17
     label "Kettering Town"
-    ds_score 1.17048
+    ch_score 1.17048
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -1326,7 +1327,7 @@ graph [
     x 467.54
     y 51.01
     label "Leiston"
-    ds_score 0.441985
+    ch_score 0.441985
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -1335,7 +1336,7 @@ graph [
     x 631.92
     y 26.58
     label "Enfield"
-    ds_score -3.01242
+    ch_score -3.01242
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -1344,7 +1345,7 @@ graph [
     x 585.34
     y 68.77
     label "Aylesbury United"
-    ds_score -3.30411
+    ch_score -3.30411
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -1353,7 +1354,7 @@ graph [
     x 657.07
     y 52.76
     label "Barton Rovers"
-    ds_score -1.85581
+    ch_score -1.85581
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -1362,7 +1363,7 @@ graph [
     x 557.3
     y 39.93
     label "Berkhamsted"
-    ds_score -1.3666
+    ch_score -1.3666
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -1371,7 +1372,7 @@ graph [
     x 595.45
     y 34.29
     label "Biggleswade"
-    ds_score -2.47603
+    ch_score -2.47603
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -1380,7 +1381,7 @@ graph [
     x 644.06
     y -6.86
     label "Hadley"
-    ds_score -2.06752
+    ch_score -2.06752
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -1389,7 +1390,7 @@ graph [
     x 667.86
     y 19.85
     label "Hertford Town"
-    ds_score -3.019
+    ch_score -3.019
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -1398,7 +1399,7 @@ graph [
     x 638.46
     y 123.46
     label "Kidlington"
-    ds_score -3.91693
+    ch_score -3.91693
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -1407,7 +1408,7 @@ graph [
     x 569.77
     y 5.15
     label "Kings Langley"
-    ds_score -3.46472
+    ch_score -3.46472
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -1416,7 +1417,7 @@ graph [
     x 621.16
     y 58.66
     label "North Leigh"
-    ds_score -4.754
+    ch_score -4.754
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -1425,7 +1426,7 @@ graph [
     x 601.53
     y 131.45
     label "Northwood"
-    ds_score -3.50092
+    ch_score -3.50092
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -1434,7 +1435,7 @@ graph [
     x 646.87
     y 87.12
     label "Stotfold"
-    ds_score -3.43657
+    ch_score -3.43657
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -1443,7 +1444,7 @@ graph [
     x 583.83
     y -30.96
     label "Ware"
-    ds_score -2.58487
+    ch_score -2.58487
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -1452,7 +1453,7 @@ graph [
     x 680.74
     y -15.21
     label "Leighton Town"
-    ds_score -2.52076
+    ch_score -2.52076
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -1461,7 +1462,7 @@ graph [
     x 770.54
     y 144.36
     label "Billericay Town"
-    ds_score -0.455934
+    ch_score -0.455934
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1470,7 +1471,7 @@ graph [
     x 883.38
     y 87.71
     label "Chippenham Town"
-    ds_score -0.0974091
+    ch_score -0.0974091
     league "national-league-south"
     tier "6"
   ]
@@ -1479,7 +1480,7 @@ graph [
     x 931.95
     y 34.94
     label "Hampton &#38; Richmond Borough"
-    ds_score -0.345405
+    ch_score -0.345405
     league "national-league-south"
     tier "6"
   ]
@@ -1488,7 +1489,7 @@ graph [
     x 778.77
     y 93.13
     label "Truro City"
-    ds_score 1.01076
+    ch_score 1.01076
     league "national-league-south"
     tier "6"
   ]
@@ -1497,7 +1498,7 @@ graph [
     x 818.1
     y 77.6
     label "Weston-super-Mare"
-    ds_score 0.631811
+    ch_score 0.631811
     league "national-league-south"
     tier "6"
   ]
@@ -1506,7 +1507,7 @@ graph [
     x 880.09
     y 181.78
     label "Weymouth"
-    ds_score -0.773858
+    ch_score -0.773858
     league "national-league-south"
     tier "6"
   ]
@@ -1515,7 +1516,7 @@ graph [
     x 702.72
     y 278.93
     label "Horsham"
-    ds_score -0.319827
+    ch_score -0.319827
     league "isthmian-football-league-premier-division"
     tier "7"
   ]
@@ -1524,7 +1525,7 @@ graph [
     x 919.95
     y 75.59
     label "Hemel Hempstead Town"
-    ds_score 0.0581332
+    ch_score 0.0581332
     league "national-league-south"
     tier "6"
   ]
@@ -1533,7 +1534,7 @@ graph [
     x 941.55
     y 146.59
     label "Torquay United"
-    ds_score 1.00843
+    ch_score 1.00843
     league "national-league-south"
     tier "6"
   ]
@@ -1542,7 +1543,7 @@ graph [
     x 922.8
     y 184.82
     label "Worthing"
-    ds_score 1.00276
+    ch_score 1.00276
     league "national-league-south"
     tier "6"
   ]
@@ -1551,7 +1552,7 @@ graph [
     x 735.32
     y 407.02
     label "Margate"
-    ds_score -0.728595
+    ch_score -0.728595
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1560,7 +1561,7 @@ graph [
     x 693.99
     y 410.75
     label "Merstham"
-    ds_score -1.07911
+    ch_score -1.07911
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1569,7 +1570,7 @@ graph [
     x 791.21
     y 537.51
     label "Herne Bay"
-    ds_score -2.27938
+    ch_score -2.27938
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1578,7 +1579,7 @@ graph [
     x 682.6
     y 551.24
     label "Beckenham Town"
-    ds_score -1.34946
+    ch_score -1.34946
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1587,7 +1588,7 @@ graph [
     x 753.65
     y 440.79
     label "Broadbridge Heath"
-    ds_score -2.02408
+    ch_score -2.02408
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1596,7 +1597,7 @@ graph [
     x 767.33
     y 476.72
     label "Deal Town"
-    ds_score -1.75756
+    ch_score -1.75756
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1605,7 +1606,7 @@ graph [
     x 729.12
     y 505.63
     label "East Grinstead Town"
-    ds_score -2.54691
+    ch_score -2.54691
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1614,7 +1615,7 @@ graph [
     x 714.58
     y 537.36
     label "Eastbourne Town"
-    ds_score -2.18169
+    ch_score -2.18169
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1623,7 +1624,7 @@ graph [
     x 692.52
     y 512.11
     label "Erith Town"
-    ds_score -2.12765
+    ch_score -2.12765
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1632,7 +1633,7 @@ graph [
     x 737.96
     y 473.73
     label "Hythe Town"
-    ds_score -3.47486
+    ch_score -3.47486
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1641,7 +1642,7 @@ graph [
     x 750.42
     y 542.95
     label "Lancing"
-    ds_score -3.46939
+    ch_score -3.46939
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1650,7 +1651,7 @@ graph [
     x 714.3
     y 440.62
     label "Littlehampton Town"
-    ds_score -2.54434
+    ch_score -2.54434
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1659,7 +1660,7 @@ graph [
     x 799.81
     y 497.43
     label "AFC Croydon Athletic"
-    ds_score -1.98706
+    ch_score -1.98706
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1668,7 +1669,7 @@ graph [
     x 730.56
     y 573.99
     label "Ashford United"
-    ds_score -2.0092
+    ch_score -2.0092
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1677,7 +1678,7 @@ graph [
     x 673.96
     y 445.8
     label "Burgess Hill Town"
-    ds_score -0.605219
+    ch_score -0.605219
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1686,7 +1687,7 @@ graph [
     x 764.56
     y 510.84
     label "Phoenix Sports"
-    ds_score -2.82861
+    ch_score -2.82861
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1695,7 +1696,7 @@ graph [
     x 659.76
     y 483.97
     label "Ramsgate"
-    ds_score 0.153333
+    ch_score 0.153333
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1704,7 +1705,7 @@ graph [
     x 794.45
     y 459.65
     label "Sheppey United"
-    ds_score -1.85055
+    ch_score -1.85055
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1713,7 +1714,7 @@ graph [
     x 656.29
     y 523.39
     label "Steyning Town Community"
-    ds_score -3.3092
+    ch_score -3.3092
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1722,7 +1723,7 @@ graph [
     x 698.87
     y 477.23
     label "Three Bridges"
-    ds_score -1.83496
+    ch_score -1.83496
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1731,7 +1732,7 @@ graph [
     x 749.19
     y 673.44
     label "Leatherhead"
-    ds_score -2.22327
+    ch_score -2.22327
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1740,7 +1741,7 @@ graph [
     x 706.71
     y 729.23
     label "Ashford Town (Middx)"
-    ds_score -3.51183
+    ch_score -3.51183
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1749,7 +1750,7 @@ graph [
     x 692.86
     y 772.57
     label "Binfield"
-    ds_score -3.39009
+    ch_score -3.39009
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1758,7 +1759,7 @@ graph [
     x 779.84
     y 699.78
     label "Hanworth Villa"
-    ds_score -2.08505
+    ch_score -2.08505
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1767,7 +1768,7 @@ graph [
     x 670.96
     y 742.1
     label "Southall"
-    ds_score -3.10365
+    ch_score -3.10365
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1776,7 +1777,7 @@ graph [
     x 772.36
     y 838.92
     label "Sutton Common Rovers"
-    ds_score -3.87124
+    ch_score -3.87124
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1785,7 +1786,7 @@ graph [
     x 710.71
     y 808.89
     label "Ascot United"
-    ds_score -2.0824
+    ch_score -2.0824
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1794,7 +1795,7 @@ graph [
     x 803.02
     y 766.27
     label "Badshot Lea"
-    ds_score -4.41939
+    ch_score -4.41939
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1803,7 +1804,7 @@ graph [
     x 750.72
     y 809.83
     label "Guernsey"
-    ds_score -3.41851
+    ch_score -3.41851
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1812,7 +1813,7 @@ graph [
     x 766.9
     y 775.42
     label "Hartley Wintney"
-    ds_score -2.69408
+    ch_score -2.69408
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1821,7 +1822,7 @@ graph [
     x 674.4
     y 808.83
     label "Metropolitan Police"
-    ds_score -3.38814
+    ch_score -3.38814
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1830,7 +1831,7 @@ graph [
     x 810.4
     y 726.8
     label "South Park (Reigate)"
-    ds_score -3.14509
+    ch_score -3.14509
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1839,7 +1840,7 @@ graph [
     x 726.63
     y 782.21
     label "Farnham Town"
-    ds_score -1.19149
+    ch_score -1.19149
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1848,7 +1849,7 @@ graph [
     x 774.96
     y 737.69
     label "Harrow Borough"
-    ds_score -3.11399
+    ch_score -3.11399
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1857,7 +1858,7 @@ graph [
     x 693.23
     y 840.81
     label "Horndean"
-    ds_score -3.37092
+    ch_score -3.37092
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1866,7 +1867,7 @@ graph [
     x 743.83
     y 710.55
     label "Kingstonian"
-    ds_score -2.22861
+    ch_score -2.22861
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1875,7 +1876,7 @@ graph [
     x 735.16
     y 748.36
     label "Rayners Lane"
-    ds_score -2.7187
+    ch_score -2.7187
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1884,7 +1885,7 @@ graph [
     x 712.44
     y 689.82
     label "Hayes &#38; Yeading United"
-    ds_score -2.13784
+    ch_score -2.13784
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1893,7 +1894,7 @@ graph [
     x 788.55
     y 803.5
     label "Moneyfields"
-    ds_score -2.27107
+    ch_score -2.27107
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1902,7 +1903,7 @@ graph [
     x 732.29
     y 840.76
     label "Uxbridge"
-    ds_score -2.10245
+    ch_score -2.10245
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1911,7 +1912,7 @@ graph [
     x 676.3
     y 705.35
     label "Westfield"
-    ds_score -2.93611
+    ch_score -2.93611
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -1920,7 +1921,7 @@ graph [
     x 771.83
     y 573.42
     label "Sevenoaks Town"
-    ds_score -1.80172
+    ch_score -1.80172
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1929,7 +1930,7 @@ graph [
     x 785.78
     y 420.79
     label "Sittingbourne"
-    ds_score -0.205948
+    ch_score -0.205948
     league "isthmian-football-league-south-east-division"
     tier "8"
   ]
@@ -1938,7 +1939,7 @@ graph [
     x 960.35
     y 67.46
     label "Eastbourne Borough"
-    ds_score 0.977282
+    ch_score 0.977282
     league "national-league-south"
     tier "6"
   ]
@@ -1947,7 +1948,7 @@ graph [
     x 853.96
     y 146.91
     label "Slough Town"
-    ds_score -0.0193295
+    ch_score -0.0193295
     league "national-league-south"
     tier "6"
   ]
@@ -1956,7 +1957,7 @@ graph [
     x 834.27
     y 511.78
     label "Chertsey Town"
-    ds_score -1.49154
+    ch_score -1.49154
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -1965,7 +1966,7 @@ graph [
     x 973.7
     y 486.97
     label "Basingstoke Town"
-    ds_score -1.44804
+    ch_score -1.44804
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -1974,7 +1975,7 @@ graph [
     x 896.51
     y 554.18
     label "Bracknell Town"
-    ds_score -1.596
+    ch_score -1.596
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -1983,7 +1984,7 @@ graph [
     x 888.49
     y 388.14
     label "Marlow"
-    ds_score -2.66973
+    ch_score -2.66973
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -1992,7 +1993,7 @@ graph [
     x 888.85
     y 425.98
     label "Hanwell Town"
-    ds_score -1.10908
+    ch_score -1.10908
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -2001,7 +2002,7 @@ graph [
     x 935.49
     y 495.89
     label "Frome Town"
-    ds_score -1.79833
+    ch_score -1.79833
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -2010,7 +2011,7 @@ graph [
     x 866.92
     y 487
     label "Gloucester City"
-    ds_score -0.459699
+    ch_score -0.459699
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -2019,7 +2020,7 @@ graph [
     x 868.19
     y 527.14
     label "Hungerford Town"
-    ds_score -1.07009
+    ch_score -1.07009
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -2028,7 +2029,7 @@ graph [
     x 902.38
     y 467.33
     label "Poole Town"
-    ds_score -1.47111
+    ch_score -1.47111
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -2037,7 +2038,7 @@ graph [
     x 958.58
     y 422.29
     label "Sholing"
-    ds_score -1.3463
+    ch_score -1.3463
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -2046,7 +2047,7 @@ graph [
     x 829.51
     y 473.67
     label "Taunton Town"
-    ds_score -0.959778
+    ch_score -0.959778
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -2055,7 +2056,7 @@ graph [
     x 919.24
     y 434.72
     label "Tiverton Town"
-    ds_score -1.58324
+    ch_score -1.58324
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -2064,7 +2065,7 @@ graph [
     x 945.03
     y 463.2
     label "Winchester City"
-    ds_score -1.5112
+    ch_score -1.5112
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -2073,7 +2074,7 @@ graph [
     x 823.65
     y 432.43
     label "Gosport Borough"
-    ds_score -1.2089
+    ch_score -1.2089
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -2082,7 +2083,7 @@ graph [
     x 960.06
     y 384.76
     label "Wimborne Town"
-    ds_score -1.1296
+    ch_score -1.1296
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -2091,7 +2092,7 @@ graph [
     x 654.16
     y 775.74
     label "Raynes Park Vale"
-    ds_score -2.54607
+    ch_score -2.54607
     league "isthmian-football-league-south-central-division"
     tier "8"
   ]
@@ -2100,7 +2101,7 @@ graph [
     x 856.45
     y 408.8
     label "Dorchester Town"
-    ds_score -0.422276
+    ch_score -0.422276
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -2109,7 +2110,7 @@ graph [
     x 608.51
     y -1.29
     label "AFC Dunstable"
-    ds_score -3.06281
+    ch_score -3.06281
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -2118,7 +2119,7 @@ graph [
     x 694.36
     y 45.26
     label "Welwyn Garden City"
-    ds_score -2.68214
+    ch_score -2.68214
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -2127,7 +2128,7 @@ graph [
     x 611.81
     y 94.98
     label "Beaconsfield Town"
-    ds_score -3.0031
+    ch_score -3.0031
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -2136,7 +2137,7 @@ graph [
     x 622.71
     y -37.43
     label "Leverstock Green"
-    ds_score -3.30516
+    ch_score -3.30516
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -2145,7 +2146,7 @@ graph [
     x 549.73
     y 75.71
     label "Flackwell Heath"
-    ds_score -1.68369
+    ch_score -1.68369
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -2154,7 +2155,7 @@ graph [
     x 983.57
     y 451.02
     label "Swindon Supermarine"
-    ds_score -1.72273
+    ch_score -1.72273
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -2163,7 +2164,7 @@ graph [
     x 926.78
     y 534.35
     label "AFC Totton"
-    ds_score -0.0461708
+    ch_score -0.0461708
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -2172,7 +2173,7 @@ graph [
     x 923.72
     y 399.78
     label "Havant &#38; Waterlooville"
-    ds_score -0.558696
+    ch_score -0.558696
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -2181,7 +2182,7 @@ graph [
     x 901.01
     y 505.51
     label "Plymouth Parkway"
-    ds_score -1.35514
+    ch_score -1.35514
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -2190,7 +2191,7 @@ graph [
     x 861.8
     y 448.31
     label "Walton &#38; Hersham"
-    ds_score -0.181382
+    ch_score -0.181382
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -2199,7 +2200,7 @@ graph [
     x 963.41
     y 521.85
     label "Merthyr Town"
-    ds_score 0.069755
+    ch_score 0.069755
     league "southern-football-league-premier-south-division"
     tier "7"
   ]
@@ -2208,7 +2209,7 @@ graph [
     x 683.5
     y 81.94
     label "Thame United"
-    ds_score -2.11385
+    ch_score -2.11385
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -2217,7 +2218,7 @@ graph [
     x 507.63
     y 657.32
     label "Thatcham Town"
-    ds_score -2.24934
+    ch_score -2.24934
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -2226,7 +2227,7 @@ graph [
     x 538.36
     y 550.37
     label "Melksham Town"
-    ds_score -1.21575
+    ch_score -1.21575
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -2235,7 +2236,7 @@ graph [
     x 524.93
     y 624.21
     label "Bideford"
-    ds_score -1.52263
+    ch_score -1.52263
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -2244,7 +2245,7 @@ graph [
     x 593.15
     y 552.87
     label "Bishops Cleeve"
-    ds_score -0.809038
+    ch_score -0.809038
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -2253,7 +2254,7 @@ graph [
     x 593.52
     y 711.17
     label "Bristol Manor Farm"
-    ds_score -1.57225
+    ch_score -1.57225
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -2262,7 +2263,7 @@ graph [
     x 529.3
     y 687.89
     label "Cinderford Town"
-    ds_score -2.60704
+    ch_score -2.60704
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -2271,7 +2272,7 @@ graph [
     x 563.83
     y 619.63
     label "Didcot Town"
-    ds_score -1.58251
+    ch_score -1.58251
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -2280,7 +2281,7 @@ graph [
     x 485.6
     y 585.94
     label "Evesham United"
-    ds_score -0.781339
+    ch_score -0.781339
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -2289,7 +2290,7 @@ graph [
     x 542.85
     y 653.13
     label "Helston Athletic"
-    ds_score -2.1388
+    ch_score -2.1388
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -2298,7 +2299,7 @@ graph [
     x 600.32
     y 590.83
     label "Larkhall Athletic"
-    ds_score -1.98568
+    ch_score -1.98568
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -2307,7 +2308,7 @@ graph [
     x 487.92
     y 625.03
     label "Malvern Town"
-    ds_score -0.913134
+    ch_score -0.913134
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -2316,7 +2317,7 @@ graph [
     x 580.63
     y 655.72
     label "Shaftesbury"
-    ds_score -2.04307
+    ch_score -2.04307
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -2325,7 +2326,7 @@ graph [
     x 601.7
     y 627.81
     label "Tavistock"
-    ds_score -1.90448
+    ch_score -1.90448
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -2334,7 +2335,7 @@ graph [
     x 471.08
     y 660.78
     label "Willand Rovers"
-    ds_score -1.65404
+    ch_score -1.65404
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -2343,7 +2344,7 @@ graph [
     x 159.94
     y 648.63
     label "AFC Wimbledon"
-    ds_score 2.01971
+    ch_score 2.01971
     league "league-two"
     tier "4"
   ]
@@ -2352,7 +2353,7 @@ graph [
     x 146.54
     y 570.68
     label "Accrington Stanley"
-    ds_score 1.35099
+    ch_score 1.35099
     league "league-two"
     tier "4"
   ]
@@ -2361,7 +2362,7 @@ graph [
     x 241.31
     y 508.83
     label "Doncaster Rovers"
-    ds_score 2.47346
+    ch_score 2.47346
     league "league-two"
     tier "4"
   ]
@@ -2370,7 +2371,7 @@ graph [
     x 220.89
     y 616.38
     label "Gillingham"
-    ds_score 1.56934
+    ch_score 1.56934
     league "league-two"
     tier "4"
   ]
@@ -2379,7 +2380,7 @@ graph [
     x 236.03
     y 652.07
     label "Swindon Town"
-    ds_score 1.79941
+    ch_score 1.79941
     league "league-two"
     tier "4"
   ]
@@ -2388,7 +2389,7 @@ graph [
     x 220.64
     y 580.36
     label "Fleetwood Town"
-    ds_score 1.65418
+    ch_score 1.65418
     league "league-two"
     tier "4"
   ]
@@ -2397,7 +2398,7 @@ graph [
     x 182.87
     y 614.16
     label "Cheltenham Town"
-    ds_score 1.64453
+    ch_score 1.64453
     league "league-two"
     tier "4"
   ]
@@ -2406,7 +2407,7 @@ graph [
     x 258.4
     y 627.36
     label "Crewe Alexandra"
-    ds_score 1.69554
+    ch_score 1.69554
     league "league-two"
     tier "4"
   ]
@@ -2415,7 +2416,7 @@ graph [
     x 222.58
     y 689.21
     label "Milton Keynes Dons"
-    ds_score 1.28702
+    ch_score 1.28702
     league "league-two"
     tier "4"
   ]
@@ -2424,7 +2425,7 @@ graph [
     x 324.18
     y 573.28
     label "Morecambe"
-    ds_score 0.818167
+    ch_score 0.818167
     league "league-two"
     tier "4"
   ]
@@ -2433,7 +2434,7 @@ graph [
     x 298.03
     y 610.05
     label "Bradford City"
-    ds_score 2.15938
+    ch_score 2.15938
     league "league-two"
     tier "4"
   ]
@@ -2442,7 +2443,7 @@ graph [
     x 142.01
     y 612.11
     label "Carlisle United"
-    ds_score 0.981074
+    ch_score 0.981074
     league "league-two"
     tier "4"
   ]
@@ -2451,7 +2452,7 @@ graph [
     x 262.37
     y 682.41
     label "Colchester United"
-    ds_score 1.88273
+    ch_score 1.88273
     league "league-two"
     tier "4"
   ]
@@ -2460,7 +2461,7 @@ graph [
     x 289.14
     y 651.09
     label "Grimsby Town"
-    ds_score 1.73601
+    ch_score 1.73601
     league "league-two"
     tier "4"
   ]
@@ -2469,7 +2470,7 @@ graph [
     x 198.74
     y 502.68
     label "Harrogate Town"
-    ds_score 1.47058
+    ch_score 1.47058
     league "league-two"
     tier "4"
   ]
@@ -2478,7 +2479,7 @@ graph [
     x 184.25
     y 575.01
     label "Newport County"
-    ds_score 1.18893
+    ch_score 1.18893
     league "league-two"
     tier "4"
   ]
@@ -2487,7 +2488,7 @@ graph [
     x 199.18
     y 647.83
     label "Tranmere Rovers"
-    ds_score 1.32222
+    ch_score 1.32222
     league "league-two"
     tier "4"
   ]
@@ -2496,7 +2497,7 @@ graph [
     x 180.93
     y 684.78
     label "Barrow"
-    ds_score 1.57619
+    ch_score 1.57619
     league "league-two"
     tier "4"
   ]
@@ -2505,7 +2506,7 @@ graph [
     x 248.44
     y 548.2
     label "Notts County"
-    ds_score 1.99101
+    ch_score 1.99101
     league "league-two"
     tier "4"
   ]
@@ -2514,7 +2515,7 @@ graph [
     x 170.02
     y 535.18
     label "Salford City"
-    ds_score 2.03103
+    ch_score 2.03103
     league "league-two"
     tier "4"
   ]
@@ -2523,7 +2524,7 @@ graph [
     x 286.23
     y 531.58
     label "Chesterfield"
-    ds_score 1.91546
+    ch_score 1.91546
     league "league-two"
     tier "4"
   ]
@@ -2532,7 +2533,7 @@ graph [
     x 249.89
     y 591.52
     label "Port Vale"
-    ds_score 2.26907
+    ch_score 2.26907
     league "league-two"
     tier "4"
   ]
@@ -2541,7 +2542,7 @@ graph [
     x 211.04
     y 542.78
     label "Walsall"
-    ds_score 2.24275
+    ch_score 2.24275
     league "league-two"
     tier "4"
   ]
@@ -2550,7 +2551,7 @@ graph [
     x 286.45
     y 571.37
     label "Bromley"
-    ds_score 1.93274
+    ch_score 1.93274
     league "league-two"
     tier "4"
   ]
@@ -2559,7 +2560,7 @@ graph [
     x 287.77
     y 451.7
     label "Rochdale"
-    ds_score 1.5484
+    ch_score 1.5484
     league "national-league"
     tier "5"
   ]
@@ -2568,7 +2569,7 @@ graph [
     x 267.26
     y 413.79
     label "Hartlepool United"
-    ds_score 1.15659
+    ch_score 1.15659
     league "national-league"
     tier "5"
   ]
@@ -2577,7 +2578,7 @@ graph [
     x 323.43
     y 316.01
     label "Sutton United"
-    ds_score 1.15823
+    ch_score 1.15823
     league "national-league"
     tier "5"
   ]
@@ -2586,7 +2587,7 @@ graph [
     x 285.64
     y 305.05
     label "Dagenham &#38; Redbridge"
-    ds_score 1.04346
+    ch_score 1.04346
     league "national-league"
     tier "5"
   ]
@@ -2595,7 +2596,7 @@ graph [
     x 296.38
     y 383.29
     label "Eastleigh"
-    ds_score 1.11858
+    ch_score 1.11858
     league "national-league"
     tier "5"
   ]
@@ -2604,7 +2605,7 @@ graph [
     x 336.13
     y 394.3
     label "AFC Fylde"
-    ds_score 0.326267
+    ch_score 0.326267
     league "national-league"
     tier "5"
   ]
@@ -2613,7 +2614,7 @@ graph [
     x 324.09
     y 355.82
     label "Aldershot Town"
-    ds_score 1.04454
+    ch_score 1.04454
     league "national-league"
     tier "5"
   ]
@@ -2622,7 +2623,7 @@ graph [
     x 305.52
     y 418.1
     label "Altrincham"
-    ds_score 1.26122
+    ch_score 1.26122
     league "national-league"
     tier "5"
   ]
@@ -2631,7 +2632,7 @@ graph [
     x 220.39
     y 356.32
     label "Gateshead"
-    ds_score 1.2283
+    ch_score 1.2283
     league "national-league"
     tier "5"
   ]
@@ -2640,7 +2641,7 @@ graph [
     x 403.59
     y 356.59
     label "Maidenhead United"
-    ds_score 0.783429
+    ch_score 0.783429
     league "national-league"
     tier "5"
   ]
@@ -2649,7 +2650,7 @@ graph [
     x 358.37
     y 360.01
     label "Wealdstone"
-    ds_score 0.960699
+    ch_score 0.960699
     league "national-league"
     tier "5"
   ]
@@ -2658,7 +2659,7 @@ graph [
     x 398.85
     y 315.07
     label "Woking"
-    ds_score 1.1607
+    ch_score 1.1607
     league "national-league"
     tier "5"
   ]
@@ -2667,7 +2668,7 @@ graph [
     x 229.75
     y 397.54
     label "Boston United"
-    ds_score 0.872025
+    ch_score 0.872025
     league "national-league"
     tier "5"
   ]
@@ -2676,7 +2677,7 @@ graph [
     x 293.01
     y 342.25
     label "Braintree Town"
-    ds_score 0.980997
+    ch_score 0.980997
     league "national-league"
     tier "5"
   ]
@@ -2685,7 +2686,7 @@ graph [
     x 362.99
     y 426.85
     label "Ebbsfleet United"
-    ds_score -0.275136
+    ch_score -0.275136
     league "national-league"
     tier "5"
   ]
@@ -2694,7 +2695,7 @@ graph [
     x 331.99
     y 449.91
     label "FC Halifax Town"
-    ds_score 1.41343
+    ch_score 1.41343
     league "national-league"
     tier "5"
   ]
@@ -2703,7 +2704,7 @@ graph [
     x 358.31
     y 326.07
     label "Forest Green Rovers"
-    ds_score 1.9803
+    ch_score 1.9803
     league "national-league"
     tier "5"
   ]
@@ -2712,7 +2713,7 @@ graph [
     x 245.89
     y 290.56
     label "Tamworth"
-    ds_score 1.39086
+    ch_score 1.39086
     league "national-league"
     tier "5"
   ]
@@ -2721,7 +2722,7 @@ graph [
     x 374.52
     y 387.98
     label "Yeovil Town"
-    ds_score 0.886347
+    ch_score 0.886347
     league "national-league"
     tier "5"
   ]
@@ -2730,7 +2731,7 @@ graph [
     x 410.38
     y 409.87
     label "Solihull Moors"
-    ds_score 1.05657
+    ch_score 1.05657
     league "national-league"
     tier "5"
   ]
@@ -2739,7 +2740,7 @@ graph [
     x 261.15
     y 372.31
     label "Oldham Athletic"
-    ds_score 1.67088
+    ch_score 1.67088
     league "national-league"
     tier "5"
   ]
@@ -2748,7 +2749,7 @@ graph [
     x 252.15
     y 331.27
     label "Southend United"
-    ds_score 1.48646
+    ch_score 1.48646
     league "national-league"
     tier "5"
   ]
@@ -2757,7 +2758,7 @@ graph [
     x 354.02
     y 284.86
     label "Barnet"
-    ds_score 2.49698
+    ch_score 2.49698
     league "national-league"
     tier "5"
   ]
@@ -2766,7 +2767,7 @@ graph [
     x 313.01
     y 277.08
     label "York City"
-    ds_score 2.25851
+    ch_score 2.25851
     league "national-league"
     tier "5"
   ]
@@ -2775,7 +2776,7 @@ graph [
     x 40.73
     y 413.73
     label "Scunthorpe United"
-    ds_score 1.69818
+    ch_score 1.69818
     league "national-league-north"
     tier "6"
   ]
@@ -2784,7 +2785,7 @@ graph [
     x 80.02
     y 411.4
     label "Farsley Celtic"
-    ds_score -0.607501
+    ch_score -0.607501
     league "national-league-north"
     tier "6"
   ]
@@ -2793,7 +2794,7 @@ graph [
     x 103.58
     y 446.5
     label "Hereford"
-    ds_score 1.21965
+    ch_score 1.21965
     league "national-league-north"
     tier "6"
   ]
@@ -2802,7 +2803,7 @@ graph [
     x 144.6
     y 376.19
     label "Peterborough Sports"
-    ds_score 0.861694
+    ch_score 0.861694
     league "national-league-north"
     tier "6"
   ]
@@ -2811,7 +2812,7 @@ graph [
     x 16.04
     y 383.4
     label "Rushall Olympic"
-    ds_score -0.125412
+    ch_score -0.125412
     league "national-league-north"
     tier "6"
   ]
@@ -2820,7 +2821,7 @@ graph [
     x 121.53
     y 413.57
     label "Alfreton Town"
-    ds_score 0.779847
+    ch_score 0.779847
     league "national-league-north"
     tier "6"
   ]
@@ -2829,7 +2830,7 @@ graph [
     x 165.74
     y 415.12
     label "Brackley Town"
-    ds_score 1.76841
+    ch_score 1.76841
     league "national-league-north"
     tier "6"
   ]
@@ -2838,7 +2839,7 @@ graph [
     x 25.07
     y 542.98
     label "Chester"
-    ds_score 1.65095
+    ch_score 1.65095
     league "national-league-north"
     tier "6"
   ]
@@ -2847,7 +2848,7 @@ graph [
     x 25.75
     y 446.01
     label "Chorley"
-    ds_score 1.36154
+    ch_score 1.36154
     league "national-league-north"
     tier "6"
   ]
@@ -2856,7 +2857,7 @@ graph [
     x 83.81
     y 480.64
     label "Darlington"
-    ds_score 1.03254
+    ch_score 1.03254
     league "national-league-north"
     tier "6"
   ]
@@ -2865,7 +2866,7 @@ graph [
     x 119.8
     y 484.72
     label "King's Lynn Town"
-    ds_score 1.29871
+    ch_score 1.29871
     league "national-league-north"
     tier "6"
   ]
@@ -2874,7 +2875,7 @@ graph [
     x -2.99
     y 421.51
     label "Scarborough Athletic"
-    ds_score 0.893596
+    ch_score 0.893596
     league "national-league-north"
     tier "6"
   ]
@@ -2883,7 +2884,7 @@ graph [
     x 133.8
     y 525.42
     label "South Shields"
-    ds_score 0.413084
+    ch_score 0.413084
     league "national-league-north"
     tier "6"
   ]
@@ -2892,7 +2893,7 @@ graph [
     x 11.95
     y 503.78
     label "Southport"
-    ds_score 0.54127
+    ch_score 0.54127
     league "national-league-north"
     tier "6"
   ]
@@ -2901,7 +2902,7 @@ graph [
     x 43.7
     y 476.59
     label "Spennymoor Town"
-    ds_score 1.29925
+    ch_score 1.29925
     league "national-league-north"
     tier "6"
   ]
@@ -2910,7 +2911,7 @@ graph [
     x 95.83
     y 517.07
     label "Warrington Town"
-    ds_score -0.296667
+    ch_score -0.296667
     league "national-league-north"
     tier "6"
   ]
@@ -2919,7 +2920,7 @@ graph [
     x 65.71
     y 444.25
     label "Curzon Ashton"
-    ds_score 1.33235
+    ch_score 1.33235
     league "national-league-north"
     tier "6"
   ]
@@ -2928,7 +2929,7 @@ graph [
     x 58.57
     y 377.98
     label "Leamington"
-    ds_score 0.542805
+    ch_score 0.542805
     league "national-league-north"
     tier "6"
   ]
@@ -2937,7 +2938,7 @@ graph [
     x 70.34
     y 551.97
     label "Marine"
-    ds_score 0.601525
+    ch_score 0.601525
     league "national-league-north"
     tier "6"
   ]
@@ -2946,7 +2947,7 @@ graph [
     x 143.07
     y 449.74
     label "Needham Market"
-    ds_score -0.105136
+    ch_score -0.105136
     league "national-league-north"
     tier "6"
   ]
@@ -2955,7 +2956,7 @@ graph [
     x 52.5
     y 513.93
     label "Kidderminster Harriers"
-    ds_score 1.65402
+    ch_score 1.65402
     league "national-league-north"
     tier "6"
   ]
@@ -2964,7 +2965,7 @@ graph [
     x 163.04
     y 486.09
     label "Oxford City"
-    ds_score 0.470502
+    ch_score 0.470502
     league "national-league-north"
     tier "6"
   ]
@@ -2973,7 +2974,7 @@ graph [
     x -5.73
     y 467.05
     label "Radcliffe"
-    ds_score 0.475313
+    ch_score 0.475313
     league "national-league-north"
     tier "6"
   ]
@@ -2982,7 +2983,7 @@ graph [
     x 100.84
     y 376.86
     label "Buxton"
-    ds_score 1.17295
+    ch_score 1.17295
     league "national-league-north"
     tier "6"
   ]
@@ -2991,7 +2992,7 @@ graph [
     x -329.65
     y 352.96
     label "Bradford (Park Avenue)"
-    ds_score -0.957292
+    ch_score -0.957292
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3000,7 +3001,7 @@ graph [
     x -338.21
     y 386.26
     label "Bishop Auckland"
-    ds_score -1.05798
+    ch_score -1.05798
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3009,7 +3010,7 @@ graph [
     x -304.72
     y 378.15
     label "Bridlington Town"
-    ds_score -1.40193
+    ch_score -1.40193
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3018,7 +3019,7 @@ graph [
     x -275.29
     y 346.33
     label "Brighouse Town"
-    ds_score -1.1733
+    ch_score -1.1733
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3027,7 +3028,7 @@ graph [
     x -247.51
     y 320.29
     label "Carlton Town"
-    ds_score -0.363362
+    ch_score -0.363362
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3036,7 +3037,7 @@ graph [
     x -200.9
     y 374.09
     label "Cleethorpes Town"
-    ds_score 0.519232
+    ch_score 0.519232
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3045,7 +3046,7 @@ graph [
     x -232.99
     y 401.42
     label "Dunston"
-    ds_score -0.0316135
+    ch_score -0.0316135
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3054,7 +3055,7 @@ graph [
     x -275.19
     y 411.99
     label "Emley AFC"
-    ds_score -0.173771
+    ch_score -0.173771
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3063,7 +3064,7 @@ graph [
     x -278.49
     y 299.56
     label "Grimsby Borough"
-    ds_score -1.13174
+    ch_score -1.13174
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3072,7 +3073,7 @@ graph [
     x -375.69
     y 395.85
     label "Heaton Stannington"
-    ds_score -1.15964
+    ch_score -1.15964
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3081,7 +3082,7 @@ graph [
     x -365.43
     y 358.42
     label "North Ferriby"
-    ds_score -0.542076
+    ch_score -0.542076
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3090,7 +3091,7 @@ graph [
     x -268.53
     y 379.35
     label "Ossett United"
-    ds_score -1.24501
+    ch_score -1.24501
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3099,7 +3100,7 @@ graph [
     x -311.97
     y 414.74
     label "Pontefract Collieries"
-    ds_score -1.1512
+    ch_score -1.1512
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3108,7 +3109,7 @@ graph [
     x -236.47
     y 357.25
     label "Sheffield"
-    ds_score -1.7568
+    ch_score -1.7568
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3117,7 +3118,7 @@ graph [
     x -318.44
     y 290.2
     label "Sherwood Colliery"
-    ds_score -1.80071
+    ch_score -1.80071
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3126,7 +3127,7 @@ graph [
     x -325.83
     y 452.98
     label "Stocksbridge Park Steels"
-    ds_score -0.0769117
+    ch_score -0.0769117
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3135,7 +3136,7 @@ graph [
     x -345.17
     y 319.95
     label "Consett AFC"
-    ds_score -1.12228
+    ch_score -1.12228
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3144,7 +3145,7 @@ graph [
     x -287.58
     y 446.77
     label "Garforth Town"
-    ds_score -0.72797
+    ch_score -0.72797
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3153,7 +3154,7 @@ graph [
     x -350.84
     y 423.8
     label "Liversedge"
-    ds_score -1.68422
+    ch_score -1.68422
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3162,7 +3163,7 @@ graph [
     x 425.78
     y -5.3
     label "Bedford Town"
-    ds_score 1.03391
+    ch_score 1.03391
     league "southern-football-league-premier-central-division"
     tier "7"
   ]
@@ -3171,7 +3172,7 @@ graph [
     x -77.86
     y 483.14
     label "Guiseley"
-    ds_score 1.43015
+    ch_score 1.43015
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3180,7 +3181,7 @@ graph [
     x -138.8
     y 561.13
     label "Blyth Spartans"
-    ds_score -0.986593
+    ch_score -0.986593
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3189,7 +3190,7 @@ graph [
     x -109.37
     y 492.95
     label "FC United of Manchester"
-    ds_score 0.376917
+    ch_score 0.376917
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3198,7 +3199,7 @@ graph [
     x -96.16
     y 448.05
     label "Matlock Town"
-    ds_score 0.155026
+    ch_score 0.155026
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3207,7 +3208,7 @@ graph [
     x -126.15
     y 527.58
     label "Morpeth Town"
-    ds_score 0.813421
+    ch_score 0.813421
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3216,7 +3217,7 @@ graph [
     x -170.22
     y 462.47
     label "Warrington Rylands"
-    ds_score 0.554175
+    ch_score 0.554175
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3225,7 +3226,7 @@ graph [
     x -187.43
     y 498.04
     label "Whitby Town"
-    ds_score 0.300388
+    ch_score 0.300388
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3234,7 +3235,7 @@ graph [
     x -201.02
     y 535.31
     label "Bamber Bridge"
-    ds_score 0.295295
+    ch_score 0.295295
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3243,7 +3244,7 @@ graph [
     x -129.65
     y 464.49
     label "Basford United"
-    ds_score -0.244671
+    ch_score -0.244671
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3252,7 +3253,7 @@ graph [
     x -101.93
     y 555.71
     label "Hyde United"
-    ds_score 0.629013
+    ch_score 0.629013
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3261,7 +3262,7 @@ graph [
     x -147.69
     y 496.2
     label "Workington AFC"
-    ds_score 0.264123
+    ch_score 0.264123
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3270,7 +3271,7 @@ graph [
     x -88.63
     y 520.4
     label "Ilkeston Town"
-    ds_score 0.882789
+    ch_score 0.882789
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3279,7 +3280,7 @@ graph [
     x -113.63
     y 591.23
     label "Ashton United"
-    ds_score 0.940282
+    ch_score 0.940282
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3288,7 +3289,7 @@ graph [
     x -58.3
     y 435.36
     label "Gainsborough Trinity"
-    ds_score 0.91421
+    ch_score 0.91421
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3297,7 +3298,7 @@ graph [
     x -75.73
     y 586.49
     label "Hebburn Town"
-    ds_score 0.433106
+    ch_score 0.433106
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3306,7 +3307,7 @@ graph [
     x -176.16
     y 566.75
     label "Leek Town"
-    ds_score 0.340459
+    ch_score 0.340459
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3315,7 +3316,7 @@ graph [
     x -144.96
     y 428.11
     label "Mickleover"
-    ds_score -0.115351
+    ch_score -0.115351
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3324,7 +3325,7 @@ graph [
     x -162.34
     y 530.85
     label "Prescot Cables"
-    ds_score 0.514135
+    ch_score 0.514135
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3333,7 +3334,7 @@ graph [
     x -60.65
     y 550.4
     label "Stockton Town"
-    ds_score 1.18416
+    ch_score 1.18416
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3342,7 +3343,7 @@ graph [
     x -42.17
     y 472.54
     label "Worksop Town"
-    ds_score 1.47949
+    ch_score 1.47949
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3351,7 +3352,7 @@ graph [
     x -151.42
     y 595.88
     label "Lancaster City"
-    ds_score 0.414076
+    ch_score 0.414076
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3360,7 +3361,7 @@ graph [
     x -111.63
     y 183.28
     label "Chasetown"
-    ds_score -0.335016
+    ch_score -0.335016
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3369,7 +3370,7 @@ graph [
     x -43.05
     y 229.22
     label "Newcastle Town"
-    ds_score -0.858162
+    ch_score -0.858162
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3378,7 +3379,7 @@ graph [
     x -142.46
     y 123.48
     label "Avro"
-    ds_score -0.613334
+    ch_score -0.613334
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3387,7 +3388,7 @@ graph [
     x -142.71
     y 199.2
     label "Bootle"
-    ds_score -1.13009
+    ch_score -1.13009
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3396,7 +3397,7 @@ graph [
     x -143.75
     y 162.09
     label "City of Liverpool"
-    ds_score -2.60857
+    ch_score -2.60857
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3405,7 +3406,7 @@ graph [
     x -177.08
     y 216.67
     label "Clitheroe"
-    ds_score -0.851611
+    ch_score -0.851611
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3414,7 +3415,7 @@ graph [
     x -176.2
     y 139.43
     label "Hanley Town"
-    ds_score -2.1604
+    ch_score -2.1604
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3423,7 +3424,7 @@ graph [
     x -78.36
     y 167.01
     label "Kidsgrove Athletic"
-    ds_score -1.23324
+    ch_score -1.23324
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3432,7 +3433,7 @@ graph [
     x -147.97
     y 278.72
     label "Mossley"
-    ds_score -0.885872
+    ch_score -0.885872
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3441,7 +3442,7 @@ graph [
     x -175.65
     y 179.74
     label "Vauxhall Motors"
-    ds_score -0.369709
+    ch_score -0.369709
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3450,7 +3451,7 @@ graph [
     x -180.66
     y 255.04
     label "Widnes"
-    ds_score 0.155946
+    ch_score 0.155946
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3459,7 +3460,7 @@ graph [
     x -114.69
     y 260.54
     label "Witton Albion"
-    ds_score -1.11031
+    ch_score -1.11031
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3468,7 +3469,7 @@ graph [
     x -110.82
     y 147.71
     label "Runcorn Linnets"
-    ds_score -0.858311
+    ch_score -0.858311
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3477,7 +3478,7 @@ graph [
     x -113.86
     y 220.01
     label "Atherton Collieries"
-    ds_score -0.986532
+    ch_score -0.986532
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3486,7 +3487,7 @@ graph [
     x -210.26
     y 199
     label "Congleton Town"
-    ds_score -0.240124
+    ch_score -0.240124
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3495,7 +3496,7 @@ graph [
     x -80.52
     y 202.74
     label "Nantwich Town"
-    ds_score -0.791783
+    ch_score -0.791783
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3504,7 +3505,7 @@ graph [
     x -74.67
     y 129.15
     label "Stafford Rangers"
-    ds_score -0.849407
+    ch_score -0.849407
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3513,7 +3514,7 @@ graph [
     x -209.78
     y 160.48
     label "Wythenshawe"
-    ds_score -1.6574
+    ch_score -1.6574
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3522,7 +3523,7 @@ graph [
     x -80.01
     y 241.88
     label "Wythenshawe Town"
-    ds_score -1.22221
+    ch_score -1.22221
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3531,7 +3532,7 @@ graph [
     x -208.35
     y 328.23
     label "Belper Town"
-    ds_score -0.201024
+    ch_score -0.201024
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3540,7 +3541,7 @@ graph [
     x -306.76
     y 328.44
     label "Ashington AFC"
-    ds_score -1.16158
+    ch_score -1.16158
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3549,7 +3550,7 @@ graph [
     x -199.29
     y -38.45
     label "Sutton Coldfield Town"
-    ds_score -1.58945
+    ch_score -1.58945
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3558,7 +3559,7 @@ graph [
     x -233.27
     y -49.36
     label "Bedworth United"
-    ds_score -1.87988
+    ch_score -1.87988
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3567,7 +3568,7 @@ graph [
     x -166.12
     y -27.01
     label "Hinckley LRFC"
-    ds_score -1.30929
+    ch_score -1.30929
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3576,7 +3577,7 @@ graph [
     x -192.07
     y -3.11
     label "Boldmere St Michaels"
-    ds_score -1.66095
+    ch_score -1.66095
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3585,7 +3586,7 @@ graph [
     x -138.23
     y -50.57
     label "Coventry Sphinx"
-    ds_score -1.58006
+    ch_score -1.58006
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3594,7 +3595,7 @@ graph [
     x -226.2
     y -14.81
     label "AFC Rushden &#38; Diamonds"
-    ds_score -1.48348
+    ch_score -1.48348
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3603,7 +3604,7 @@ graph [
     x -148.12
     y 46.75
     label "Anstey Nomads"
-    ds_score -0.236477
+    ch_score -0.236477
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3612,7 +3613,7 @@ graph [
     x -130.19
     y -13.01
     label "Rugby Town"
-    ds_score -2.0468
+    ch_score -2.0468
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3621,7 +3622,7 @@ graph [
     x -214.31
     y 61.1
     label "Grantham Town"
-    ds_score -2.72398
+    ch_score -2.72398
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3630,7 +3631,7 @@ graph [
     x -207.31
     y -73.12
     label "Lye Town"
-    ds_score -2.44136
+    ch_score -2.44136
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3639,7 +3640,7 @@ graph [
     x -172.61
     y -61.9
     label "Loughborough Students"
-    ds_score -1.57511
+    ch_score -1.57511
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3648,7 +3649,7 @@ graph [
     x -256.99
     y 11.28
     label "Wellingborough Town"
-    ds_score -1.17534
+    ch_score -1.17534
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3657,7 +3658,7 @@ graph [
     x -240.34
     y -87.99
     label "Worcester City"
-    ds_score -0.720063
+    ch_score -0.720063
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3666,7 +3667,7 @@ graph [
     x -48.8
     y 512.66
     label "Macclesfield"
-    ds_score 2.46884
+    ch_score 2.46884
     league "northern-premier-league-premier-division"
     tier "7"
   ]
@@ -3675,7 +3676,7 @@ graph [
     x -248.24
     y 438.83
     label "Newton Aycliffe"
-    ds_score -0.192724
+    ch_score -0.192724
     league "northern-premier-league-east-division"
     tier "8"
   ]
@@ -3684,7 +3685,7 @@ graph [
     x -146.78
     y 237.52
     label "Trafford"
-    ds_score -0.776922
+    ch_score -0.776922
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3693,7 +3694,7 @@ graph [
     x -43.99
     y 187.24
     label "Hednesford Town"
-    ds_score 0.126701
+    ch_score 0.126701
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3702,7 +3703,7 @@ graph [
     x -107.97
     y 107.73
     label "Stalybridge Celtic"
-    ds_score -0.562552
+    ch_score -0.562552
     league "northern-premier-league-west-division"
     tier "8"
   ]
@@ -3711,7 +3712,7 @@ graph [
     x -158.45
     y 9.39
     label "Coleshill Town"
-    ds_score -1.33464
+    ch_score -1.33464
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3720,7 +3721,7 @@ graph [
     x -263.1
     y -24.6
     label "Quorn"
-    ds_score 0.591819
+    ch_score 0.591819
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3729,7 +3730,7 @@ graph [
     x -144.55
     y -87.96
     label "Shepshed Dynamo"
-    ds_score -1.4791
+    ch_score -1.4791
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3738,7 +3739,7 @@ graph [
     x -185.41
     y 35.7
     label "Long Eaton United"
-    ds_score -0.755283
+    ch_score -0.755283
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3747,7 +3748,7 @@ graph [
     x -268.6
     y -62.46
     label "Corby Town"
-    ds_score -0.293992
+    ch_score -0.293992
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3756,7 +3757,7 @@ graph [
     x -102.91
     y -38.18
     label "Darlaston Town"
-    ds_score -1.03106
+    ch_score -1.03106
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3765,7 +3766,7 @@ graph [
     x -221.55
     y 22.34
     label "Sporting Khalsa"
-    ds_score -0.986286
+    ch_score -0.986286
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3774,7 +3775,7 @@ graph [
     x -180.7
     y -99.65
     label "Racing Club Warwick"
-    ds_score -1.47151
+    ch_score -1.47151
     league "northern-premier-league-midlands-division"
     tier "8"
   ]
@@ -3783,7 +3784,7 @@ graph [
     x 613.24
     y 678.49
     label "Cribbs"
-    ds_score -2.55257
+    ch_score -2.55257
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -3792,7 +3793,7 @@ graph [
     x 493.79
     y 693.22
     label "Bashley"
-    ds_score -1.58184
+    ch_score -1.58184
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -3801,7 +3802,7 @@ graph [
     x 566.99
     y 687.11
     label "Bemerton Heath Harlequins"
-    ds_score -1.05385
+    ch_score -1.05385
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -3810,7 +3811,7 @@ graph [
     x 549.03
     y 721.5
     label "Falmouth Town"
-    ds_score -1.57532
+    ch_score -1.57532
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -3819,7 +3820,7 @@ graph [
     x 524.56
     y 586.92
     label "Mousehole AFC"
-    ds_score -1.09959
+    ch_score -1.09959
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -3828,7 +3829,7 @@ graph [
     x 637.09
     y 647.73
     label "Westbury United"
-    ds_score -1.61795
+    ch_score -1.61795
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -3837,7 +3838,7 @@ graph [
     x 575.03
     y 103.68
     label "Real Bedford"
-    ds_score -0.750659
+    ch_score -0.750659
     league "southern-football-league-division-one-central"
     tier "8"
   ]
@@ -3846,7 +3847,7 @@ graph [
     x 636.32
     y 608.68
     label "Exmouth Town"
-    ds_score -1.01223
+    ch_score -1.01223
     league "southern-football-league-division-one-south"
     tier "8"
   ]
@@ -3855,7 +3856,7 @@ graph [
     x 563.68
     y 580.82
     label "Yate Town"
-    ds_score -0.503874
+    ch_score -0.503874
     league "southern-football-league-division-one-south"
     tier "8"
   ]

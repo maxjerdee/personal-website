@@ -11,6 +11,7 @@ graph [
   title "Florentine Families"
   sublabel "15 nodes &#183; marriage alliances"
   category "Social"
+  more 1
   order 7
   keyNodeShort "Family"
   keyNodeFull "Florentine family, colored by faction"

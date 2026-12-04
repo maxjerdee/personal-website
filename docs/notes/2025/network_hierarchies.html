@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.26">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-11-19">
+<meta name="description" content="How directed networks reveal hierarchies, from football to pecking orders — with the networks live and explorable">
+
+<title>Network hierarchies – Max Jerdee</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../assets/images/icon.svg" rel="icon" type="image/svg+xml">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-b758ccaa5987ceb1b75504551e579abf.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-9eba827c03a25f87387b0d684d0d1449.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-a79e04359f6cf4a1d16769d03103769f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-9eba827c03a25f87387b0d684d0d1449.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SY1YC6MMLM"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-SY1YC6MMLM', { 'anonymize_ip': true});
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Max Jerdee</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../papers.html"> 
+<span class="menu-text">Papers</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../code.html"> 
+<span class="menu-text">Code</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../demos.html"> 
+<span class="menu-text">Demos</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../notes.html"> 
+<span class="menu-text">Notes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../assets/pdf/CV.pdf"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#hierarchy-structure" id="toc-hierarchy-structure" class="nav-link active" data-scroll-target="#hierarchy-structure">Hierarchy structure</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Network hierarchies</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">Review</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    How directed networks reveal hierarchies, from football to pecking orders — with the networks live and explorable
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">November 19, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<style>
+/*
+  Embedded edgewise figures: one place that knows where the explorer lives.
+
+  WHY THIS EXISTS. The embeds were written as
+  <iframe src="EDGEWISE_BASE/?embed=1&network=...">, with the base meant to be
+  substituted later. It never was, so five iframes in
+  notes/2025/network_structures_interactive.qmd pointed at a relative path called
+  "EDGEWISE_BASE" and rendered as nothing. A placeholder that has to be replaced
+  by hand in every file is a placeholder that stays.
+
+  Quarto's own var shortcodes are not expanded inside a raw ```{=html} block,
+  which is what every embed has to be, so the substitution happens in the browser.
+
+  NOTE ON THIS COMMENT. It is a CSS comment, not an HTML one. A leading HTML
+  comment block in an included file breaks Quarto's Lua filter in this project
+  ("Cannot get Attr from TypeNil", no file named), which is the same failure that
+  had been silently stopping network_structures_interactive.qmd from rendering at
+  all. Keep documentation inside style/script blocks here.
+
+  HOW TO USE IT. Pull this file into a note once, with a Quarto include shortcode
+  pointing at assets/html/edgewise-embed.html -- see the top of any
+  notes/2025/spotlight_*.qmd for the line. Then write each figure with no URL:
+
+      <div class="ew-embed" data-network="football.gml"
+           data-params="colorAttr=conference&sizeAttr=degree"
+           data-caption="US college football, 2000 season"></div>
+
+  inside a raw html block. Each becomes an iframe of the explorer in figure mode;
+  its own Explore button opens the same view with the option panels restored, so
+  a reader who wants to change the colouring can, in a full window.
+
+  MOVING THE EXPLORER is one edit: EDGEWISE_BASE in the script below. While it is
+  empty, every figure renders a visible "not configured" box rather than a blank
+  frame -- the silence that let the original placeholder survive a whole render.
+*/
+
+.ew-embed { margin: 0.5rem 0 1rem; }
+/* The live frame sits over a static SVG snapshot of the same view and fades in
+   once it has drawn (see SNAPSHOTS in the script below). */
+.ew-embed-stage {
+  position: relative; width: 100%; height: 420px; min-width: 260px;
+  border: 1px solid #d8d8d8; border-radius: 6px; background: #fff; overflow: hidden;
+}
+.ew-embed-stage iframe, .ew-embed-snap {
+  position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block;
+}
+.ew-embed-snap { object-fit: contain; pointer-events: none; transition: opacity 0.35s ease; }
+.ew-embed-stage iframe { background: #fff; opacity: 0; transition: opacity 0.35s ease; }
+.ew-embed-stage.ew-live iframe { opacity: 1; }
+.ew-embed-stage.ew-live .ew-embed-snap { opacity: 0; }
+.ew-embed-bar {
+  display: flex; justify-content: space-between; align-items: baseline;
+  gap: 1rem; font-size: 0.82rem; margin-top: 0.35rem; line-height: 1.35;
+}
+.ew-embed-caption { color: #666; }
+.ew-embed-link { white-space: nowrap; }
+/* Quarto puts an anchor-link icon on every figure with an id, shown on hover in
+   the figure's top-right corner -- right over the explorer's legend. Not on
+   these: a figure that is itself interactive has no use for it. */
+[id^="fig-"]:has(.ew-embed) .anchorjs-link { display: none !important; }
+.ew-embed-missing {
+  border: 1px dashed #c00; border-radius: 6px; padding: 1rem;
+  font-size: 0.85rem; color: #900; background: #fff6f6;
+}
+/* The frame is a light-themed app; keep it legible on the dark site theme. */
+.quarto-dark .ew-embed-stage { background: #fff; border-color: #444; }
+.quarto-dark .ew-embed-caption { color: #aaa; }
+</style>
+<script>
+(function () {
+  // The deployed explorer. One string, one place. Leave off the trailing slash.
+  // A local preview of the site (quarto preview on localhost) uses the local
+  // edgewise dev server instead, so a figure can be edited against an explorer
+  // change before it is deployed. Run edgewise's `npx vite --port 5173` alongside.
+  const EDGEWISE_BASE = /^(localhost|127\.0\.0\.1)$/.test(location.hostname)
+    ? "http://localhost:5173"
+    : "https://maxjerdee.github.io/edgewise";
+
+  // Static snapshots, made by edgewise's scripts/snapshot_embeds.mjs from the
+  // figures in a note. Shown at once; the live explorer fades in over it when it
+  // posts {type: "edgewise:ready"}. A figure with no snapshot just shows the
+  // explorer's own loading glyph, as before.
+  const SNAPSHOTS = "/assets/edgewise-snapshots";
+  // Widths each figure is snapshotted at (snapshot_embeds.mjs --widths); the
+  // page uses the one nearest its panel, since a layout is fitted to its box.
+  const SNAPSHOT_WIDTHS = [400, 600, 800];
+
+  // FNV-1a of "network|params": the snapshot's file name. Keep in step with
+  // embedKey() in edgewise's scripts/snapshot_embeds.mjs.
+  function embedKey(network, params) {
+    let h = 0x811c9dc5;
+    for (const ch of network + "|" + params) { h ^= ch.charCodeAt(0); h = Math.imul(h, 0x01000193) >>> 0; }
+    return network.replace(/\.gml$/, "") + "-" + h.toString(16).padStart(8, "0");
+  }
+
+  function goLive(stage) {
+    if (stage.classList.contains("ew-live")) return;
+    stage.classList.add("ew-live");
+    const snap = stage.querySelector(".ew-embed-snap");
+    if (snap) setTimeout(() => snap.remove(), 400);
+  }
+  window.addEventListener("message", e => {
+    if (!e.data || e.data.type !== "edgewise:ready") return;
+    for (const f of document.querySelectorAll(".ew-embed-stage iframe")) {
+      if (f.contentWindow === e.source) goLive(f.parentElement);
+    }
+  });
+
+  function render() {
+    for (const el of document.querySelectorAll(".ew-embed")) {
+      if (el.dataset.ewDone) continue;
+      el.dataset.ewDone = "1";
+      const net = el.dataset.network;
+      const params = el.dataset.params || "";
+      const caption = el.dataset.caption || "";
+      if (!net) continue;
+
+      if (!EDGEWISE_BASE) {
+        // Visible, not silent: an unconfigured base is the reason the original
+        // placeholder went unnoticed through a whole render.
+        el.innerHTML = '<div class="ew-embed-missing"><strong>Interactive figure not '
+          + 'configured.</strong> Set <code>EDGEWISE_BASE</code> in '
+          + '<code>assets/html/edgewise-embed.html</code> to the deployed explorer. '
+          + 'This figure would show <code>' + net + '</code>.</div>'
+          + (caption ? '<div class="ew-embed-bar"><span class="ew-embed-caption">'
+              + caption + '</span></div>' : '');
+        continue;
+      }
+
+      const q = "network=" + encodeURIComponent(net) + (params ? "&" + params : "");
+      const stage = document.createElement("div");
+      stage.className = "ew-embed-stage";
+      const snap = document.createElement("img");
+      snap.className = "ew-embed-snap";
+      snap.alt = "";
+      snap.decoding = "async";
+      snap.fetchPriority = "high";
+      // Off-screen figures wait their turn, so the ones in view arrive first.
+      snap.loading = "lazy";
+      const frame = document.createElement("iframe");
+      frame.setAttribute("loading", "lazy");
+      frame.setAttribute("scrolling", "no");
+      frame.setAttribute("frameborder", "0");
+      frame.setAttribute("title", caption || net);
+      // The live explorer starts once the snapshot is up, not alongside it: it
+      // is dozens of requests, and every figure's would otherwise compete with
+      // the one small file the reader is waiting to see. 4s at most, so a
+      // slow snapshot never holds the live figure back for long -- not less:
+      // starting every live frame early just slows the remaining snapshots.
+      let started = false;
+      const startLive = () => {
+        if (started) return;
+        started = true;
+        // An explorer from before the ready message never sends it: reveal it
+        // a little after its page has loaded instead.
+        frame.addEventListener("load", () => setTimeout(() => goLive(stage), 2500));
+        frame.src = EDGEWISE_BASE + "/?embed=1&" + q;
+      };
+      snap.onload = startLive;
+      // A dense network's snapshot is a JPEG rather than an SVG (see
+      // snapshot_embeds.mjs, MAX_SVG). Neither: show the live frame straight away.
+      snap.onerror = () => {
+        if (snap.src.endsWith(".svg")) { snap.src = snap.src.replace(/\.svg$/, ".jpg"); return; }
+        snap.remove(); goLive(stage); startLive();
+      };
+      setTimeout(startLive, 4000);
+      stage.appendChild(snap);
+      stage.appendChild(frame);
+      el.appendChild(stage);
+      // After it is in the page, so it has a width to choose by.
+      const w = stage.clientWidth || 800;
+      const best = SNAPSHOT_WIDTHS.reduce((a, b) => Math.abs(b - w) < Math.abs(a - w) ? b : a);
+      snap.src = SNAPSHOTS + "/" + embedKey(net, params) + "-" + best + ".svg";
+
+      // A caption line only when the figure gives one. No "Open with controls"
+      // link: the explorer's own Explore button, in the figure, does that.
+      if (caption) {
+        const bar = document.createElement("div");
+        bar.className = "ew-embed-bar";
+        bar.innerHTML = '<span class="ew-embed-caption">' + caption + '</span>';
+        el.appendChild(bar);
+      }
+    }
+  }
+
+  // Each figure as soon as the parser reaches it, rather than at
+  // DOMContentLoaded, which on a note waits for every script on the page.
+  render();
+  if (document.readyState === "loading") {
+    const mo = new MutationObserver(render);
+    mo.observe(document.documentElement, { childList: true, subtree: true });
+    document.addEventListener("DOMContentLoaded", () => { mo.disconnect(); render(); });
+  }
+})();
+</script>
+<p>Adapted from my <a href="../../assets/pdf/Thesis.pdf">PhD thesis</a>.</p>
+<section id="hierarchy-structure" class="level2">
+<h2 class="anchored" data-anchor-id="hierarchy-structure">Hierarchy structure</h2>
+<div id="fig-orangutan-dominance" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-orangutan-dominance-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="ew-embed" data-network="orangutan_dominance.gml" data-params=""></div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-orangutan-dominance-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Dominance interactions among <span class="math inline">\(n = 6\)</span> orangutans <span class="citation" data-cites="SV07">(<a href="#ref-SV07" role="doc-biblioref">Setia and Schaik 2007</a>)</span>. Each arrow runs from the dominant to the submissive orangutan.
+</figcaption>
+</figure>
+</div>
+<p>As in our orangutan example (<a href="#fig-orangutan-dominance" class="quarto-xref">Figure&nbsp;1</a>), network interactions are often directed. Edges in a directed graph variously run from a source to a target, a winner to a loser, a leader to a follower. Across a system these asymmetries often follow a coherent direction within a hierarchy of the nodes. In a sports context this may be a hierarchy of skill where a more skilled player is likely to prevail over a less skilled opponent. In social settings “dominance interactions” tend to be won by the higher status individual. Below are four examples of such directed networks. In each the hierarchy of the nodes is plotted along the vertical axis, with arrows colored green when the higher ranked node wins and red for an upset.</p>
+<div id="fig-big-ten" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-big-ten-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../../assets/images/notes/network_structures/hierarchy-football-2022.svg" class="img-fluid figure-img" style="width:80.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-big-ten-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: American football matches played in the 2022 Big Ten conference football season <span class="citation" data-cites="Football22">(<a href="#ref-Football22" role="doc-biblioref"><span>“College Football Records,”</span> n.d.</a>)</span>. Better teams are higher. Arrows run from the winner to the loser of a match, green if the higher ranked team wins, red if the lower ranked team wins.
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-big-ten" class="quarto-xref">Figure&nbsp;2</a> contains football matches played within the 2022 Big Ten football conference <span class="citation" data-cites="Football22">(<a href="#ref-Football22" role="doc-biblioref"><span>“College Football Records,”</span> n.d.</a>)</span>. Each arrow points from the winner to the loser of a match, information that was suppressed in the undirected football network of the <a href="../../notes/2025/network_groups.html">groups note</a>. The University of Michigan was undefeated in this (carefully chosen) season as indicated by all arrows pointing away from its node and by its position at the top of the football hierarchy. In this case placement on the hierarchy is meant to reflect strength in the game of football, and we would expect that better teams win more often than lower ranked ones. Particularly we may assume that the outcome of any given match is driven by the difference in skill between the participating teams. Although the teams and fans are generally aware of these relative strengths, there is not a “true” hierarchy to refer to like the conference group structure. The positions in the hierarchy must instead be deduced from the observed matches.</p>
+<p>There are many ways to determine a hierarchy from the match outcomes. Collegiate football formalizes this inference through an annual poll of team coaches to determine the highest ranked teams who may then advance to the post-season playoff bracket. In <a href="#fig-big-ten" class="quarto-xref">Figure&nbsp;2</a>, the vertical hierarchy is instead arranged in order to maximize the number of times the higher ranked team wins (the 57 green arrows) and minimize the upset victories (the 7 red arrows). The other networks below are likewise arranged to minimize such <em>violations</em> of their hierarchies.</p>
+<p>The presence of upsets means that the data does not fully respect the hierarchy. One might hope that there is some other ordering of the teams that is fully coherent, lacking any such upsets, but the intransitivity of the results prevents this. In the football example Minnesota beat Nebraska, Nebraska beat Iowa, and Iowa beat Minnesota in a rock-paper-scissors arrangement. One of these three matches would therefore be recorded as an “upset” under any ordering of the teams. In fact any ordering of this season will have at least 7 upsets as in the ordering plotted in the figure. This tension between the hierarchy and the realized results is analogous to how not all edges lie within the groups of the <a href="../../notes/2025/network_groups.html">groups note</a>. The degree to which the outcomes conform to a hierarchy gives insight to its strictness.</p>
+<div id="fig-sodas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-sodas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../../assets/images/notes/network_structures/hierarchy-sodas.svg" class="img-fluid figure-img" style="width:80.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sodas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Consumer preferences between pairs of sodas <span class="citation" data-cites="DAK00">(<a href="#ref-DAK00" role="doc-biblioref">Duineveld, Arents, and King 2000</a>)</span>.
+</figcaption>
+</figure>
+</div>
+<p>Many of the models used to describe hierarchies were initially developed and are often used in the world of sports, yet similar concepts can be applied to understand status and quality in other contexts. <a href="#fig-sodas" class="quarto-xref">Figure&nbsp;3</a> shows a hierarchy of 8 different flavored sodas. In this network wins indicate if most assessors surveyed by Duineveld <em>et al.</em> prefer one soda over another in a <em>paired comparison</em> study <span class="citation" data-cites="DAK00">(<a href="#ref-DAK00" role="doc-biblioref">Duineveld, Arents, and King 2000</a>)</span>. Again no total ordering of the sodas is possible as the revealed preferences are not strictly transitive, although there are certain sodas that generally fare better in these comparisons. Such surveys and inferences are often used to make sense of A/B testing of various types of products and establish the aggregate consensus of quality and preferences. These methods are similarly used in reinforcement learning to assess and tune large language model outputs based upon human preferences <span class="citation" data-cites="CLBMLA17">(<a href="#ref-CLBMLA17" role="doc-biblioref">Christiano et al. 2017</a>)</span>.</p>
+<div id="fig-chickens" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-chickens-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="ew-embed" data-network="chickens.gml" data-params="rankColor=true"></div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-chickens-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: Observed dominance interactions (pecks) among 11 chickens <span class="citation" data-cites="MA34">(<a href="#ref-MA34" role="doc-biblioref">Masure and Allee 1934</a>)</span>, each hen placed at the height of its inferred rank. Green arrows go down the pecking order, red against it.
+</figcaption>
+</figure>
+</div>
+<p>Turning to animals, the social hierarchy of a flock of 11 Brown Leghorn chickens is plotted in <a href="#fig-chickens" class="quarto-xref">Figure&nbsp;4</a> <span class="citation" data-cites="MA34">(<a href="#ref-MA34" role="doc-biblioref">Masure and Allee 1934</a>)</span>. Here the arrows represent when one chicken pecks another but is not pecked in return, taken as a sign of dominance. The chickens organize into a pecking order where the higher chicken tends to peck the lower chicken on the ladder. This animal behavior research is in fact the source of the phrase “pecking order” colloquially used to refer to all sorts of hierarchies. In this flock of 11, the chicken at the bottom of the pecking order is pecked by all above it while there is more competition and ambiguity at the top.</p>
+<div id="fig-friendships" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-friendships-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../../assets/images/notes/network_structures/hierarchy-friendships.svg" class="img-fluid figure-img" style="width:80.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-friendships-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5: Unreciprocated friendship nominations among 20 high school students <span class="citation" data-cites="AddHealth">(<a href="#ref-AddHealth" role="doc-biblioref">Udry, Bearman, and Harris 1997</a>)</span>. This one stays a picture: the Add Health data may not be redistributed.
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-friendships" class="quarto-xref">Figure&nbsp;5</a> shows a similar social hierarchy, now of surveyed friendship nominations among 20 students of a small U.S. high school <span class="citation" data-cites="AddHealth">(<a href="#ref-AddHealth" role="doc-biblioref">Udry, Bearman, and Harris 1997</a>)</span>. Although we may think of friendship as a two-way street, this reciprocity is not always borne out in survey data. Often student A names student B as their friend but student B does not name student A back. We can interpret this as a “win” for student B in the social hierarchy, and that they are likely of higher social status than student A. In the school of this figure a clear hierarchy emerges where higher status students consistently dominate the lower ranked students in this manner.</p>
+<p>Each of these directed network representations foregoes further context unique to each setting. The football match network, for example, neglects idiosyncratic details like player injuries or home-field advantages that can influence the outcome of any given match. Such events, however, do not have a clear analog within, say, the pecking order of chickens. By reducing the systems down to a directed pattern of “wins” and “losses,” we can directly compare them to each other. In <span class="citation" data-cites="JN24">(<a href="#ref-JN24" role="doc-biblioref">Jerdee and Newman 2024</a>)</span> we discuss how this framework enables us to observe how the nature and strength of these hierarchies differ across settings.</p>
+
+
+
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-CLBMLA17" class="csl-entry" role="listitem">
+Christiano, Paul F., Jan Leike, Tom Brown, Miljan Martic, Shane Legg, and Dario Amodei. 2017. <span>“Deep Reinforcement Learning from Human Preferences.”</span> <em>Advances in Neural Information Processing Systems</em> 30.
+</div>
+<div id="ref-Football22" class="csl-entry" role="listitem">
+<span>“College Football Records.”</span> n.d. <span><a href="https://www.sports-reference.com/cfb/">URL</a></span>.
+</div>
+<div id="ref-DAK00" class="csl-entry" role="listitem">
+Duineveld, C. A. A., Paul Arents, and Bonnie M. King. 2000. <span>“Log-Linear Modelling of Paired Comparison Data from Consumer Tests.”</span> <em>Food Quality and Preference</em> 11 (1-2): 63–70.
+</div>
+<div id="ref-JN24" class="csl-entry" role="listitem">
+Jerdee, Maximilian, and M. E. J. Newman. 2024. <span>“Luck, Skill, and Depth of Competition in Games and Social Hierarchies.”</span> <em>Science Advances</em> 10 (45): eadn2654.
+</div>
+<div id="ref-MA34" class="csl-entry" role="listitem">
+Masure, Ralph H., and Warder C. Allee. 1934. <span>“The Social Order in Flocks of the Common Chicken and the Pigeon.”</span> <em>The Auk</em>, 306–27.
+</div>
+<div id="ref-SV07" class="csl-entry" role="listitem">
+Setia, Tatang Mitra, and Carel P. Van Schaik. 2007. <span>“The Response of Adult Orangutans to Flanged Male Long Calls: Inferences about Their Function.”</span> <em>Folia Primatologica</em> 78 (4): 215–26.
+</div>
+<div id="ref-AddHealth" class="csl-entry" role="listitem">
+Udry, J. Richard, Peter S. Bearman, and Kathleen Mullan Harris. 1997. <span>“<span class="nocase">National Longitudinal Study of Adolescent Health</span>.”</span>
+</div>
+</div></section></div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

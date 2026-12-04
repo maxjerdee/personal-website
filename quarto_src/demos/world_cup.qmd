@@ -22,3 +22,9 @@ title-block-style: none
 </div>
 ```
 :::
+
+{{< include ../assets/html/edgewise-embed.html >}}
+
+This data is based on international football match outcomes, 2023–2026:
+
+<div class="ew-embed" data-network="international-football-2026.gml" data-params="labelAttr=ch_label" data-caption="Men's international football, September 2023 to the 2026 World Cup group stage: 216 teams and 2,134 competitive matches, with each team at the height of its community-hierarchy score in the column of its group. Hover a team for its details, or click it to see its matches."></div>

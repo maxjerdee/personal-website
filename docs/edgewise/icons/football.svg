@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- An American football, tilted. Original drawing for edgewise (CC0).
+       As a node icon (nodeShape "football"): the currentColor path is the
+       ball, filled with the node's colour; stripes and laces are fixed white
+       details drawn over it. Beziers only, no arcs. -->
+  <path fill="currentColor" d="M10.7 77.5 C3.6 36.1 52.8 1.7 89.3 22.5 C96.4 63.9 47.2 98.3 10.7 77.5 Z"/>
+  <!-- end stripes -->
+  <path fill="#ffffff" fill-opacity="0.9" d="M14.2 52.9 Q27.1 66.1 35.0 82.7 L40.7 82.0 Q31.2 63.2 16.7 47.8 Z M59.3 18.0 Q73.8 33.4 83.3 52.2 L85.8 47.1 Q77.9 30.5 65.0 17.3 Z"/>
+  <!-- laces -->
+  <path fill="#ffffff" d="M37.0 57.5 L61.5 40.3 L63.0 42.5 L38.5 59.7 Z M37.5 52.6 L39.5 51.2 L45.2 59.4 L43.3 60.8 Z M43.3 48.6 L45.2 47.2 L51.0 55.4 L49.0 56.8 Z M49.0 44.6 L51.0 43.2 L56.7 51.4 L54.8 52.8 Z M54.8 40.6 L56.7 39.2 L62.5 47.4 L60.5 48.8 Z"/>
+</svg>

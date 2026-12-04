@@ -1,5 +1,35 @@
 [
   {
+    "file": "college_football.gml",
+    "label": "College Football",
+    "sublabel": "133 teams \u00b7 directed \u00b7 2023 season",
+    "category": "Social",
+    "key": {
+      "node": {
+        "short": "Team",
+        "full": "FBS college football team, colored by its 2023 conference, sized by wins"
+      },
+      "edge": {
+        "short": "A beats B",
+        "full": "A \u2192 B: A beat B, 2023 season (bowls and playoff included)"
+      }
+    },
+    "default": true,
+    "options": {
+      "layout": "community-attract",
+      "colorAttr": "conference",
+      "sizeAttr": "wins",
+      "sizeScale": 1.0,
+      "labelAttr": "none",
+      "edgeScale": 0.5,
+      "edgeOpacity": 0.2,
+      "keyStyle": "graphical",
+      "edgeHoverAttrs": "score",
+      "nodeShape": "football",
+      "nodeIcon": "football"
+    }
+  },
+  {
     "file": "karate.gml",
     "label": "Karate Club",
     "sublabel": "34 nodes \u00b7 2 groups",
@@ -14,7 +44,6 @@
         "full": "Observed social tie outside normal club activities"
       }
     },
-    "default": true,
     "options": {
       "layout": "force",
       "colorAttr": "faction",
@@ -50,14 +79,52 @@
       "edgeScale": 0.6,
       "edgeOpacity": 0.3,
       "recipColor": true,
-      "communityStrength": 0.26,
       "keyStyle": "graphical"
+    },
+    "modelDefaults": {
+      "edgeIsWin": false
     },
     "creditMustMention": [
       "SocioPatterns"
-    ],
-    "modelDefaults": {
-      "edgeIsWin": false
+    ]
+  },
+  {
+    "file": "english-football-top3.gml",
+    "label": "English Football (top 3 tiers)",
+    "sublabel": "68 clubs \u00b7 directed \u00b7 2024\u201325",
+    "category": "Social",
+    "key": {
+      "node": {
+        "short": "Club",
+        "full": "English football club, colored by its 2024\u201325 league"
+      },
+      "edge": {
+        "short": "A beat B",
+        "full": "A \u2192 B: A beat B, 2024\u201325 league or FA Cup game (or drew, if marked as a tie)"
+      }
+    },
+    "more": true,
+    "options": {
+      "layout": "static",
+      "colorAttr": "league",
+      "sizeAttr": "uniform",
+      "sizeScale": 1.0,
+      "labelAttr": "none",
+      "labelPosition": "above",
+      "edgeScale": 0.5,
+      "edgeOpacity": 0.15,
+      "keyStyle": "graphical",
+      "categoryOrder": [
+        "premier-league",
+        "championship",
+        "league-one"
+      ],
+      "colorMap": {
+        "G3": "#4e79a7",
+        "G2": "#f28e2b",
+        "G1": "#e15759"
+      },
+      "edgeHoverAttrs": "score"
     }
   },
   {
@@ -84,6 +151,60 @@
       "edgeWidth": "weight",
       "edgeScale": 2.4,
       "edgeOpacity": 0.7,
+      "keyStyle": "graphical"
+    }
+  },
+  {
+    "file": "romeo_and_juliet.gml",
+    "label": "Romeo and Juliet",
+    "sublabel": "17 nodes \u00b7 2 houses",
+    "category": "Social",
+    "key": {
+      "node": {
+        "short": "Character",
+        "full": "Character in Romeo and Juliet, colored by house"
+      },
+      "edge": {
+        "short": "Interaction",
+        "full": "A\u2014B: A and B interact in the play"
+      }
+    },
+    "more": true,
+    "options": {
+      "layout": "static",
+      "colorAttr": "house",
+      "sizeScale": 2.0,
+      "labelAttr": "label",
+      "edgeWidth": "weight",
+      "edgeScale": 2.5,
+      "edgeOpacity": 0.5,
+      "keyStyle": "graphical"
+    }
+  },
+  {
+    "file": "football.gml",
+    "label": "American Football",
+    "sublabel": "115 nodes \u00b7 11 conferences + independents",
+    "category": "Social",
+    "key": {
+      "node": {
+        "short": "College team",
+        "full": "US college football team, colored by conference"
+      },
+      "edge": {
+        "short": "Game",
+        "full": "A\u2014B: A and B play each other in the 2000 regular season"
+      }
+    },
+    "more": true,
+    "options": {
+      "layout": "static",
+      "colorAttr": "conference",
+      "sizeAttr": "uniform",
+      "sizeScale": 1.1,
+      "labelAttr": "none",
+      "edgeOpacity": 0.35,
+      "edgeScale": 0.7,
       "keyStyle": "graphical"
     }
   },
@@ -120,6 +241,7 @@
     "file": "florentine.gml",
     "label": "Florentine Families",
     "sublabel": "15 nodes \u00b7 marriage alliances",
+    "more": true,
     "category": "Social",
     "key": {
       "node": {
@@ -228,7 +350,7 @@
   {
     "file": "journals.gml",
     "label": "Journal Citations",
-    "sublabel": "85 nodes \u00b7 directed \u00b7 2019\u20132023 citations",
+    "sublabel": "80 nodes \u00b7 directed \u00b7 2019\u20132023 citations",
     "category": "Informational",
     "key": {
       "node": {
@@ -311,13 +433,15 @@
       "layout": "coord",
       "colorAttr": "default",
       "colorFixed": "#a28444",
-      "sizeAttr": "degree",
-      "sizeScale": 2.0,
+      "sizeAttr": "uniform",
+      "sizeScale": 2.5,
       "labelAttr": "label",
       "edgeScale": 1.6,
       "edgeOpacity": 0.233,
       "coordYAttr": "bt_score",
-      "keyStyle": "graphical"
+      "keyStyle": "graphical",
+      "nodeShape": "chicken",
+      "nodeIcon": "chicken"
     }
   },
   {
@@ -382,6 +506,7 @@
     "label": "Chicago Neighborhoods",
     "sublabel": "77 neighborhoods \u00b7 adjacency",
     "category": "Geographic",
+    "more": true,
     "key": {
       "node": {
         "short": "Neighborhood",
@@ -444,6 +569,40 @@
     }
   },
   {
+    "file": "us_migration.gml",
+    "label": "US State Migration",
+    "sublabel": "52 states \u00b7 directed \u00b7 weighted \u00b7 2024",
+    "category": "Economic",
+    "key": {
+      "node": {
+        "short": "State",
+        "full": "US state (with DC and Puerto Rico) at its center of population, colored by Census region, sized by population"
+      },
+      "edge": {
+        "short": "A moved to B",
+        "full": "A \u2192 B: people living in B in 2024 who lived in A a year earlier, width \u221d how many"
+      }
+    },
+    "more": true,
+    "options": {
+      "layout": "map",
+      "colorAttr": "region",
+      "sizeAttr": "population",
+      "sizeScale": 1.2,
+      "labelAttr": "abbrev",
+      "edgeWidth": "weight",
+      "edgeScale": 0.8,
+      "edgeOpacity": 0.25,
+      "keyStyle": "graphical",
+      "geoOutline": "usa",
+      "nodeShape": "region",
+      "lockLayout": true
+    },
+    "modelDefaults": {
+      "edgeIsWin": false
+    }
+  },
+  {
     "file": "world_trade.gml",
     "label": "World Food Trade",
     "sublabel": "212 nodes \u00b7 directed \u00b7 weighted \u00b7 every trade flow",
@@ -451,7 +610,7 @@
     "key": {
       "node": {
         "short": "Country",
-        "full": "Country, colored by region"
+        "full": "Country, colored by its modularity group (saved from Modularity maximization, agglomerative, resolution 1)"
       },
       "edge": {
         "short": "A exports food to B",
@@ -460,7 +619,7 @@
     },
     "options": {
       "layout": "map",
-      "colorAttr": "region",
+      "colorAttr": "modularity_group",
       "sizeAttr": "degree",
       "sizeScale": 1.0,
       "labelAttr": "none",
@@ -468,6 +627,7 @@
       "edgeOpacity": 0.65,
       "keyStyle": "graphical",
       "geoOutline": "world",
+      "nodeShape": "region",
       "lockLayout": true
     }
   },
@@ -548,19 +708,182 @@
         "full": "A \u2192 B: A beats B (or draws, if marked as a tie), 2024\u201325 season"
       }
     },
+    "more": true,
     "options": {
       "layout": "coord",
       "colorAttr": "tier",
-      "sizeAttr": "degree",
+      "sizeAttr": "uniform",
       "sizeScale": 1.0,
       "labelAttr": "none",
       "edgeScale": 0.5,
       "edgeOpacity": 0.35,
       "coordXAttr": "league",
-      "coordYAttr": "ds_score",
+      "coordYAttr": "ch_score",
       "fitPanX": -0.03,
       "fitPanY": -0.03,
       "keyStyle": "graphical"
+    }
+  },
+  {
+    "file": "international-football.gml",
+    "label": "International Football",
+    "sublabel": "215 nations \u00b7 directed \u00b7 WC 2026 era",
+    "category": "Social",
+    "debug": true,
+    "key": {
+      "node": {
+        "short": "Nation",
+        "full": "National men's football team, colored by confederation"
+      },
+      "edge": {
+        "short": "A beats B",
+        "full": "A \u2192 B: A beat B in a competitive match (qualifying or tournament, Sep 2023 \u2013 Jun 2026). Parallel edges = multiple wins."
+      }
+    },
+    "options": {
+      "layout": "force",
+      "colorAttr": "confederation",
+      "sizeAttr": "degree",
+      "sizeScale": 1.2,
+      "labelAttr": "none",
+      "edgeScale": 0.5,
+      "edgeOpacity": 0.25,
+      "keyStyle": "graphical"
+    }
+  },
+  {
+    "file": "international-football-2026.gml",
+    "label": "International Football (2023\u201326)",
+    "sublabel": "216 teams \u00b7 directed \u00b7 the paper's fit",
+    "category": "Social",
+    "key": {
+      "node": {
+        "short": "National team",
+        "full": "Men's national team, coloured by its group in the community-hierarchy paper's coupled fit, at the height of its score"
+      },
+      "edge": {
+        "short": "A beat B",
+        "full": "A \u2192 B: A beat B in a competitive match, September 2023 to the 2026 World Cup group stage (or drew, if marked as a tie)"
+      }
+    },
+    "more": true,
+    "options": {
+      "layout": "coord",
+      "colorAttr": "ch_group",
+      "sizeAttr": "uniform",
+      "sizeScale": 0.67,
+      "labelAttr": "none",
+      "labelPosition": "above",
+      "edgeScale": 0.4,
+      "edgeOpacity": 0.12,
+      "coordXAttr": "ch_group",
+      "coordYAttr": "ch_score",
+      "keyStyle": "graphical",
+      "geoOutline": "world",
+      "categoryOrder": [
+        "Caribbean II",
+        "Asia II",
+        "Oceania",
+        "Africa III",
+        "Africa II",
+        "Caribbean I",
+        "Africa I",
+        "Asia I",
+        "Europe II",
+        "Europe I",
+        "N. America",
+        "S. America"
+      ],
+      "colorMap": {
+        "Caribbean II": "#880e4f",
+        "Asia II": "#558b2f",
+        "Oceania": "#5d3a1a",
+        "Africa III": "#1565c0",
+        "Africa II": "#039be5",
+        "Caribbean I": "#880e4f",
+        "Africa I": "#0277bd",
+        "Asia I": "#33691e",
+        "Europe II": "#e07820",
+        "Europe I": "#ffc107",
+        "N. America": "#7f0000",
+        "S. America": "#4a148c"
+      },
+      "edgeHoverAttrs": "score",
+      "matrixSortWithin": "ch_score"
+    }
+  },
+  {
+    "file": "journal-citations.gml",
+    "label": "Journal Citations (80 journals)",
+    "sublabel": "80 journals \u00b7 directed \u00b7 weighted \u00b7 the paper's fit",
+    "category": "Informational",
+    "key": {
+      "node": {
+        "short": "Journal",
+        "full": "Journal, coloured by its group in the community-hierarchy paper's coupled fit, at the height of its score"
+      },
+      "edge": {
+        "short": "A cites B",
+        "full": "A \u2192 B: citations from A's 2023 articles to B's 2019\u20132023 articles, weighted by their number"
+      }
+    },
+    "more": true,
+    "options": {
+      "layout": "coord",
+      "colorAttr": "ch_group",
+      "sizeAttr": "uniform",
+      "sizeScale": 0.5,
+      "labelAttr": "ch_label",
+      "labelPosition": "above",
+      "edgeWidth": "weight",
+      "edgeScale": 0.4,
+      "edgeOpacity": 0.12,
+      "coordXAttr": "ch_group",
+      "coordYAttr": "ch_score",
+      "keyStyle": "graphical",
+      "categoryOrder": [
+        "Molecular",
+        "Materials II",
+        "Food",
+        "Engineering",
+        "Energy II",
+        "Environment II",
+        "Life sciences II",
+        "Energy I",
+        "Environment I",
+        "Chem. eng.",
+        "Materials I",
+        "Life sciences I",
+        "Chemistry",
+        "Multidisc. II",
+        "Physics",
+        "Astronomy",
+        "Multidisc. I"
+      ],
+      "colorMap": {
+        "Molecular": "#9ecae1",
+        "Materials II": "#bc8f6f",
+        "Food": "#01665e",
+        "Engineering": "#f16913",
+        "Energy II": "#f3dc72",
+        "Environment II": "#a1d99b",
+        "Life sciences II": "#4292c6",
+        "Energy I": "#d4a300",
+        "Environment I": "#238b45",
+        "Chem. eng.": "#9e9ac8",
+        "Materials I": "#8c510a",
+        "Life sciences I": "#08519c",
+        "Chemistry": "#54278f",
+        "Multidisc. II": "#fb8072",
+        "Physics": "#9a9a9a",
+        "Astronomy": "#3a3a3a",
+        "Multidisc. I": "#d7191c"
+      },
+      "matrixSortWithin": "ch_score"
+    },
+    "modelDefaults": {
+      "edgeIsWin": false,
+      "weightedSBM": true
     }
   }
 ]

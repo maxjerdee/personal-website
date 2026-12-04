@@ -1,0 +1,130 @@
+---
+title: "Communities and hierarchies in sports and citations"
+description: "An interactive look at *Community and hierarchy in directed networks*"
+categories:
+  - Paper explainer
+  - Hierarchies
+  - Communities
+  - Inference
+date: last-modified
+bibliography: ../../assets/LaTeX/references.bib
+# Unlisted but published (2026-12-04, at the author's request, to try it out
+# live): draft: false overrides the folder's draft: true, so it renders in full
+# at its URL. It's excluded from the Notes listing (notes.qmd) and from site
+# search, and noindex asks search engines not to list it. Anyone with the URL
+# can still read it.
+draft: false
+search: false
+include-in-header:
+  text: '<meta name="robots" content="noindex, nofollow">'
+# DRAFT, started 2026-12-03: the community-hierarchy package's docs/model.md
+# written as an explainer, with the 2024-25 top three tiers of English football
+# (community-hierarchy/examples/data/english_football.gml) as a live edgewise
+# embed throughout.  Numbers are from ch.fit(G, seed=1) at the package defaults
+# (and interaction="independent" for the comparison).  The edgewise network
+# file name (english-football-top3.gml) and its params are provisional until
+# the network is added to edgewise; re-run edgewise's scripts/snapshot_embeds.mjs
+# afterwards.  Companion draft: community_hierarchy.qmd (the paper's results).
+---
+
+{{< include ../../assets/html/edgewise-embed.html >}}
+
+Networks often organize nodes into two types of structures, communities and hierarchies. In recent [work](TODO-arxiv) with Elizabeth Bruch and Mark Newman, we have developed a model to identify both of these structures in a network and quantify the level of alignment between them. These types of structure are typically analyzed separately, but their alignment offers insight into these systems and sharpens our inferences and predictions.
+
+## English football network
+
+Our example is the 2024–25 season of the top three tiers of English football: the 20 clubs of the Premier League, the 24 of the Championship and the 24 of League One. An edge runs from the winner of each match to the loser, and the 392 draws are marked as neutral. Of the 1,540 matches, 1,484 are league games, all played within a tier, and the other 56 are FA Cup ties, of which only 29 cross between tiers.
+
+<div class="ew-embed" data-network="english-football-top3.gml" data-params="sizeAttr=uniform&sizeScale=0.87&edgeScale=0.4&edgeOpacity=0.3&colorAttr=league" data-caption="English football 2024–25: the Premier League, the Championship and League One, coloured by league"></div>
+
+<div class="ew-embed" data-network="english-football-top3.gml" data-params="sizeAttr=uniform&sizeScale=0.87&edgeScale=0.4&edgeOpacity=0.3&colorAttr=league&select=Liverpool" data-caption="The same network with Liverpool selected: its games, and the clubs it played"></div>
+
+The network has two kinds of structure. There are groups: clubs play almost only within their own league. There is a hierarchy: some clubs win far more than they lose. And the two are connected: the leagues themselves are ranked, and the weakest Premier League side would be expected to beat most of League One.
+
+The question the model answers is how much of a club's standing is down to its group. In English football the answer is built into the competition, which makes it a good place to check the method. In most networks, such as the [journals and schools](community_hierarchy.qmd) of the paper, the groups and their ranking are what we want to find.
+
+## Groups
+
+The standard model of groups is the [stochastic block model](../2025/finding_groups.html) (SBM) [@HLL83; @KN11a]. Each node $i$ belongs to a group $b_i$, and the expected number of edges between two nodes depends only on their groups:
+
+:::{style="overflow-x:auto;overflow-y:hidden;"}
+$$\begin{align}
+    A_{ij} \sim \text{Poisson}(\omega_{b_i b_j}).
+\end{align}$$
+:::
+
+Fitting it finds groups of nodes that connect in similar ways, which here means clubs that play each other. Ordering the adjacency matrix by league shows the three blocks the SBM looks for, with the 29 cup ties scattered between them:
+
+<div class="ew-embed" data-network="english-football-top3.gml" data-params="sizeAttr=uniform&sizeScale=0.87&edgeScale=0.4&edgeOpacity=0.3&colorAttr=league&view=matrix" data-caption="The adjacency matrix, ordered by league"></div>
+
+Run on its own, the SBM recovers the three leagues exactly:
+
+<div class="ew-embed" data-network="english-football-top3.gml" data-params="sizeAttr=uniform&sizeScale=0.87&edgeScale=0.4&edgeOpacity=0.3&colorAttr=default&run=sbm" data-caption="Groups found by the stochastic block model"></div>
+
+We use the version of Riolo et al. [@RCRN17], which infers the number of groups along with them. Its degree-corrected form [@KN11a] lets nodes in one group have very different numbers of edges, and edge weights, when there are any, enter through a weighted SBM [@Peixoto18b]. The groups know nothing about who won.
+
+## Hierarchy
+
+The standard model of a hierarchy is the [Bradley–Terry model](../2025/depth_of_hierarchies.html) [@BT52; @Zermelo29]. Each node has a score $s_i$, and $i$ beats $j$ with probability
+
+:::{style="overflow-x:auto;overflow-y:hidden;"}
+$$\begin{align}
+    p_{ij} = \frac{e^{s_i}}{e^{s_i} + e^{s_j}} = \frac{1}{1 + e^{-(s_i - s_j)}},
+\end{align}$$
+:::
+
+a logistic function of the difference in scores: a gap of one unit means the stronger side wins about 73% of the time. Football matches can also be drawn, which we include following Davidson [@Davidson70]: a draw between $i$ and $j$ has weight $\nu\, e^{(s_i + s_j)/2}$ against $e^{s_i}$ and $e^{s_j}$ for the two wins, so draws are most likely between sides of similar strength, with the propensity $\nu$ inferred along with everything else.
+
+Run on its own, Bradley–Terry gets English football wrong in an instructive way:
+
+<div class="ew-embed" data-network="english-football-top3.gml" data-params="sizeAttr=uniform&sizeScale=0.87&edgeScale=0.4&edgeOpacity=0.3&run=bradley-terry" data-caption="Scores from the Bradley–Terry model alone"></div>
+
+Each league is mostly its own competition, so a club's score says how it did against its own league. Birmingham City, who won League One with 111 points, come out above Liverpool, who won the Premier League. The 29 cup ties are the only evidence that the leagues differ, and on its own a handful of cup results moves very little. As a result the model gives Liverpool only a 40% chance of beating Leeds United, the Championship winners, with 27% for a draw and 33% for Leeds.
+
+## Coupling the two
+
+The model joins the two through the scores. Each node's score is the sum of a score for its group and an individual deviation from it,
+
+:::{style="overflow-x:auto;overflow-y:hidden;"}
+$$\begin{align}
+    s_i = g_{b_i} + \epsilon_i, \qquad g_r \sim \mathcal{N}(0, \sigma_b^2/2), \quad \epsilon_i \sim \mathcal{N}(0, \sigma_w^2/2).
+\end{align}$$ {#eq-coupling}
+:::
+
+The group scores $g_r$ spread with the *between-group depth* $\sigma_b$, and the deviations within a group with the *within-group depth* $\sigma_w$. The factors of $1/2$ make these the typical sizes of score *differences*, as in our [earlier work](../2025/depth_of_hierarchies.html) on the depth of hierarchies [@JN24]. That is, two clubs in the same league differ by about $\sigma_w$, and two clubs chosen at random by about the total depth $\sigma_T = \sqrt{\sigma_b^2 + \sigma_w^2}$. The share of the variation in scores that comes from the groups is the *alignment*,
+
+:::{style="overflow-x:auto;overflow-y:hidden;"}
+$$\begin{align}
+    \alpha = \frac{\sigma_b^2}{\sigma_b^2 + \sigma_w^2},
+\end{align}$$
+:::
+
+which statisticians call the intraclass correlation. At $\alpha = 0$ the groups say nothing about standing: every group has the same average score, and the hierarchy runs entirely within them. At $\alpha = 1$ the group is everything, and the hierarchy is a ranking of the groups.
+
+Because the group scores enter who beats whom, a group is now a set of nodes that both connect alike *and* sit at a similar level, so the hierarchy helps to find the groups. In turn the groups inform the scores: a club's score is pulled towards its group's, and the group's score is set by every match its members played, cup ties against other groups included. Setting $\sigma_b = 0$ removes the coupling and recovers the two separate models, which is the baseline we compare against.
+
+<div class="ew-embed" data-network="english-football-top3.gml" data-params="sizeAttr=uniform&sizeScale=0.87&edgeScale=0.4&edgeOpacity=0.3&colorAttr=default&run=community-hierarchy" data-caption="Groups and scores from the coupled model"></div>
+
+<div class="ew-embed" data-network="english-football-top3.gml" data-params="layout=coord&coordXAttr=ch_group&coordYAttr=ch_score&colorAttr=ch_group&labelAttr=ch_label&sizeScale=0.6&edgeScale=0.4&edgeOpacity=0.3" data-caption="The full fit of the coupled model, drawn the way we draw the larger examples below: each club at the height of its score, in the column of its inferred group, with the top club of each group named. The three groups are exactly the three leagues."></div>
+
+The coupled model again finds the three leagues, and now ranks them. Its group scores are 1.82 for the Premier League, −0.72 for the Championship and −1.32 for League One, so an average Premier League side would beat an average Championship side in about 93% of the matches that are not drawn. The within-group depth is $\sigma_w = 1.04$ (90% interval 0.82 to 1.22), almost exactly what Bradley–Terry finds within a league, and the alignment is $\alpha = 0.85$ (0.66 to 1.00): most of the variation in strength across these 68 clubs lies between the leagues. Liverpool now beat Leeds with probability 74%, with 17% for a draw and 8% for Leeds.
+
+The between-group depth is the least certain quantity, $\sigma_b = 3.9$ (0.7 to 7.2), because only the 29 cup ties compare the leagues directly. The scores share that uncertainty: each club's score has a posterior standard deviation of about 2.4, nearly all of it from where its league sits, while its score relative to its league's average is known to within about 0.3.
+
+## World Cup
+
+Men's international football is a case where the group structure is less clear. Unlike the clubs of a league, national teams play in many overlapping competitions: their confederation's championship and its qualifiers, the Nations Leagues, regional tournaments such as the Arab Cup, which brings together teams from Africa and Asia, and the World Cup itself, whose finals and intercontinental play-offs set the confederations against one another. Our network has the 2,134 competitive matches among 216 national teams from September 2023 to the end of the group stage of the 2026 World Cup, with friendlies left out.
+
+<div class="ew-embed" data-network="international-football-2026.gml" data-params="layout=map&nodeShape=region&labelAttr=none" data-caption="The international football network on the map, each team drawn as its country and coloured by its group in the paper's fit."></div>
+
+<div class="ew-embed" data-network="international-football-2026.gml" data-params="labelAttr=ch_label" data-caption="Men's international football, September 2023 to the 2026 World Cup group stage, with the paper's coupled fit: each team at the height of its score, in the column of its group"></div>
+
+For where these scores lead, see the [World Cup 2026 demo](../../demos/world_cup.qmd), which predicts matches from results alone, and its [knockout bracket](../../demos/drafts/world_cup.qmd), with each team's chance of advancing.
+
+## Journal citations
+
+Note the other examples that we consider in the paper. 
+
+<div class="ew-embed" data-network="journal-citations.gml" data-caption="Citations among 80 journals, with the paper's coupled fit: each journal at the height of its score, in the column of its group"></div>
+
+<div class="ew-embed" data-network="journal-citations.gml" data-params="layout=chord&collapse=1" data-caption="Citation flows between the fitted groups, as in panel B of the paper figure. Each group's arc is its total citations, running clockwise from those it gives to other groups, through those within the group (the loop), to those it receives; each flow between two groups is a ribbon in the colour of the group receiving the citations. Groups run from the highest score, just right of the top gap, around to the lowest. Hover an arc or a ribbon for the counts, or turn off Collapse colors in Explore to see each journal."></div>

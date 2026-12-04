@@ -10,10 +10,27 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=JetBrains+Mono:wght@400;600&display=swap">
-  <script type="module" crossorigin src="./assets/index-CpPEU4a_.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Dc4kUkap.css">
+  <script type="module" crossorigin src="./assets/index-Bxwk-Ltq.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DU8E9JxP.css">
 </head>
 <body>
+<!-- Embed mode before the first paint. _initEmbedMode sets the same classes, but only
+     after the network has loaded, so an embed showed the full app with every option
+     panel until then. -->
+<script>
+  (function () {
+    var q = new URLSearchParams(location.search), b = document.body;
+    // A network is on its way: no "Select an example" prompt while it loads.
+    if (q.has('network')) b.classList.add('ne-network-pending');
+    if (q.get('embed') !== '1') return;
+    b.classList.add('ne-embed');
+    if (q.get('controls') === '1') b.classList.add('ne-embed-controls');
+    if (q.get('title') === '1') b.classList.add('ne-embed-title');
+    if (q.get('key') === '1') b.classList.add('ne-embed-key');
+    if (q.get('legend') === '0') b.classList.add('ne-embed-nolegend');
+    if (q.get('key') === '0') b.classList.add('ne-embed-nokey');
+  })();
+</script>
 
 <header class="nm-header">
   <button class="nm-mobile-menu-btn" id="nm-mobile-menu-btn" title="Toggle sidebar">☰</button>
@@ -77,6 +94,16 @@
       </div>
     </div>
 
+    <!-- Analysis -->
+    <div class="nm-section open">
+      <div class="nm-sec-hdr">
+        <span>Analysis</span>
+      </div>
+      <div class="nm-sec-body" id="nm-sidebar">
+        <!-- populated by sidebar.js -->
+      </div>
+    </div>
+
     <!-- Appearance -->
     <div class="nm-section open">
       <div class="nm-sec-hdr">
@@ -89,7 +116,7 @@
       </div>
       <div class="nm-sec-body">
 
-        <div class="nm-fg nm-fg-collapsible open">
+        <div class="nm-fg nm-fg-collapsible">
           <button class="nm-fg-label nm-fg-toggle" type="button">
             Nodes
             <svg class="nm-fg-chevron" viewBox="0 0 10 6" width="8" height="5" aria-hidden="true"><path d="M0 0 5 6 10 0z"/></svg>
@@ -103,6 +130,20 @@
               <span id="ne-color-fixed-field" style="display:none">
                 <input type="color" id="ne-color-picker" class="nm-color-picker" value="#5b8dd9">
               </span>
+            </div>
+            <!-- Node shape (nodeShape; see NODE_POLYGONS). A network's own icons
+                 (nodeIcon) are added before Regions by _syncNodeShapeField. Regions
+                 is offered only on a map whose nodes are places with known
+                 outlines (see _syncNodeShapeField), and turns Size off. -->
+            <div class="nm-field" id="ne-node-shape-field">
+              <label class="nm-label" for="ne-node-shape">Shape</label>
+              <select id="ne-node-shape" class="nm-select">
+                <option value="circle">Circles</option>
+                <option value="square">Squares</option>
+                <option value="triangle">Triangles</option>
+                <option value="diamond">Diamonds</option>
+                <option value="region">Regions</option>
+              </select>
             </div>
             <div class="nm-field">
               <label class="nm-label" for="ne-size-attr">Size</label>
@@ -167,10 +208,19 @@
                 <span class="nm-toggle-track"></span>
               </label>
             </div>
+            <!-- Shown only for a directed network on a coordinates layout with a
+                 numeric axis to rank by (see _syncRankColorUI). -->
+            <div class="nm-field nm-field-toggle" id="ne-rankcolor-field" style="display:none">
+              <label class="nm-label" for="ne-rankcolor-toggle">Color by ranking</label>
+              <label class="nm-toggle">
+                <input type="checkbox" id="ne-rankcolor-toggle">
+                <span class="nm-toggle-track"></span>
+              </label>
+            </div>
           </div>
         </div>
 
-        <div class="nm-fg nm-fg-collapsible open">
+        <div class="nm-fg nm-fg-collapsible">
           <button class="nm-fg-label nm-fg-toggle" type="button">
             Layout
             <svg class="nm-fg-chevron" viewBox="0 0 10 6" width="8" height="5" aria-hidden="true"><path d="M0 0 5 6 10 0z"/></svg>
@@ -184,14 +234,15 @@
                 <option value="map">Map</option>
                 <option value="community-attract">Attract colors</option>
                 <option value="radial-tree">Node centered</option>
+                <option value="chord">Chord</option>
               </select>
               <button id="ne-sim-toggle" class="nm-btn-sm nm-btn-outline" title="Pause simulation">⏸</button>
             </div>
             <div class="nm-field" id="ne-comm-strength-field" style="display:none">
               <label class="nm-label" for="ne-comm-strength">Attract</label>
-              <input id="ne-comm-strength" type="range" min="0.02" max="1.50" step="0.02" value="0.20"
+              <input id="ne-comm-strength" type="range" min="0" max="1" step="0.01" value="0.50"
                 class="nm-range" style="flex:1">
-              <span id="ne-comm-strength-val" class="nm-range-val">0.20</span>
+              <span id="ne-comm-strength-val" class="nm-range-val">0.50</span>
             </div>
             <div class="nm-field" id="ne-radial-center-field" style="display:none;position:relative">
               <label class="nm-label" for="ne-radial-center-input">Center</label>
@@ -257,16 +308,6 @@
       </div>
     </div>
 
-    <!-- Analysis -->
-    <div class="nm-section open">
-      <div class="nm-sec-hdr">
-        <span>Analysis</span>
-      </div>
-      <div class="nm-sec-body" id="nm-sidebar">
-        <!-- populated by sidebar.js -->
-      </div>
-    </div>
-
     <!-- Debug -->
     <div class="nm-section" id="nm-debug-section">
       <div class="nm-sec-hdr">
@@ -313,6 +354,19 @@
 
     <!-- Welcome state (shown before any graph loads) -->
     <div id="ne-welcome" class="ne-welcome">
+      <!-- Shown instead while a network named in the URL is loading (body.ne-network-pending). -->
+      <svg class="ne-loader" viewBox="0 0 64 64" aria-hidden="true">
+        <g class="ne-loader-edges">
+          <line x1="14" y1="40" x2="30" y2="16"/><line x1="30" y1="16" x2="50" y2="26"/>
+          <line x1="14" y1="40" x2="40" y2="50"/><line x1="40" y1="50" x2="50" y2="26"/>
+          <line x1="30" y1="16" x2="40" y2="50"/>
+        </g>
+        <g class="ne-loader-nodes">
+          <circle cx="14" cy="40" r="5"/><circle cx="30" cy="16" r="5"/>
+          <circle cx="50" cy="26" r="5"/><circle cx="40" cy="50" r="5"/>
+        </g>
+      </svg>
+      <p class="ne-loader-text" role="status">Loading network…</p>
       <div class="ne-welcome-icon">⬡</div>
       <p>Select an example or upload a GML file to begin</p>
     </div>
@@ -364,11 +418,11 @@
   </main>
 
   <!-- ── RIGHT PANEL ───────────────────────────────────────────── -->
-  <aside class="nm-right-panel" id="nm-right-panel">
+  <aside class="nm-right-panel collapsed" id="nm-right-panel">
 
     <!-- Thin collapse strip -->
     <div class="nm-rp-strip">
-      <button class="nm-rp-toggle" id="nm-rp-toggle" title="Toggle panel">▶</button>
+      <button class="nm-rp-toggle" id="nm-rp-toggle" title="Toggle panel">◀</button>
     </div>
 
     <!-- Scrollable body -->

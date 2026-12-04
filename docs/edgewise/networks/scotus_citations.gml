@@ -31,6 +31,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 83
     in_degree 8
+    x 170.4
+    y 182.18
   ]
   node [
     id 1
@@ -40,6 +42,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 283
     in_degree 20
+    x 182.31
+    y 253.91
   ]
   node [
     id 2
@@ -49,6 +53,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 164
     in_degree 8
+    x 198.99
+    y 325.63
   ]
   node [
     id 3
@@ -58,6 +64,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 128
     in_degree 8
+    x 213.28
+    y 253.91
   ]
   node [
     id 4
@@ -67,6 +75,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 97
     in_degree 4
+    x 220.43
+    y 325.63
   ]
   node [
     id 5
@@ -76,6 +86,8 @@ graph [
     issue_area "Federalism"
     times_cited 422
     in_degree 29
+    x 220.43
+    y 373.45
   ]
   node [
     id 6
@@ -85,6 +97,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 119
     in_degree 5
+    x 220.43
+    y 325.63
   ]
   node [
     id 7
@@ -94,6 +108,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 104
     in_degree 1
+    x 222.81
+    y 253.91
   ]
   node [
     id 8
@@ -103,6 +119,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 199
     in_degree 14
+    x 225.19
+    y 253.91
   ]
   node [
     id 9
@@ -112,6 +130,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 349
     in_degree 42
+    x 232.34
+    y 325.63
   ]
   node [
     id 10
@@ -121,6 +141,8 @@ graph [
     issue_area "Federalism"
     times_cited 234
     in_degree 9
+    x 232.34
+    y 373.45
   ]
   node [
     id 11
@@ -130,6 +152,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 192
     in_degree 32
+    x 239.48
+    y 325.63
   ]
   node [
     id 12
@@ -139,6 +163,8 @@ graph [
     issue_area "Federalism"
     times_cited 84
     in_degree 5
+    x 244.25
+    y 373.45
   ]
   node [
     id 13
@@ -148,6 +174,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 95
     in_degree 4
+    x 251.39
+    y 158.28
   ]
   node [
     id 14
@@ -157,6 +185,8 @@ graph [
     issue_area "Federalism"
     times_cited 86
     in_degree 3
+    x 268.07
+    y 373.45
   ]
   node [
     id 15
@@ -166,6 +196,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 92
     in_degree 4
+    x 268.07
+    y 325.63
   ]
   node [
     id 16
@@ -175,6 +207,8 @@ graph [
     issue_area "Federalism"
     times_cited 82
     in_degree 3
+    x 275.22
+    y 373.45
   ]
   node [
     id 17
@@ -184,6 +218,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 99
     in_degree 4
+    x 282.36
+    y 325.63
   ]
   node [
     id 18
@@ -193,6 +229,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 81
     in_degree 19
+    x 287.13
+    y 325.63
   ]
   node [
     id 19
@@ -202,6 +240,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 101
     in_degree 14
+    x 291.89
+    y 325.63
   ]
   node [
     id 20
@@ -211,6 +251,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 164
     in_degree 20
+    x 296.66
+    y 325.63
   ]
   node [
     id 21
@@ -220,6 +262,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 132
     in_degree 18
+    x 306.19
+    y 182.18
   ]
   node [
     id 22
@@ -229,6 +273,8 @@ graph [
     issue_area "Federalism"
     times_cited 92
     in_degree 19
+    x 330.01
+    y 373.45
   ]
   node [
     id 23
@@ -238,6 +284,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 96
     in_degree 6
+    x 332.39
+    y 182.18
   ]
   node [
     id 24
@@ -247,6 +295,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 152
     in_degree 15
+    x 337.15
+    y 325.63
   ]
   node [
     id 25
@@ -256,6 +306,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 91
     in_degree 23
+    x 346.68
+    y 325.63
   ]
   node [
     id 26
@@ -265,6 +317,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 194
     in_degree 29
+    x 346.68
+    y 325.63
   ]
   node [
     id 27
@@ -274,6 +328,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 118
     in_degree 10
+    x 349.06
+    y 182.18
   ]
   node [
     id 28
@@ -283,6 +339,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 144
     in_degree 4
+    x 353.83
+    y 253.91
   ]
   node [
     id 29
@@ -292,6 +350,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 127
     in_degree 21
+    x 353.83
+    y 325.63
   ]
   node [
     id 30
@@ -301,6 +361,8 @@ graph [
     issue_area "Private Action"
     times_cited 101
     in_degree 8
+    x 353.83
+    y 349.54
   ]
   node [
     id 31
@@ -310,6 +372,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 93
     in_degree 21
+    x 353.83
+    y 325.63
   ]
   node [
     id 32
@@ -319,6 +383,8 @@ graph [
     issue_area "Federalism"
     times_cited 127
     in_degree 14
+    x 353.83
+    y 373.45
   ]
   node [
     id 33
@@ -328,6 +394,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 94
     in_degree 5
+    x 353.83
+    y 325.63
   ]
   node [
     id 34
@@ -337,6 +405,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 81
     in_degree 15
+    x 356.21
+    y 325.63
   ]
   node [
     id 35
@@ -346,6 +416,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 180
     in_degree 27
+    x 356.21
+    y 325.63
   ]
   node [
     id 36
@@ -355,6 +427,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 92
     in_degree 19
+    x 358.59
+    y 325.63
   ]
   node [
     id 37
@@ -364,6 +438,8 @@ graph [
     issue_area "Due Process"
     times_cited 163
     in_degree 2
+    x 358.59
+    y 206.09
   ]
   node [
     id 38
@@ -373,6 +449,8 @@ graph [
     issue_area "Due Process"
     times_cited 164
     in_degree 14
+    x 358.59
+    y 206.09
   ]
   node [
     id 39
@@ -382,6 +460,8 @@ graph [
     issue_area "First Amendment"
     times_cited 108
     in_degree 10
+    x 360.98
+    y 110.46
   ]
   node [
     id 40
@@ -391,6 +471,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 92
     in_degree 7
+    x 360.98
+    y 325.63
   ]
   node [
     id 41
@@ -400,6 +482,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 116
     in_degree 11
+    x 363.36
+    y 158.28
   ]
   node [
     id 42
@@ -409,6 +493,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 85
     in_degree 7
+    x 363.36
+    y 158.28
   ]
   node [
     id 43
@@ -418,6 +504,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 153
     in_degree 20
+    x 363.36
+    y 158.28
   ]
   node [
     id 44
@@ -427,6 +515,8 @@ graph [
     issue_area "Federalism"
     times_cited 108
     in_degree 12
+    x 363.36
+    y 373.45
   ]
   node [
     id 45
@@ -436,6 +526,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 81
     in_degree 5
+    x 363.36
+    y 325.63
   ]
   node [
     id 46
@@ -445,6 +537,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 124
     in_degree 25
+    x 365.74
+    y 325.63
   ]
   node [
     id 47
@@ -454,6 +548,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 102
     in_degree 8
+    x 365.74
+    y 158.28
   ]
   node [
     id 48
@@ -463,6 +559,8 @@ graph [
     issue_area "Due Process"
     times_cited 86
     in_degree 5
+    x 370.5
+    y 206.09
   ]
   node [
     id 49
@@ -472,6 +570,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 102
     in_degree 3
+    x 370.5
+    y 253.91
   ]
   node [
     id 50
@@ -481,6 +581,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 145
     in_degree 17
+    x 375.27
+    y 182.18
   ]
   node [
     id 51
@@ -490,6 +592,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 102
     in_degree 11
+    x 375.27
+    y 158.28
   ]
   node [
     id 52
@@ -499,6 +603,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 92
     in_degree 5
+    x 375.27
+    y 325.63
   ]
   node [
     id 53
@@ -508,6 +614,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 157
     in_degree 20
+    x 377.65
+    y 325.63
   ]
   node [
     id 54
@@ -517,6 +625,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 109
     in_degree 21
+    x 377.65
+    y 325.63
   ]
   node [
     id 55
@@ -526,6 +636,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 94
     in_degree 15
+    x 377.65
+    y 325.63
   ]
   node [
     id 56
@@ -535,6 +647,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 81
     in_degree 11
+    x 380.03
+    y 325.63
   ]
   node [
     id 57
@@ -544,6 +658,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 117
     in_degree 12
+    x 380.03
+    y 325.63
   ]
   node [
     id 58
@@ -553,6 +669,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 277
     in_degree 30
+    x 380.03
+    y 182.18
   ]
   node [
     id 59
@@ -562,6 +680,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 90
     in_degree 5
+    x 380.03
+    y 182.18
   ]
   node [
     id 60
@@ -571,6 +691,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 282
     in_degree 29
+    x 380.03
+    y 158.28
   ]
   node [
     id 61
@@ -580,6 +702,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 90
     in_degree 0
+    x 380.03
+    y 158.28
   ]
   node [
     id 62
@@ -589,6 +713,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 89
     in_degree 17
+    x 380.03
+    y 325.63
   ]
   node [
     id 63
@@ -598,6 +724,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 137
     in_degree 21
+    x 382.42
+    y 325.63
   ]
   node [
     id 64
@@ -607,6 +735,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 85
     in_degree 10
+    x 382.42
+    y 325.63
   ]
   node [
     id 65
@@ -616,6 +746,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 86
     in_degree 5
+    x 382.42
+    y 253.91
   ]
   node [
     id 66
@@ -625,6 +757,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 174
     in_degree 20
+    x 382.42
+    y 325.63
   ]
   node [
     id 67
@@ -634,6 +768,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 86
     in_degree 10
+    x 384.8
+    y 325.63
   ]
   node [
     id 68
@@ -643,6 +779,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 92
     in_degree 11
+    x 384.8
+    y 325.63
   ]
   node [
     id 69
@@ -652,6 +790,8 @@ graph [
     issue_area "Federalism"
     times_cited 92
     in_degree 8
+    x 384.8
+    y 373.45
   ]
   node [
     id 70
@@ -661,6 +801,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 86
     in_degree 12
+    x 384.8
+    y 325.63
   ]
   node [
     id 71
@@ -670,6 +812,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 87
     in_degree 15
+    x 384.8
+    y 325.63
   ]
   node [
     id 72
@@ -679,6 +823,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 110
     in_degree 8
+    x 389.56
+    y 253.91
   ]
   node [
     id 73
@@ -688,6 +834,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 85
     in_degree 12
+    x 389.56
+    y 325.63
   ]
   node [
     id 74
@@ -697,6 +845,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 123
     in_degree 10
+    x 389.56
+    y 325.63
   ]
   node [
     id 75
@@ -706,6 +856,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 86
     in_degree 11
+    x 389.56
+    y 325.63
   ]
   node [
     id 76
@@ -715,6 +867,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 87
     in_degree 12
+    x 391.94
+    y 325.63
   ]
   node [
     id 77
@@ -724,6 +878,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 87
     in_degree 4
+    x 391.94
+    y 325.63
   ]
   node [
     id 78
@@ -733,6 +889,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 87
     in_degree 9
+    x 391.94
+    y 325.63
   ]
   node [
     id 79
@@ -742,6 +900,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 101
     in_degree 10
+    x 394.33
+    y 182.18
   ]
   node [
     id 80
@@ -751,6 +911,8 @@ graph [
     issue_area "First Amendment"
     times_cited 104
     in_degree 4
+    x 394.33
+    y 110.46
   ]
   node [
     id 81
@@ -760,6 +922,8 @@ graph [
     issue_area "Miscellaneous"
     times_cited 97
     in_degree 6
+    x 394.33
+    y 301.72
   ]
   node [
     id 82
@@ -769,6 +933,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 83
     in_degree 7
+    x 394.33
+    y 182.18
   ]
   node [
     id 83
@@ -778,6 +944,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 93
     in_degree 2
+    x 394.33
+    y 253.91
   ]
   node [
     id 84
@@ -787,6 +955,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 106
     in_degree 5
+    x 394.33
+    y 158.28
   ]
   node [
     id 85
@@ -796,6 +966,8 @@ graph [
     issue_area "Due Process"
     times_cited 115
     in_degree 7
+    x 396.71
+    y 206.09
   ]
   node [
     id 86
@@ -805,6 +977,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 81
     in_degree 0
+    x 396.71
+    y 253.91
   ]
   node [
     id 87
@@ -814,6 +988,8 @@ graph [
     issue_area "Federalism"
     times_cited 109
     in_degree 1
+    x 399.09
+    y 373.45
   ]
   node [
     id 88
@@ -823,6 +999,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 103
     in_degree 6
+    x 399.09
+    y 325.63
   ]
   node [
     id 89
@@ -832,6 +1010,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 120
     in_degree 10
+    x 399.09
+    y 325.63
   ]
   node [
     id 90
@@ -841,6 +1021,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 87
     in_degree 4
+    x 401.47
+    y 325.63
   ]
   node [
     id 91
@@ -850,6 +1032,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 86
     in_degree 9
+    x 401.47
+    y 325.63
   ]
   node [
     id 92
@@ -859,6 +1043,8 @@ graph [
     issue_area "Federal Taxation"
     times_cited 92
     in_degree 5
+    x 401.47
+    y 230
   ]
   node [
     id 93
@@ -868,6 +1054,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 92
     in_degree 11
+    x 401.47
+    y 182.18
   ]
   node [
     id 94
@@ -877,6 +1065,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 85
     in_degree 4
+    x 403.86
+    y 182.18
   ]
   node [
     id 95
@@ -886,6 +1076,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 86
     in_degree 5
+    x 403.86
+    y 158.28
   ]
   node [
     id 96
@@ -895,6 +1087,8 @@ graph [
     issue_area "Attorneys"
     times_cited 161
     in_degree 15
+    x 406.24
+    y 277.82
   ]
   node [
     id 97
@@ -904,6 +1098,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 128
     in_degree 11
+    x 406.24
+    y 325.63
   ]
   node [
     id 98
@@ -913,6 +1109,8 @@ graph [
     issue_area "Due Process"
     times_cited 176
     in_degree 16
+    x 406.24
+    y 206.09
   ]
   node [
     id 99
@@ -922,6 +1120,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 129
     in_degree 7
+    x 406.24
+    y 325.63
   ]
   node [
     id 100
@@ -931,6 +1131,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 135
     in_degree 15
+    x 408.62
+    y 325.63
   ]
   node [
     id 101
@@ -940,6 +1142,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 168
     in_degree 12
+    x 408.62
+    y 325.63
   ]
   node [
     id 102
@@ -949,6 +1153,8 @@ graph [
     issue_area "Private Action"
     times_cited 102
     in_degree 4
+    x 408.62
+    y 349.54
   ]
   node [
     id 103
@@ -958,6 +1164,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 93
     in_degree 7
+    x 411
+    y 325.63
   ]
   node [
     id 104
@@ -967,6 +1175,8 @@ graph [
     issue_area "Federal Taxation"
     times_cited 107
     in_degree 1
+    x 413.38
+    y 230
   ]
   node [
     id 105
@@ -976,6 +1186,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 109
     in_degree 7
+    x 415.77
+    y 325.63
   ]
   node [
     id 106
@@ -985,6 +1197,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 160
     in_degree 6
+    x 418.15
+    y 325.63
   ]
   node [
     id 107
@@ -994,6 +1208,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 84
     in_degree 10
+    x 420.53
+    y 325.63
   ]
   node [
     id 108
@@ -1003,6 +1219,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 115
     in_degree 10
+    x 422.91
+    y 325.63
   ]
   node [
     id 109
@@ -1012,6 +1230,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 133
     in_degree 4
+    x 425.3
+    y 325.63
   ]
   node [
     id 110
@@ -1021,6 +1241,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 94
     in_degree 11
+    x 425.3
+    y 325.63
   ]
   node [
     id 111
@@ -1030,6 +1252,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 134
     in_degree 6
+    x 425.3
+    y 325.63
   ]
   node [
     id 112
@@ -1039,6 +1263,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 112
     in_degree 6
+    x 427.68
+    y 182.18
   ]
   node [
     id 113
@@ -1048,6 +1274,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 135
     in_degree 2
+    x 430.06
+    y 325.63
   ]
   node [
     id 114
@@ -1057,6 +1285,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 81
     in_degree 8
+    x 432.44
+    y 325.63
   ]
   node [
     id 115
@@ -1066,6 +1296,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 209
     in_degree 13
+    x 432.44
+    y 253.91
   ]
   node [
     id 116
@@ -1075,6 +1307,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 84
     in_degree 3
+    x 432.44
+    y 325.63
   ]
   node [
     id 117
@@ -1084,6 +1318,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 86
     in_degree 1
+    x 432.44
+    y 325.63
   ]
   node [
     id 118
@@ -1093,6 +1329,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 122
     in_degree 22
+    x 432.44
+    y 182.18
   ]
   node [
     id 119
@@ -1102,6 +1340,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 105
     in_degree 9
+    x 434.82
+    y 325.63
   ]
   node [
     id 120
@@ -1111,6 +1351,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 96
     in_degree 2
+    x 437.21
+    y 325.63
   ]
   node [
     id 121
@@ -1120,6 +1362,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 82
     in_degree 1
+    x 439.59
+    y 253.91
   ]
   node [
     id 122
@@ -1129,6 +1373,8 @@ graph [
     issue_area "Federal Taxation"
     times_cited 101
     in_degree 0
+    x 439.59
+    y 230
   ]
   node [
     id 123
@@ -1138,6 +1384,8 @@ graph [
     issue_area "Federalism"
     times_cited 123
     in_degree 7
+    x 439.59
+    y 373.45
   ]
   node [
     id 124
@@ -1147,6 +1395,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 142
     in_degree 2
+    x 439.59
+    y 325.63
   ]
   node [
     id 125
@@ -1156,6 +1406,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 151
     in_degree 7
+    x 441.97
+    y 325.63
   ]
   node [
     id 126
@@ -1165,6 +1417,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 172
     in_degree 3
+    x 444.35
+    y 325.63
   ]
   node [
     id 127
@@ -1174,6 +1428,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 142
     in_degree 14
+    x 446.74
+    y 182.18
   ]
   node [
     id 128
@@ -1183,6 +1439,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 96
     in_degree 3
+    x 446.74
+    y 253.91
   ]
   node [
     id 129
@@ -1192,6 +1450,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 106
     in_degree 11
+    x 449.12
+    y 158.28
   ]
   node [
     id 130
@@ -1201,6 +1461,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 87
     in_degree 2
+    x 453.88
+    y 325.63
   ]
   node [
     id 131
@@ -1210,6 +1472,8 @@ graph [
     issue_area "Privacy"
     times_cited 119
     in_degree 12
+    x 468.17
+    y 86.55
   ]
   node [
     id 132
@@ -1219,6 +1483,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 96
     in_degree 5
+    x 468.17
+    y 253.91
   ]
   node [
     id 133
@@ -1228,6 +1494,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 124
     in_degree 4
+    x 472.94
+    y 182.18
   ]
   node [
     id 134
@@ -1237,6 +1505,8 @@ graph [
     issue_area "Due Process"
     times_cited 122
     in_degree 15
+    x 472.94
+    y 206.09
   ]
   node [
     id 135
@@ -1246,6 +1516,8 @@ graph [
     issue_area "First Amendment"
     times_cited 86
     in_degree 26
+    x 472.94
+    y 110.46
   ]
   node [
     id 136
@@ -1255,6 +1527,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 82
     in_degree 2
+    x 475.32
+    y 325.63
   ]
   node [
     id 137
@@ -1264,6 +1538,8 @@ graph [
     issue_area "Due Process"
     times_cited 84
     in_degree 2
+    x 477.7
+    y 206.09
   ]
   node [
     id 138
@@ -1273,6 +1549,8 @@ graph [
     issue_area "First Amendment"
     times_cited 137
     in_degree 15
+    x 477.7
+    y 110.46
   ]
   node [
     id 139
@@ -1282,6 +1560,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 125
     in_degree 8
+    x 480.09
+    y 182.18
   ]
   node [
     id 140
@@ -1291,6 +1571,8 @@ graph [
     issue_area "First Amendment"
     times_cited 135
     in_degree 18
+    x 487.23
+    y 110.46
   ]
   node [
     id 141
@@ -1300,6 +1582,8 @@ graph [
     issue_area "First Amendment"
     times_cited 118
     in_degree 20
+    x 487.23
+    y 110.46
   ]
   node [
     id 142
@@ -1309,6 +1593,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 121
     in_degree 2
+    x 489.61
+    y 325.63
   ]
   node [
     id 143
@@ -1318,6 +1604,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 154
     in_degree 19
+    x 489.61
+    y 158.28
   ]
   node [
     id 144
@@ -1327,6 +1615,8 @@ graph [
     issue_area "Due Process"
     times_cited 81
     in_degree 13
+    x 494.38
+    y 206.09
   ]
   node [
     id 145
@@ -1336,6 +1626,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 91
     in_degree 10
+    x 496.76
+    y 182.18
   ]
   node [
     id 146
@@ -1345,6 +1637,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 90
     in_degree 18
+    x 499.14
+    y 325.63
   ]
   node [
     id 147
@@ -1354,6 +1648,8 @@ graph [
     issue_area "Federal Taxation"
     times_cited 210
     in_degree 10
+    x 499.14
+    y 230
   ]
   node [
     id 148
@@ -1363,6 +1659,8 @@ graph [
     issue_area "First Amendment"
     times_cited 82
     in_degree 16
+    x 501.53
+    y 110.46
   ]
   node [
     id 149
@@ -1372,6 +1670,8 @@ graph [
     issue_area "Unions"
     times_cited 90
     in_degree 7
+    x 501.53
+    y 134.37
   ]
   node [
     id 150
@@ -1381,6 +1681,8 @@ graph [
     issue_area "Unions"
     times_cited 122
     in_degree 7
+    x 501.53
+    y 134.37
   ]
   node [
     id 151
@@ -1390,6 +1692,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 129
     in_degree 26
+    x 501.53
+    y 182.18
   ]
   node [
     id 152
@@ -1399,6 +1703,8 @@ graph [
     issue_area "First Amendment"
     times_cited 113
     in_degree 15
+    x 503.91
+    y 110.46
   ]
   node [
     id 153
@@ -1408,6 +1714,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 92
     in_degree 8
+    x 503.91
+    y 325.63
   ]
   node [
     id 154
@@ -1417,6 +1725,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 172
     in_degree 8
+    x 503.91
+    y 182.18
   ]
   node [
     id 155
@@ -1426,6 +1736,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 206
     in_degree 7
+    x 503.91
+    y 253.91
   ]
   node [
     id 156
@@ -1435,6 +1747,8 @@ graph [
     issue_area "First Amendment"
     times_cited 121
     in_degree 11
+    x 506.29
+    y 110.46
   ]
   node [
     id 157
@@ -1444,6 +1758,8 @@ graph [
     issue_area "First Amendment"
     times_cited 151
     in_degree 15
+    x 506.29
+    y 110.46
   ]
   node [
     id 158
@@ -1453,6 +1769,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 101
     in_degree 10
+    x 508.67
+    y 182.18
   ]
   node [
     id 159
@@ -1462,6 +1780,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 113
     in_degree 0
+    x 508.67
+    y 325.63
   ]
   node [
     id 160
@@ -1471,6 +1791,8 @@ graph [
     issue_area "First Amendment"
     times_cited 198
     in_degree 20
+    x 508.67
+    y 110.46
   ]
   node [
     id 161
@@ -1480,6 +1802,8 @@ graph [
     issue_area "First Amendment"
     times_cited 153
     in_degree 14
+    x 508.67
+    y 110.46
   ]
   node [
     id 162
@@ -1489,6 +1813,8 @@ graph [
     issue_area "Unions"
     times_cited 98
     in_degree 2
+    x 511.05
+    y 134.37
   ]
   node [
     id 163
@@ -1498,6 +1824,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 93
     in_degree 1
+    x 511.05
+    y 158.28
   ]
   node [
     id 164
@@ -1507,6 +1835,8 @@ graph [
     issue_area "First Amendment"
     times_cited 110
     in_degree 1
+    x 511.05
+    y 110.46
   ]
   node [
     id 165
@@ -1516,6 +1846,8 @@ graph [
     issue_area "Unions"
     times_cited 87
     in_degree 0
+    x 511.05
+    y 134.37
   ]
   node [
     id 166
@@ -1525,6 +1857,8 @@ graph [
     issue_area "First Amendment"
     times_cited 109
     in_degree 10
+    x 513.44
+    y 110.46
   ]
   node [
     id 167
@@ -1534,6 +1868,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 84
     in_degree 7
+    x 515.82
+    y 182.18
   ]
   node [
     id 168
@@ -1543,6 +1879,8 @@ graph [
     issue_area "First Amendment"
     times_cited 97
     in_degree 9
+    x 515.82
+    y 110.46
   ]
   node [
     id 169
@@ -1552,6 +1890,8 @@ graph [
     issue_area "First Amendment"
     times_cited 146
     in_degree 8
+    x 515.82
+    y 110.46
   ]
   node [
     id 170
@@ -1561,6 +1901,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 81
     in_degree 9
+    x 518.2
+    y 158.28
   ]
   node [
     id 171
@@ -1570,6 +1912,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 81
     in_degree 3
+    x 518.2
+    y 182.18
   ]
   node [
     id 172
@@ -1579,6 +1923,8 @@ graph [
     issue_area "Unions"
     times_cited 85
     in_degree 1
+    x 518.2
+    y 134.37
   ]
   node [
     id 173
@@ -1588,6 +1934,8 @@ graph [
     issue_area "First Amendment"
     times_cited 98
     in_degree 7
+    x 520.58
+    y 110.46
   ]
   node [
     id 174
@@ -1597,6 +1945,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 86
     in_degree 4
+    x 520.58
+    y 158.28
   ]
   node [
     id 175
@@ -1606,6 +1956,8 @@ graph [
     issue_area "Federalism"
     times_cited 102
     in_degree 0
+    x 525.35
+    y 373.45
   ]
   node [
     id 176
@@ -1615,6 +1967,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 116
     in_degree 3
+    x 527.73
+    y 182.18
   ]
   node [
     id 177
@@ -1624,6 +1978,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 92
     in_degree 2
+    x 527.73
+    y 182.18
   ]
   node [
     id 178
@@ -1633,6 +1989,8 @@ graph [
     issue_area "Federalism"
     times_cited 85
     in_degree 2
+    x 530.11
+    y 373.45
   ]
   node [
     id 179
@@ -1642,6 +2000,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 88
     in_degree 16
+    x 530.11
+    y 182.18
   ]
   node [
     id 180
@@ -1651,6 +2011,8 @@ graph [
     issue_area "Due Process"
     times_cited 82
     in_degree 0
+    x 532.49
+    y 206.09
   ]
   node [
     id 181
@@ -1660,6 +2022,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 83
     in_degree 7
+    x 534.88
+    y 253.91
   ]
   node [
     id 182
@@ -1669,6 +2033,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 86
     in_degree 11
+    x 537.26
+    y 182.18
   ]
   node [
     id 183
@@ -1678,6 +2044,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 108
     in_degree 4
+    x 539.64
+    y 182.18
   ]
   node [
     id 184
@@ -1687,6 +2055,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 169
     in_degree 6
+    x 542.02
+    y 158.28
   ]
   node [
     id 185
@@ -1696,6 +2066,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 117
     in_degree 11
+    x 544.41
+    y 325.63
   ]
   node [
     id 186
@@ -1705,6 +2077,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 113
     in_degree 6
+    x 546.79
+    y 158.28
   ]
   node [
     id 187
@@ -1714,6 +2088,8 @@ graph [
     issue_area "Unions"
     times_cited 89
     in_degree 3
+    x 549.17
+    y 134.37
   ]
   node [
     id 188
@@ -1723,6 +2099,8 @@ graph [
     issue_area "First Amendment"
     times_cited 155
     in_degree 5
+    x 549.17
+    y 110.46
   ]
   node [
     id 189
@@ -1732,6 +2110,8 @@ graph [
     issue_area "First Amendment"
     times_cited 167
     in_degree 13
+    x 551.55
+    y 110.46
   ]
   node [
     id 190
@@ -1741,6 +2121,8 @@ graph [
     issue_area "First Amendment"
     times_cited 147
     in_degree 9
+    x 551.55
+    y 110.46
   ]
   node [
     id 191
@@ -1750,6 +2132,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 84
     in_degree 8
+    x 556.32
+    y 158.28
   ]
   node [
     id 192
@@ -1759,6 +2143,8 @@ graph [
     issue_area "First Amendment"
     times_cited 101
     in_degree 10
+    x 556.32
+    y 110.46
   ]
   node [
     id 193
@@ -1768,6 +2154,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 137
     in_degree 8
+    x 558.7
+    y 158.28
   ]
   node [
     id 194
@@ -1777,6 +2165,8 @@ graph [
     issue_area "First Amendment"
     times_cited 105
     in_degree 8
+    x 558.7
+    y 110.46
   ]
   node [
     id 195
@@ -1786,6 +2176,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 166
     in_degree 14
+    x 558.7
+    y 182.18
   ]
   node [
     id 196
@@ -1795,6 +2187,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 158
     in_degree 7
+    x 561.08
+    y 158.28
   ]
   node [
     id 197
@@ -1804,6 +2198,8 @@ graph [
     issue_area "First Amendment"
     times_cited 174
     in_degree 10
+    x 563.46
+    y 110.46
   ]
   node [
     id 198
@@ -1813,6 +2209,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 227
     in_degree 10
+    x 563.46
+    y 182.18
   ]
   node [
     id 199
@@ -1822,6 +2220,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 105
     in_degree 4
+    x 563.46
+    y 158.28
   ]
   node [
     id 200
@@ -1831,6 +2231,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 116
     in_degree 5
+    x 563.46
+    y 182.18
   ]
   node [
     id 201
@@ -1840,6 +2242,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 98
     in_degree 0
+    x 563.46
+    y 182.18
   ]
   node [
     id 202
@@ -1849,6 +2253,8 @@ graph [
     issue_area "First Amendment"
     times_cited 83
     in_degree 6
+    x 563.46
+    y 110.46
   ]
   node [
     id 203
@@ -1858,6 +2264,8 @@ graph [
     issue_area "First Amendment"
     times_cited 173
     in_degree 6
+    x 565.85
+    y 110.46
   ]
   node [
     id 204
@@ -1867,6 +2275,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 153
     in_degree 5
+    x 565.85
+    y 158.28
   ]
   node [
     id 205
@@ -1876,6 +2286,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 107
     in_degree 6
+    x 565.85
+    y 182.18
   ]
   node [
     id 206
@@ -1885,6 +2297,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 84
     in_degree 3
+    x 568.23
+    y 253.91
   ]
   node [
     id 207
@@ -1894,6 +2308,8 @@ graph [
     issue_area "First Amendment"
     times_cited 83
     in_degree 5
+    x 568.23
+    y 110.46
   ]
   node [
     id 208
@@ -1903,6 +2319,8 @@ graph [
     issue_area "Privacy"
     times_cited 105
     in_degree 10
+    x 568.23
+    y 86.55
   ]
   node [
     id 209
@@ -1912,6 +2330,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 263
     in_degree 6
+    x 570.61
+    y 182.18
   ]
   node [
     id 210
@@ -1921,6 +2341,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 122
     in_degree 4
+    x 572.99
+    y 182.18
   ]
   node [
     id 211
@@ -1930,6 +2352,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 82
     in_degree 3
+    x 572.99
+    y 158.28
   ]
   node [
     id 212
@@ -1939,6 +2363,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 146
     in_degree 3
+    x 572.99
+    y 182.18
   ]
   node [
     id 213
@@ -1948,6 +2374,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 114
     in_degree 6
+    x 575.37
+    y 182.18
   ]
   node [
     id 214
@@ -1957,6 +2385,8 @@ graph [
     issue_area "First Amendment"
     times_cited 109
     in_degree 5
+    x 575.37
+    y 110.46
   ]
   node [
     id 215
@@ -1966,6 +2396,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 161
     in_degree 4
+    x 575.37
+    y 182.18
   ]
   node [
     id 216
@@ -1975,6 +2407,8 @@ graph [
     issue_area "First Amendment"
     times_cited 83
     in_degree 1
+    x 577.76
+    y 110.46
   ]
   node [
     id 217
@@ -1984,6 +2418,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 99
     in_degree 7
+    x 577.76
+    y 158.28
   ]
   node [
     id 218
@@ -1993,6 +2429,8 @@ graph [
     issue_area "First Amendment"
     times_cited 93
     in_degree 3
+    x 577.76
+    y 110.46
   ]
   node [
     id 219
@@ -2002,6 +2440,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 97
     in_degree 5
+    x 580.14
+    y 158.28
   ]
   node [
     id 220
@@ -2011,6 +2451,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 149
     in_degree 0
+    x 580.14
+    y 158.28
   ]
   node [
     id 221
@@ -2020,6 +2462,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 130
     in_degree 2
+    x 580.14
+    y 158.28
   ]
   node [
     id 222
@@ -2029,6 +2473,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 134
     in_degree 5
+    x 582.52
+    y 253.91
   ]
   node [
     id 223
@@ -2038,6 +2484,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 130
     in_degree 3
+    x 582.52
+    y 182.18
   ]
   node [
     id 224
@@ -2047,6 +2495,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 82
     in_degree 0
+    x 582.52
+    y 182.18
   ]
   node [
     id 225
@@ -2056,6 +2506,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 121
     in_degree 5
+    x 584.9
+    y 182.18
   ]
   node [
     id 226
@@ -2065,6 +2517,8 @@ graph [
     issue_area "Due Process"
     times_cited 101
     in_degree 2
+    x 584.9
+    y 206.09
   ]
   node [
     id 227
@@ -2074,6 +2528,8 @@ graph [
     issue_area "Due Process"
     times_cited 91
     in_degree 2
+    x 584.9
+    y 206.09
   ]
   node [
     id 228
@@ -2083,6 +2539,8 @@ graph [
     issue_area "Privacy"
     times_cited 100
     in_degree 3
+    x 587.28
+    y 86.55
   ]
   node [
     id 229
@@ -2092,6 +2550,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 87
     in_degree 3
+    x 587.28
+    y 158.28
   ]
   node [
     id 230
@@ -2101,6 +2561,8 @@ graph [
     issue_area "First Amendment"
     times_cited 109
     in_degree 0
+    x 587.28
+    y 110.46
   ]
   node [
     id 231
@@ -2110,6 +2572,8 @@ graph [
     issue_area "First Amendment"
     times_cited 87
     in_degree 0
+    x 587.28
+    y 110.46
   ]
   node [
     id 232
@@ -2119,6 +2583,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 99
     in_degree 1
+    x 589.67
+    y 158.28
   ]
   node [
     id 233
@@ -2128,6 +2594,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 101
     in_degree 3
+    x 592.05
+    y 253.91
   ]
   node [
     id 234
@@ -2137,6 +2605,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 119
     in_degree 0
+    x 594.43
+    y 158.28
   ]
   node [
     id 235
@@ -2146,6 +2616,8 @@ graph [
     issue_area "First Amendment"
     times_cited 89
     in_degree 0
+    x 594.43
+    y 110.46
   ]
   node [
     id 236
@@ -2155,6 +2627,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 85
     in_degree 1
+    x 594.43
+    y 158.28
   ]
   node [
     id 237
@@ -2164,6 +2638,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 374
     in_degree 3
+    x 594.43
+    y 182.18
   ]
   node [
     id 238
@@ -2173,6 +2649,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 97
     in_degree 3
+    x 594.43
+    y 182.18
   ]
   node [
     id 239
@@ -2182,6 +2660,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 97
     in_degree 2
+    x 594.43
+    y 182.18
   ]
   node [
     id 240
@@ -2191,6 +2671,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 89
     in_degree 0
+    x 594.43
+    y 158.28
   ]
   node [
     id 241
@@ -2200,6 +2682,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 89
     in_degree 0
+    x 596.81
+    y 158.28
   ]
   node [
     id 242
@@ -2209,6 +2693,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 89
     in_degree 1
+    x 596.81
+    y 182.18
   ]
   node [
     id 243
@@ -2218,6 +2704,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 98
     in_degree 2
+    x 599.2
+    y 158.28
   ]
   node [
     id 244
@@ -2227,6 +2715,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 105
     in_degree 2
+    x 599.2
+    y 182.18
   ]
   node [
     id 245
@@ -2236,6 +2726,8 @@ graph [
     issue_area "Judicial Power"
     times_cited 92
     in_degree 0
+    x 601.58
+    y 253.91
   ]
   node [
     id 246
@@ -2245,6 +2737,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 101
     in_degree 1
+    x 608.72
+    y 182.18
   ]
   node [
     id 247
@@ -2254,6 +2748,8 @@ graph [
     issue_area "Civil Rights"
     times_cited 135
     in_degree 1
+    x 613.49
+    y 158.28
   ]
   node [
     id 248
@@ -2263,6 +2759,8 @@ graph [
     issue_area "Economic Activity"
     times_cited 230
     in_degree 0
+    x 613.49
+    y 325.63
   ]
   node [
     id 249
@@ -2272,6 +2770,8 @@ graph [
     issue_area "Criminal Procedure"
     times_cited 92
     in_degree 0
+    x 625.4
+    y 182.18
   ]
   edge [
     source 6
