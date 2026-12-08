@@ -9,6 +9,8 @@ project:
   - "./edgewise"
   - "./assets"
   - "./demos_code"
+  # Papers' supplementary PDFs, served as-is at /papers/<file>.pdf.
+  - "./papers"
   - "CNAME"
 
 website:
