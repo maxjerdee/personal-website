@@ -2,7 +2,9 @@
 title: "Papers"
 ---
 
-[comment]: <> ( ## Pre-prints )
+## Pre-prints
+
+(@) **M. Jerdee**, D. Kunisky, and C. Moore, Gurau's spectral density is not a probability measure for individual real symmetric tensors. *arXiv preprint* (2026). [[arXiv]](https://arxiv.org/abs/2603.05879)
 
 ## Peer reviewed journal publications
 
